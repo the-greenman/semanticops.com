@@ -1,0 +1,22 @@
+{
+  "instanceId": "65febc52-7695-44dc-ad5e-80552d033376",
+  "typeId": "a17e2e07-6dd3-4f47-b71b-080cd7f7918d",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.site",
+  "typeName": "section",
+  "fieldValues": {
+    "title": "From conversation to record",
+    "slug": "conversation-to-record",
+    "eyebrow": "Keeping it warm",
+    "lede": "Meaning starts informal: in a meeting, a call or a voice note, long before anyone knows what it will become. SRS keeps as much of that as it can.",
+    "body": "The words are held as spoken, dated, with who said them and how. Structure comes later and in layers. A passage is linked to the decision it shaped. A remark from weeks ago turns out to be evidence for a choice made today. A suggestion becomes firm only when a person affirms it.\n\nThe formal record never replaces the conversation it came from; it points back to it. The reasons survive with the decision, and anyone can go back to how it sounded when it was first said.\n\nWe are trying to keep the data warm, in the sense Nora Bateson gives [Warm Data](https://batesoninstitute.org/warm-data-labs): information about the relationships that hold a system together, kept in the contexts that give it meaning. Moving from informal to formal is where that warmth is usually lost, so it is where SRS takes the most care."
+  },
+  "createdAt": "2026-12-10T10:40:52.136895694+00:00",
+  "updatedAt": "2026-12-10T10:40:52.136899904+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
