@@ -8,9 +8,9 @@ SRS is an open standard for portable semantic documents that people and AI can b
 
 ### A document for people. A datastore for agents.
 
-SRS is an open format for knowledge. You define the types you need, write records, and link them. People read the result as a document. Agents query it as data. It is plain files: no database, no server, no lock-in.
+SRS is an open format for knowledge. You define the types you need, write records, and link them. People read the result as a document. Agents query it as data. As your understanding changes, the types and records change with it, and the record keeps where each part came from. It is plain files: no database, no server, no lock-in.
 
-Informally, a PDF for meaning. Move the folder to another tool, another machine or another decade, and the identity, types, relations and context come with it.
+Like a PDF, it travels: move the folder to another tool, another machine or another decade, and the identity, types, relations and context come with it. Unlike a PDF, it grows.
 
 
 ### A meeting becomes a decision and two tasks
@@ -42,13 +42,26 @@ Types are versioned, so the vocabulary can change as the work does without break
 
 ### Knowledge does not travel intact
 
-The hard part is to transfer a complex unit of knowledge, intact, from one mind or system to another. Not a file, not a message, not a row in a database.
+The hard part is to transfer a complex unit of knowledge, intact, from one mind or system to another, or from one moment to the next. Not a file, not a message, not a row in a database.
 
 Prose leaves structure and relationships to be inferred, by people and agents alike. A database row can be queried, but the meaning around it stays behind. The context of a collaboration is usually lost the moment it leaves the room: the decision survives, while the reasons, the objections and the dependencies do not.
 
 So we keep two copies: a document people can read and a database software can query. They drift apart, and the database usually lives on someone else's infrastructure. SRS keeps one copy, in files you hold, that serves both.
 
 Two demands pull against each other. The receiver needs depth of context to understand, and no one, human or AI, can take in everything at once. SRS keeps both. Knowledge is layered and drillable: a meaningful surface that can be entered progressively, deeper on demand.
+
+Knowledge also has to travel through time. Research adds to itself, names change, and categories are split or merged as understanding shifts. If each change overwrites the last, nobody can say what an earlier conclusion rested on. SRS keeps identities stable while the words around them change, so new understanding is built on the old instead of replacing it.
+
+
+### From conversation to record
+
+Meaning starts informal: in a meeting, a call or a voice note, long before anyone knows what it will become. SRS keeps as much of that as it can.
+
+The words are held as spoken, dated, with who said them and how. Structure comes later and in layers. A passage is linked to the decision it shaped. A remark from weeks ago turns out to be evidence for a choice made today. A suggestion becomes firm only when a person affirms it.
+
+The formal record never replaces the conversation it came from; it points back to it. The reasons survive with the decision, and anyone can go back to how it sounded when it was first said.
+
+We are trying to keep the data warm, in the sense Nora Bateson gives [Warm Data](https://batesoninstitute.org/warm-data-labs): information about the relationships that hold a system together, kept in the contexts that give it meaning. Moving from informal to formal is where that warmth is usually lost, so it is where SRS takes the most care.
 
 
 ### Records are the source. Documents are projections.
@@ -69,6 +82,8 @@ Groups that govern themselves (co-ops, collectives, communities, teams) make dec
 If the record of those decisions lives inside a platform, the platform holds the memory, sets the vocabulary and can take both away. SRS keeps the record in plain files the group owns, in types the group defined, readable by every participant, human or not.
 
 Decision sovereignty is the property this protects: the group decides what it decided, why, and what follows from it, and can show it later.
+
+Research keeps adding to itself. SRS keeps the provenance and the integrity of a growing picture, so each new understanding stands on what came before instead of replacing it.
 
 SRS was first built to support [μDemocracy](https://mudemocracy.org), and stands on its own.
 

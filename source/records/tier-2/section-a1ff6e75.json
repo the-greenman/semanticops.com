@@ -9,10 +9,10 @@
     "slug": "why",
     "eyebrow": "Why",
     "lede": "Groups that govern themselves keep their memory in files they own, in types they defined.",
-    "body": "Groups that govern themselves (co-ops, collectives, communities, teams) make decisions together. More and more, they make them alongside agents that draft, summarise and act.\n\nIf the record of those decisions lives inside a platform, the platform holds the memory, sets the vocabulary and can take both away. SRS keeps the record in plain files the group owns, in types the group defined, readable by every participant, human or not.\n\nDecision sovereignty is the property this protects: the group decides what it decided, why, and what follows from it, and can show it later.\n\nSRS was first built to support [μDemocracy](https://mudemocracy.org), and stands on its own."
+    "body": "Groups that govern themselves (co-ops, collectives, communities, teams) make decisions together. More and more, they make them alongside agents that draft, summarise and act.\n\nIf the record of those decisions lives inside a platform, the platform holds the memory, sets the vocabulary and can take both away. SRS keeps the record in plain files the group owns, in types the group defined, readable by every participant, human or not.\n\nDecision sovereignty is the property this protects: the group decides what it decided, why, and what follows from it, and can show it later.\n\nResearch keeps adding to itself. SRS keeps the provenance and the integrity of a growing picture, so each new understanding stands on what came before instead of replacing it.\n\nSRS was first built to support [μDemocracy](https://mudemocracy.org), and stands on its own."
   },
   "createdAt": "2026-10-07T19:33:51.844065868+00:00",
-  "updatedAt": "2026-10-07T19:33:51.844071968+00:00",
+  "updatedAt": "2026-12-10T10:34:03.635289390+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "claude-code"

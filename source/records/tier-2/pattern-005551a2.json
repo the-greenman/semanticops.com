@@ -1,0 +1,23 @@
+{
+  "instanceId": "005551a2-e4b3-4b99-beab-734063dc92f4",
+  "typeId": "9b5f45da-3fd8-432f-9b75-2bba9166db19",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.site",
+  "typeName": "pattern",
+  "fieldValues": {
+    "title": "Feedback that stays with the paragraph",
+    "slug": "paragraph-feedback",
+    "pattern": "A person writes a long piece over weeks, changing its order and wording as the argument settles. Readers and an AI assistant leave feedback along the way: suggestions, objections, questions and evidence.",
+    "symptoms": "- A margin comment is pinned to a span of text. When the text is rewritten or moved, the comment drifts or is lost.\n- A move breaks the hand-over between paragraphs, and nothing records which paragraph a line used to lead into.\n- Text that is cut is gone, so an earlier shape of the argument is hard to get back.\n- Feedback and the evidence it rests on live in different places.",
+    "mechanism": "- **A paragraph is a record.** Its id stays the same when its words or its position change.\n- **A comment is a record** linked to exactly one paragraph by `comments-on`, with a kind such as suggestion, objection, evidence, question or task. Rewriting or moving the paragraph keeps the comment attached.\n- **Order is an arrangement in a container**, kept apart from the paragraphs, so reordering is one change and a comment can be about order.\n- **Draft, bin and snapshots are containers** kept beside the piece, so taking text out or going back is a change to records, not a loss.\n- **Evidence is related, not pasted.** A source record `evidences` a paragraph, so a comment can point at what is attached and how strong it is.\n- **The words stay the author's.** Comments sit beside the paragraphs. That an agent comments and does not rewrite is the repository's own governance, as in the pattern where an agent annotates and never edits.",
+    "case": "An essay on a community garden has a paragraph P3, \"Why volunteers leave\". A reader adds comment C1 (evidence) that points at survey S1, and comment C2 (suggestion): \"swap P3 and P4\". The author swaps them, and C1 and C2 still point at P3. The last line of P2 led into P3 and now leads into nothing, so comment C3 on P2 says so. Before: margin notes slide off the text they were about. After: every comment keeps its paragraph."
+  },
+  "createdAt": "2026-12-09T21:43:57.331469679+00:00",
+  "updatedAt": "2026-12-09T21:43:57.331471381+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
