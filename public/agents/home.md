@@ -100,6 +100,8 @@ srs mcp serve --repo meeting
 
 When the understanding changed, the old names were kept and anything worked out from them was marked for checking. Nothing was lost on the way, and the repository is still growing. [Follow the research case](/patterns#research-case).
 
+This site is another. Every page here is drawn from the records of one SRS repository, and the same records are published for agents: read [this page as data](/agents/home.md), or see [how the two surfaces are made](/ai#agents-as-data).
+
 
 ### Read it, run it, argue with it
 

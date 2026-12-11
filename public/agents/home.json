@@ -299,7 +299,7 @@
         "title": "How one repository grew",
         "eyebrow": "In use",
         "lede": "μ.democracy is research into the craft that lets people act together to bring about change. Its repository started as a single statement of purpose and grew, layer by layer, into a [published story](https://mudemocracy.org/small-democracy) with open data behind it.",
-        "body": "When the understanding changed, the old names were kept and anything worked out from them was marked for checking. Nothing was lost on the way, and the repository is still growing. [Follow the research case](/patterns#research-case)."
+        "body": "When the understanding changed, the old names were kept and anything worked out from them was marked for checking. Nothing was lost on the way, and the repository is still growing. [Follow the research case](/patterns#research-case).\n\nThis site is another. Every page here is drawn from the records of one SRS repository, and the same records are published for agents: read [this page as data](/agents/home.md), or see [how the two surfaces are made](/ai#agents-as-data)."
       }
     },
     {
