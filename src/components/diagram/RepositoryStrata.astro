@@ -1,0 +1,102 @@
+---
+import Canvas from "./Canvas.astro";
+import Disc from "./Disc.astro";
+import Figure from "./Figure.astro";
+import Link from "./Link.astro";
+import Page from "./Page.astro";
+import RingNode from "./RingNode.astro";
+
+/**
+ * How one repository grew, as strata: the first layer at the bottom, each later layer
+ * built on the ones beneath it, the published story on top. Beside the stack, the
+ * vocabulary changes (a new name supersedes an old one) and every layer stays in place.
+ */
+interface Props {
+  number?: number;
+  caption?: string;
+  id?: string;
+  /** The six layers, first (bottom) to last (top). */
+  layers?: [string, string, string, string, string, string];
+  /** The vocabulary change: its heading, the old and new names, the relation, and what it left alone. */
+  change?: string;
+  oldName?: string;
+  newName?: string;
+  supersedes?: string;
+  kept?: string;
+  grid?: boolean;
+  motion?: boolean;
+}
+
+const {
+  number = 3,
+  caption = "A repository grows in layers, each built on the ones beneath. When the vocabulary changes, the layers stay.",
+  id = "dg-strata",
+  layers = ["1 words: dated notes", "2 sources and quotations", "3 claims and arguments", "4 essays", "5 datasets", "6 the published story"],
+  change = "then the names changed",
+  oldName = "markers",
+  newName = "six capacities",
+  supersedes = "supersedes",
+  kept = "nothing beneath was lost",
+  grid = true,
+  motion = false,
+} = Astro.props;
+
+const title = "A repository grown in layers";
+const desc = `From the bottom up: ${layers.join("; ")}. Each layer links down to the one it was built on. Beside the stack: ${change}, "${newName}" ${supersedes} "${oldName}", and ${kept}.`;
+
+// Wide: rows from the bottom (layer 1) to the top (layer 6), 60 apart.
+const wy = (layer: number) => 392 - layer * 60;
+// Narrow: the same order, the story at the top; a label line, then its row of marks.
+const ny = (layer: number) => 446 - layer * 78;
+---
+
+<Figure {number} {caption} {grid} {motion}>
+  <Canvas layout="wide" {id} {title} {desc} viewBox="0 0 760 420">
+    {layers.map((text, i) => <text class="dg-text" x={20} y={wy(i)} dominant-baseline="central">{text}</text>)}
+    <Link x1={500} y1={wy(1)} x2={500} y2={wy(0)} arrow="end" inset={8} insetEnd={10} />
+    <Link x1={350} y1={wy(1)} x2={300} y2={wy(1)} arrow="end" inset={8} insetEnd={11} />
+    <Link x1={450} y1={wy(1)} x2={400} y2={wy(1)} arrow="end" inset={8} insetEnd={11} />
+    <Link x1={350} y1={wy(2)} x2={350} y2={wy(1)} arrow="end" inset={12} insetEnd={9} />
+    <Link x1={450} y1={wy(2)} x2={450} y2={wy(1)} arrow="end" inset={12} insetEnd={9} />
+    <Link x1={400} y1={wy(3)} x2={350} y2={wy(2)} arrow="end" inset={10} insetEnd={13} />
+    <Link x1={400} y1={wy(3)} x2={450} y2={wy(2)} arrow="end" inset={10} insetEnd={13} />
+    <Link x1={320} y1={wy(4)} x2={300} y2={wy(1)} arrow="end" inset={10} insetEnd={11} />
+    <Link x1={400} y1={wy(5) + 34} x2={400} y2={wy(3)} tone="ink" arrow="end" inset={4} insetEnd={11} />
+    <Link x1={380} y1={wy(5) + 34} x2={320} y2={wy(4)} tone="ink" arrow="end" inset={4} insetEnd={11} />
+    <Link x1={420} y1={wy(5) + 34} x2={460} y2={wy(4)} tone="ink" arrow="end" inset={4} insetEnd={11} />
+    {[300, 350, 400, 450, 500].map((x) => <Disc cx={x} cy={wy(0)} r={8} tone="note" />)}
+    {[300, 400].map((x) => <RingNode cx={x} cy={wy(1)} r={9} tone="ink" inner="dot" />)}
+    {[350, 450, 500].map((x) => <Disc cx={x} cy={wy(1)} r={7} tone="record" />)}
+    {[350, 450].map((x) => <Disc cx={x} cy={wy(2)} r={11} tone="record" />)}
+    <Disc cx={400} cy={wy(3)} r={9} tone="record" />
+    {[320, 460].map((x) => <Disc cx={x} cy={wy(4)} r={9} tone="record" />)}
+    <Page x={372} y={wy(5) - 36} w={56} h={68} lines={4} />
+    <text class="dg-text dg-text--muted" x={600} y={150} text-anchor="middle">{change}</text>
+    <Link x1={600} y1={196} x2={600} y2={280} tone="structure" arrow="end" inset={13} insetEnd={12} />
+    <text class="dg-text dg-text--muted" x={614} y={240} dominant-baseline="central">{supersedes}</text>
+    <Disc cx={600} cy={196} r={11} tone="structure" />
+    <text class="dg-text" x={620} y={196} dominant-baseline="central">{newName}</text>
+    <Disc cx={600} cy={280} r={10} tone="structure" hollow />
+    <text class="dg-text" x={620} y={280} dominant-baseline="central">{oldName}</text>
+    <text class="dg-text dg-text--muted" x={540} y={wy(0)} dominant-baseline="central">{kept}</text>
+  </Canvas>
+  <Canvas layout="narrow" {id} {title} {desc} viewBox="0 0 340 640">
+    {[0, 1, 2, 3, 4].map((i) => <Link x1={30} y1={ny(i + 1) + 28} x2={30} y2={ny(i) + 28} arrow="end" inset={12} insetEnd={12} />)}
+    {layers.map((text, i) => <text class="dg-text" x={14} y={ny(i)} dominant-baseline="central">{text}</text>)}
+    {[30, 74, 118, 162, 206].map((x) => <Disc cx={x} cy={ny(0) + 28} r={8} tone="note" />)}
+    {[30, 118].map((x) => <RingNode cx={x} cy={ny(1) + 28} r={9} tone="ink" inner="dot" />)}
+    {[74, 162, 206].map((x) => <Disc cx={x} cy={ny(1) + 28} r={7} tone="record" />)}
+    {[30, 74].map((x) => <Disc cx={x} cy={ny(2) + 28} r={10} tone="record" />)}
+    <Disc cx={30} cy={ny(3) + 28} r={9} tone="record" />
+    {[30, 74].map((x) => <Disc cx={x} cy={ny(4) + 28} r={9} tone="record" />)}
+    <Page x={14} y={ny(5) + 12} w={32} h={38} lines={3} />
+    <text class="dg-text dg-text--muted" x={14} y={520}>{change}</text>
+    <Disc cx={30} cy={552} r={10} tone="structure" />
+    <text class="dg-text" x={50} y={552} dominant-baseline="central">{newName}</text>
+    <Link x1={30} y1={552} x2={30} y2={604} tone="structure" arrow="end" inset={12} insetEnd={11} />
+    <text class="dg-text dg-text--muted" x={44} y={578} dominant-baseline="central">{supersedes}</text>
+    <Disc cx={30} cy={604} r={9} tone="structure" hollow />
+    <text class="dg-text" x={50} y={604} dominant-baseline="central">{oldName}</text>
+    <text class="dg-text dg-text--muted" x={326} y={630} text-anchor="end">{kept}</text>
+  </Canvas>
+</Figure>
