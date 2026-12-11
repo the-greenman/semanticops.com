@@ -74,6 +74,8 @@ const looks: Record<string, Look> = {
   // The worked example sits in a band of its own, right after the hero.
   "worked-example": { band: "page", visual: "WorkedExample" },
   problem: { ledeAs: "quote" },
+  // The six steps, shown once on one meeting: note, decision, tasks, two readings.
+  "home:how-you-work": { visual: "WorkedExample" },
   idea: { band: "ink", visual: "ProjectionFan" },
   "one-core": { visual: "CapabilityStack" },
   "agents-as-data": { band: "ink", visual: "TwoSurfaces" },
