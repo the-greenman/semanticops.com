@@ -1,0 +1,21 @@
+{
+  "instanceId": "10a7a1b7-5f46-46cf-83b3-33c084d4ffe2",
+  "typeId": "a17e2e07-6dd3-4f47-b71b-080cd7f7918d",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.site",
+  "typeName": "section",
+  "fieldValues": {
+    "title": "The essay editor: you write, agents annotate",
+    "slug": "essay-editor",
+    "eyebrow": "A tool",
+    "lede": "The [SemanticOps essay editor](https://essay.semanticops.com) is a way of writing with agents while keeping their work separate from yours.",
+    "body": "You write the paragraphs. An agent works around them: it titles untitled paragraphs, links sources and problems, raises counter-claims, and answers your comments in a thread beside the paragraph. It does not rewrite the text.\n\nThe separation is held in the records. Each paragraph is a record. Each comment is its own record, linked to one paragraph, with a kind such as evidence, suggestion or objection. What you wrote and what an agent added stay apart, so you can read either on its own, decide what to take, and remove the rest without touching your words.\n\nSRS does not enforce this. It is a choice the editor makes, and one a group can make for its own work. [The pattern in general form](/patterns#agent-annotates)."
+  },
+  "createdAt": "2026-12-11T14:46:50.110501782+00:00",
+  "updatedAt": "2026-12-11T14:46:50.110513376+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

@@ -3,7 +3,7 @@
 
 ### Working with AI
 
-Information in an age of AI: SRS holds depth, not proof. Then how agents work with the records: a small model on a small job, writes checked by the tools, and this site read as data.
+Information in an age of AI: SRS holds depth, not proof. Then how agents work with the records: a small model on a small job, writes checked by the tools, an editor where agents annotate and you write, and this site read as data.
 
 
 ### Information in an age of AI
@@ -61,6 +61,17 @@ The defence is to make the tool the only door. A write goes through [a tool](/ar
 **spec_link**: https://github.com/the-greenman/srs-rust
 
 **Depends on**: Agents and MCP
+
+
+### The essay editor: you write, agents annotate
+
+The [SemanticOps essay editor](https://essay.semanticops.com) is a way of writing with agents while keeping their work separate from yours.
+
+You write the paragraphs. An agent works around them: it titles untitled paragraphs, links sources and problems, raises counter-claims, and answers your comments in a thread beside the paragraph. It does not rewrite the text.
+
+The separation is held in the records. Each paragraph is a record. Each comment is its own record, linked to one paragraph, with a kind such as evidence, suggestion or objection. What you wrote and what an agent added stay apart, so you can read either on its own, decide what to take, and remove the rest without touching your words.
+
+SRS does not enforce this. It is a choice the editor makes, and one a group can make for its own work. [The pattern in general form](/patterns#agent-annotates).
 
 
 ### Agents read this site as data

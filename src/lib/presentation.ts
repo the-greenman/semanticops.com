@@ -91,6 +91,7 @@ const looks: Record<string, Look> = {
   "markdown-decays": { visual: "RenameDrift" },
   "claims-with-sources": { visual: "ClaimChain" },
   "agent-annotates": { visual: "AgentAnnotates" },
+  "essay-editor": { visual: "AgentAnnotates" },
   "standard-as-records": { visual: "RecordsToDocument" },
   // A real repository, after the invented cases.
   "essay-as-records": { visual: "EssayAsRecords" },
