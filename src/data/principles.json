@@ -21,7 +21,7 @@
         "title": "Transfer knowledge intact",
         "eyebrow": "Purpose",
         "lede": "SRS exists for one reason: to transfer a complex unit of knowledge, intact, from one mind or system to another.",
-        "body": "Not a file, not a message, not a row in a database: a unit of knowledge with its meaning attached. It preserves declared meaning and context, giving the receiver a better basis for interpretation. Everything else in the system is in service of that.\n\nTwo responsibilities follow. Transfer knowledge in layers, so it can be received without overload. And structure it with shared building blocks, so its meaning can be shared. A Type's required Fields mean a unit of knowledge cannot be transferred half-formed."
+        "body": "The unit is more than a file, a message or a row in a database: it carries its meaning with it. SRS preserves the declared meaning and context, so the receiver has a better basis for interpretation.\n\nTwo responsibilities follow. Transfer knowledge in layers, so it can be received without overload. And structure it with shared building blocks, so its meaning can be shared. A Type's required Fields mean a unit of knowledge cannot be transferred half-formed."
       }
     },
     {
@@ -32,7 +32,7 @@
         "slug": "depth-without-overload",
         "title": "Depth without overload",
         "claim": "Give the receiver enough context to understand, and never more than they can take in.",
-        "explanation": "Depth of context and freedom from overload pull against each other, and SRS keeps both. Knowledge is layered and drillable: a meaningful surface that can be entered progressively, deeper on demand. In the model, a Container's outline is the surface and the records nested beneath an entry are the depth. Going deeper adds detail. It does not change the story."
+        "explanation": "Depth of context and freedom from overload pull against each other, and SRS keeps both. Knowledge is layered: a surface that makes sense on its own, with more beneath it when you ask. In the model, a Container's outline is the surface and the records nested beneath an entry are the depth. Going deeper adds detail without changing the story."
       }
     },
     {
@@ -54,7 +54,7 @@
         "slug": "no-control-hierarchy",
         "title": "No engineered control hierarchy",
         "claim": "The model must not presume who is in charge, who approves, or how a group is organised. Structure describes knowledge, never authority.",
-        "explanation": "Most collaboration tools quietly encode the structure of the organisation that built them: Conway's law made permanent in software. SRS is designed not to. Its structure comes from the knowledge being shared, not from a chain of command baked into the format. Relations are claims about knowledge, not control flow."
+        "explanation": "Most collaboration tools encode the structure of the organisation that built them: Conway's law, fixed in software. SRS is designed not to. Its structure comes from the knowledge being shared, not from a chain of command baked into the format. Relations are claims about knowledge, not control flow."
       }
     },
     {
@@ -65,7 +65,7 @@
         "slug": "data-sovereignty",
         "title": "Data sovereignty",
         "claim": "The people who create knowledge own it. It is portable and readable without permission from any central service or vendor.",
-        "explanation": "Sovereignty is structural, not aspirational. A repository is a folder of plain JSON files, and its definitions travel with it. Reading it depends on no service staying in business."
+        "explanation": "A repository is a folder of plain JSON files, and its definitions travel with it. Reading it depends on no service staying in business."
       }
     },
     {
@@ -75,7 +75,7 @@
       "fields": {
         "slug": "decision-sovereignty",
         "title": "Decision sovereignty",
-        "claim": "Groups decide for themselves how they organise, govern, and act on their knowledge. SRS supplies the substrate for those decisions; it does not make them, and it does not lock them in.",
+        "claim": "Groups decide for themselves how they organise, govern, and act on their knowledge. SRS supplies the substrate for those decisions. It does not make them, and it does not lock them in.",
         "explanation": "SRS records what was decided and why. It never takes the decision, and it carries no roles or approvals that would decide on a group's behalf."
       }
     },
@@ -88,7 +88,7 @@
         "title": "Pairs we keep",
         "eyebrow": "Held, not settled",
         "lede": "Some principles come as pairs. SRS does not pick a winner. It holds both, and a specific mechanism holds each pair.",
-        "body": "Depth without overload is the first. The other pairs are held the same way. None is a slogan to balance by feel: each is held by something concrete in the data model, so you can check it."
+        "body": "Depth without overload is the first. The other pairs are held the same way. Each is held by something concrete in the data model, so you can check it."
       }
     },
     {
@@ -112,7 +112,7 @@
         "slug": "one-source-two-readers",
         "title": "One source, two readers",
         "claim": "The same records serve people and agents, each through a surface built for them.",
-        "explanation": "Facts live once, as records, and a Composition projects them for each reader. People read a projection designed for people. Agents read the records as data, through tools or as files, with no scraping. Neither surface is a degraded copy of the other, because neither is the source.",
+        "explanation": "Facts live once, as records, and a Composition projects them for each reader. People read a projection designed for people. Agents read the records as data, through tools or as files, with no scraping. Neither surface is a cut-down copy of the other: both come from the records.",
         "pole_a": "One source",
         "pole_b": "Two readers"
       }
@@ -165,7 +165,7 @@
         "title": "When two designs both work",
         "eyebrow": "Design preferences",
         "lede": "These preferences choose between designs that both work. Each is stated as this over that.",
-        "body": "They are defaults, not laws. Each applies to a specific part of the model, and the explanation names that part."
+        "body": "They are defaults. Each applies to a specific part of the model, and the explanation names that part."
       }
     },
     {
@@ -252,7 +252,7 @@
       "fields": {
         "slug": "portability-over-possession",
         "title": "Portability over possession",
-        "claim": "A capability that exists only in place is captivity.",
+        "claim": "Nothing should work only inside one tool or one place.",
         "explanation": "If the only way to use a feature is inside one tool or one place, the tool owns the knowledge. Every held construct has a form that travels: a repository, a package, a single file."
       }
     },
@@ -264,7 +264,7 @@
         "slug": "preserve-what-you-cannot",
         "title": "Understand what you can, preserve what you cannot",
         "claim": "A conforming tool keeps data it does not understand intact.",
-        "explanation": "An extension a tool does not implement, or a field it has never seen, is carried through unchanged and not dropped. Recognition is optional. Preservation is not."
+        "explanation": "An extension a tool does not implement, or a field it has never seen, is carried through unchanged and not dropped. A tool may ignore what it does not recognise, but it must not lose it."
       }
     },
     {

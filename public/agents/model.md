@@ -123,7 +123,7 @@ Free text with no Type, for capture before structure.
 
 A Note holds named sections of free text and is bound to no Type. It exists so that capture is never blocked by structure: write first, decide later what the knowledge is.
 
-Maturity is a ladder, not a gate. A Note stays a Note for as long as that is useful, and nothing is lost when it becomes something firmer.
+A Note stays a Note for as long as that is useful, and nothing is lost when it becomes something firmer.
 
 **Example (JSON)**: {
   "instanceId": "11111111-1111-4111-8111-111111111111",
@@ -174,7 +174,7 @@ Meaning starts informal: in a meeting, a call or a voice note, long before anyon
 
 Words can be kept as spoken, dated, with who said them and how. Structure can come later and in layers. A note can graduate into records, and the note stays, linked to what was made from it. A passage can be linked to the decision it shaped, and a remark from weeks ago can be linked as evidence for a choice made today.
 
-The formal record does not have to replace the conversation it came from; it can point back to it. The reasons can survive with the decision, and anyone can go back to how it sounded when it was first said.
+The formal record does not have to replace the conversation it came from. It can point back to it. The reasons can survive with the decision, and anyone can go back to how it sounded when it was first said.
 
 We are trying to keep the data warm, in the sense Nora Bateson gives [Warm Data](https://batesoninstitute.org/warm-data-labs): information about the relationships that hold a system together, kept in the contexts that give it meaning. Moving from informal to formal is where that warmth is usually lost. The format is built so that it does not have to be: the informal and the formal sit side by side, joined by links. How a group moves between them is up to the group.
 
@@ -245,7 +245,7 @@ records/          one JSON file per Note or Record
 relations/        one JSON file per Relation
 ```
 
-The directory tree is authoritative: a file under `records/` is a member. Sovereignty is structural, not aspirational. This is a folder. It diffs in git, opens in any editor and needs no service to read.
+The directory tree is authoritative: a file under `records/` is a member. This is a folder. It diffs in git, opens in any editor and needs no service to read.
 
 Every repository has a root container, named in the manifest, that is its identity and the top of its navigation.
 
@@ -265,7 +265,7 @@ Every repository has a root container, named in the manifest, that is its identi
 
 ### Validation
 
-Diagnostics are data.
+Problems come back as data a tool can act on.
 
 Validation checks every file against its schema, every Record against its Type and every reference against the repository. Problems come back as a list of diagnostics: structured data that a tool or an agent can act on. A command that ran exits with code 0 whether or not the data is valid, so check `ok` and the diagnostics, not the exit code. Success carries `payload.diagnostics` and a summary. Failure carries the same payload, the diagnostics again as plain lines, and an `errors` list in which every entry has a stable `code`: branch on the code, never on the message text.
 

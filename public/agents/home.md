@@ -3,7 +3,7 @@
 
 ### Home
 
-SRS is an open file format for knowledge that keeps changing: structured enough to analyse, open enough to grow, and readable by people and AI alike. This site is generated from the records of an SRS repository.
+SRS is an open file format for knowledge that keeps changing: structured enough to analyse, open enough to grow, and readable by people and by AI. This site is generated from the records of an SRS repository.
 
 
 ### Structured enough to analyse. Open enough to grow.
@@ -51,7 +51,7 @@ A PDF holds a document's presentation intact as it travels. SRS holds its meanin
 
 A team writes up its weekly planning meeting. From that note come a decision, with its reasons, and two tasks. Each task links to the decision, and the decision links back to the note, which is kept as written.
 
-That is the whole method, and each piece has a name:
+Each piece has a name:
 
 - **Note.** What was said or written, kept as it was.
 - **Type.** The shape you give a kind of thing once a pattern emerges. Here a decision has a statement and its reasons. SRS does not ship a fixed schema: you define the types your work needs, when it needs them.

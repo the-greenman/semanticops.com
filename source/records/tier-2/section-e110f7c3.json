@@ -9,9 +9,9 @@
     "slug": "design-preferences",
     "eyebrow": "Design preferences",
     "lede": "These preferences choose between designs that both work. Each is stated as this over that.",
-    "body": "They are defaults, not laws. Each applies to a specific part of the model, and the explanation names that part."
+    "body": "They are defaults. Each applies to a specific part of the model, and the explanation names that part."
   },
   "createdAt": "2026-10-05T19:18:40.418229663+00:00",
-  "updatedAt": "2026-10-05T19:18:40.418234131+00:00",
+  "updatedAt": "2026-12-11T15:21:32.802021027+00:00",
   "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
 }

@@ -9,9 +9,9 @@
     "slug": "first-consumer",
     "eyebrow": "First consumer",
     "lede": "μ.democracy is the first consumer of SRS.",
-    "body": "It uses the standard for decision practice, which makes it the first test of whether the model holds up outside the specification. What μ.democracy needs from SRS is what SRS is tested against. Visit [mudemocracy.org](https://mudemocracy.org)."
+    "body": "It uses the standard for decision practice, which makes it the first test of whether the model holds up outside the specification. SRS is tested against what μ.democracy needs. Visit [mudemocracy.org](https://mudemocracy.org)."
   },
   "createdAt": "2026-10-05T19:18:40.597008080+00:00",
-  "updatedAt": "2026-12-11T14:28:21.662640606+00:00",
+  "updatedAt": "2026-12-11T15:21:33.000768407+00:00",
   "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
 }

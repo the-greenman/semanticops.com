@@ -5,12 +5,12 @@
   "typeNamespace": "com.semanticops.site",
   "typeName": "principle",
   "fieldValues": {
-    "claim": "A capability that exists only in place is captivity.",
+    "claim": "Nothing should work only inside one tool or one place.",
     "title": "Portability over possession",
     "slug": "portability-over-possession",
     "explanation": "If the only way to use a feature is inside one tool or one place, the tool owns the knowledge. Every held construct has a form that travels: a repository, a package, a single file."
   },
   "createdAt": "2026-10-05T19:18:43.167107543+00:00",
-  "updatedAt": "2026-10-05T19:18:43.167113040+00:00",
+  "updatedAt": "2026-12-11T15:21:32.193986340+00:00",
   "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
 }
