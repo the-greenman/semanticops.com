@@ -7,11 +7,11 @@
   "fieldValues": {
     "title": "Records are the source. Documents are projections.",
     "slug": "idea",
-    "eyebrow": "The idea",
+    "eyebrow": "Source and projection",
     "lede": "Records are the source of truth: the authoritative stored representation. Rendered documents are projections of those records: derived, never authoritative.",
     "body": "Instead of writing a document and hoping its structure can be recovered later, SRS captures knowledge as small, typed, addressable records with explicit relations between them. You decide how records become a document, and the document can be regenerated at any time. Edits go into the records, never into the output.\n\nThis site works that way. Every page, and every file agents read, is generated from records in an SRS repository."
   },
   "createdAt": "2026-10-05T19:18:39.754391548+00:00",
-  "updatedAt": "2026-12-11T13:32:08.325882794+00:00",
+  "updatedAt": "2026-12-11T15:06:45.973798406+00:00",
   "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
 }

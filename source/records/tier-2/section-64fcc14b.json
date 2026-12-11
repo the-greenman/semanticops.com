@@ -9,9 +9,9 @@
     "slug": "model-intro",
     "eyebrow": "The model",
     "lede": "SRS does all its work with a few constructs. Each is a definition you can read, a file you can inspect and a rule a tool can check.",
-    "body": "The worked example below is a real repository, and every example on this page is trimmed from it. A meeting note graduates into a decision, two tasks depend on the decision, and a container puts them in reading order. The specification uses the same mechanisms: it is itself an SRS repository.\n\nMeaning is defined in Fields and Types, held in Notes and Records, connected by Relations, bounded by Containers and distributed in Packages. What follows is the model in order."
+    "body": "The worked example is a real repository, and every example on this page is trimmed from it. A meeting note graduates into a decision, two tasks depend on the decision, and a container puts them in reading order. The specification uses the same mechanisms: it is itself an SRS repository.\n\nMeaning is defined in Fields and Types, held in Notes and Records, connected by Relations, bounded by Containers and distributed in Packages. What follows is the model in order."
   },
   "createdAt": "2026-10-05T19:18:40.178393306+00:00",
-  "updatedAt": "2026-12-11T12:25:10.703762259+00:00",
+  "updatedAt": "2026-12-11T15:06:45.833435634+00:00",
   "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
 }
