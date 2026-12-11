@@ -23,9 +23,7 @@ Groups that govern themselves need a record that nobody else holds.
 
 Co-ops, collectives, communities and research teams make decisions together, and more and more alongside agents that draft, summarise and act. If the record lives inside a platform, the platform holds the memory and sets the vocabulary, and can take both away. SRS keeps the record in a file the group owns, in types the group defined, readable by every participant, human or not. It can sit alongside the systems a group already uses; it does not ask them to move.
 
-Holding the file is not the same as holding the meaning. Where sovereignty sits when agents do most of the writing is a question we are still working on. [See the open question](/patterns#where-sovereignty-lies).
-
-SRS was first built to support [μ.democracy](https://mudemocracy.org), and it stands on its own.
+Where sovereignty sits when agents do most of the writing is a question we are still working on. [See the open question](/patterns#where-sovereignty-lies).
 
 
 ### Contact
