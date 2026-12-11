@@ -3,7 +3,7 @@
 
 ### Working with AI
 
-Information in an age of AI: SRS holds depth, not proof. Context beneath each statement lets people and agents follow it back to where it came from.
+Information in an age of AI: SRS holds depth, not proof. Then how agents work with the records: a small model on a small job, writes checked by the tools, and this site read as data.
 
 
 ### Information in an age of AI
@@ -14,10 +14,61 @@ We used to assume a person wrote what we read. That assumption is gone. Anyone c
 
 What SRS holds instead is depth: layers of context beneath each statement. Claims can link to the evidence they rest on, the evidence can say how far it has been checked, and the definitions travel with the data, so an agent reading a record knows what each field means and how to write it. Depth is what lets a person follow a statement back to where it came from, and what lets an agent work inside the meanings a group has agreed.
 
-Working at the pace and scale AI makes possible means accepting that AI will miss the point, that data will be incomplete, and that some of it will be wrong or invented. One answer is to keep adding meaning over time: each source checked, each link made, each correction kept, each conversation held. SRS is a file format, not a method, but it is built to hold that kind of accumulation. Errors can be found when they sit among enough context to contradict them.
+Working at the pace and scale AI makes possible means accepting that AI will miss the point, that data will be incomplete, and that some of it will be wrong or invented. One answer is to keep adding meaning over time: each source checked, each link made, each correction kept, each conversation held. SRS is a file format, not a method, but it is built to hold that kind of accumulation. Errors can be found when they sit among enough context to contradict them. How a group builds that context, and what it decides it means, is up to the group.
 
-Because the structure is written down, the work can be shared out. A small model can take one narrow job and have its writes checked against the types. Work that needs judgement goes to a larger model or a person, and they all work on the same files. One agent can also work across several repositories at once, so separate cases can be searched together while each stays in its own file.
 
-Accumulated context is what makes wide exploration and synthesis possible, bringing far more material together than anyone could hold alone, while still supporting careful analysis of any single part. How a group builds that context, and what it decides it means, is up to the group.
+### Not every job needs the biggest model
+
+SRS writes the structure down, in the data. So a small model can take a small job and have its work checked, and the large model is kept for the work that needs judgement.
+
+Hand an agent a page of markdown and it has to work out the structure for itself: which line is a decision, and which task depends on it. A large model usually manages. A small one often guesses.
+
+In SRS the structure is written down. A record has a type. The type says which fields it needs, and each field says what goes in it. A relation has a type too. So you can give a small model one type and one job, like tagging meeting notes or sorting tasks. When it writes through the tools, the write is checked before it is saved. If it gets the shape wrong, it is told.
+
+The work that needs judgement goes to a larger model, or to a person. They all work on the same files. And because the meaning is in the records, you can swap one model for another, or run one on your own machine. The records stay the same.
+
+
+### Tools over mimicry
+
+**title**: Tools over mimicry
+
+**slug**: tools-over-mimicry
+
+**summary**: Tool-enforced contracts beat look-alike files.
+
+**body**: Agents imitate structure. Asked to add a record, an agent will readily write a JSON file that looks right, satisfies the format and skips validation and referential integrity. That is mimicry.
+
+The defence is to make the tool the only door. A write goes through [a tool](/architecture#agents-and-mcp) that enforces the repository's Type and relation contracts, and a rejected write returns diagnostics and writes nothing. For example, a write tool refuses a relation whose type the package does not define, and says why.
+
+**example**: {
+  "content": [
+    {
+      "type": "text",
+      "text": "relation validation failed for relation a145746d-dde0-4e91-9070-64a8bf3d1143: relation-type-unknown: E1: relation type 'owns' is not installed in the package"
+    }
+  ],
+  "structuredContent": {
+    "code": "relation-validation",
+    "message": "relation validation failed for relation a145746d-dde0-4e91-9070-64a8bf3d1143: relation-type-unknown: E1: relation type 'owns' is not installed in the package",
+    "details": {
+      "relationId": "a145746d-dde0-4e91-9070-64a8bf3d1143",
+      "message": "relation-type-unknown: E1: relation type 'owns' is not installed in the package"
+    }
+  },
+  "isError": true
+}
+
+**spec_link**: https://github.com/the-greenman/srs-rust
+
+**Depends on**: Agents and MCP
+
+
+### Agents read this site as data
+
+This site has two surfaces built from one source. People get the pages. Agents get the records.
+
+Every page is projected from an SRS repository, so an agent never needs to scrape HTML. [/llms.txt](/llms.txt) is the entry point. `/agents/<page>.md` and `/agents/<page>.json` carry each page as markdown and as JSON. [/agents/semanticops.srs](/agents/semanticops.srs) is the whole repository as one portable archive that an SRS client or MCP server can open and query.
+
+The same facts reach two readers. Each surface can be designed for its reader because the meaning lives in the records and not in either surface.
 
 

@@ -20,12 +20,12 @@
     {
       "page": "ai",
       "title": "Working with AI",
-      "summary": "Information in an age of AI: SRS holds depth, not proof. Context beneath each statement lets people and agents follow it back to where it came from."
+      "summary": "Information in an age of AI: SRS holds depth, not proof. Then how agents work with the records: a small model on a small job, writes checked by the tools, and this site read as data."
     },
     {
       "page": "architecture",
       "title": "Architecture",
-      "summary": "How SRS is layered: a standard independent of any implementation, one core consumed identically by every client, and tool-enforced contracts for agents."
+      "summary": "How SRS is layered: a standard independent of any implementation, one core consumed identically by every client, and the forms a repository travels in."
     },
     {
       "page": "principles",

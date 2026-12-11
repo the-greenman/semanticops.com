@@ -9,7 +9,7 @@
       "fields": {
         "slug": "architecture",
         "title": "Architecture",
-        "summary": "How SRS is layered: a standard independent of any implementation, one core consumed identically by every client, and tool-enforced contracts for agents."
+        "summary": "How SRS is layered: a standard independent of any implementation, one core consumed identically by every client, and the forms a repository travels in."
       }
     },
     {
@@ -21,44 +21,46 @@
         "title": "Layers that each stand alone",
         "eyebrow": "Architecture",
         "lede": "Meaning, expression and operation are separate planes, and each layer works without the layers above it.",
-        "body": "SRS is built so that the standard, the engine and the clients can each be replaced without rewriting the others. This page explains the layering, how agents use it, and why a tool is a safer door than a file."
+        "body": "SRS is built so that the standard, the engine and the clients can each be replaced without rewriting the others. How agents work with it is on [Working with AI](/ai)."
       }
     },
     {
-      "instanceId": "7c51c6f0-33a7-4000-874a-e998ae3ec2c3",
-      "type": "section",
-      "slug": "one-core",
+      "instanceId": "fc16656d-c300-4c0d-a76d-e87a67d54f89",
+      "type": "concept",
+      "slug": "three-planes",
       "fields": {
-        "slug": "one-core",
-        "title": "Implemented once, consumed the same everywhere",
-        "eyebrow": "One core, many surfaces",
-        "lede": "A capability is implemented once, in the core, and consumed identically by every client. Clients add presentation, never semantics.",
-        "body": "The core holds types and validation and does no I/O. One repository service wraps it. Adapters expose that service as a command line with a stable JSON contract, as WebAssembly bindings and as an MCP server. Clients, a browser editor and a VS Code extension, add presentation on top. There is no server to run and no database to host: the core works directly on the files.\n\nThe test: if two clients could ever disagree about the answer, the logic is in the wrong place."
+        "slug": "three-planes",
+        "title": "Three planes",
+        "summary": "Meaning, expression and operation.",
+        "body": "**Meaning** is what things are: the substrate, then definitions, then instances. **Expression** is how meaning becomes something to read: selection, then composition, then presentation, then projection. **Operation** is how people and agents act on it: the core service, then adapters, then clients.\n\nEach layer works without the layers above it. Meaning is complete without any expression, and expression is complete without any client. Meaning and expression are held apart on purpose: the same meaning can take many expressions, and no expression changes the meaning. That separation is what lets one source serve two readers."
       }
     },
     {
-      "instanceId": "42f5e32c-c949-4a96-8365-dca6811c5239",
-      "type": "section",
-      "slug": "sized-agents",
+      "instanceId": "f9ddb5c2-69e5-4d05-a14a-f12f35c15006",
+      "type": "concept",
+      "slug": "capability-layering",
       "fields": {
-        "slug": "sized-agents",
-        "title": "Not every job needs the biggest model",
-        "eyebrow": "Agents of every size",
-        "lede": "SRS writes the structure down, in the data. So a small model can take a small job and have its work checked, and the large model is kept for the work that needs judgement.",
-        "body": "Hand an agent a page of markdown and it has to work out the structure for itself: which line is a decision, and which task depends on it. A large model usually manages. A small one often guesses.\n\nIn SRS the structure is written down. A record has a type. The type says which fields it needs, and each field says what goes in it. A relation has a type too. So you can give a small model one type and one job, like tagging meeting notes or sorting tasks. When it writes through the tools, the write is checked before it is saved. If it gets the shape wrong, it is told.\n\nThe work that needs judgement goes to a larger model, or to a person. They all work on the same files. And because the meaning is in the records, you can swap one model for another, or run one on your own machine. The records stay the same."
-      }
-    },
-    {
-      "instanceId": "8a6035d6-c2ce-45ea-9dba-f4a5eaa16592",
-      "type": "section",
-      "slug": "agents-as-data",
-      "fields": {
-        "slug": "agents-as-data",
-        "title": "Agents read this site as data",
-        "eyebrow": "For agents",
-        "lede": "This site has two surfaces built from one source. People get the pages. Agents get the records.",
-        "body": "Every page is projected from an SRS repository, so an agent never needs to scrape HTML. [/llms.txt](/llms.txt) is the entry point. `/agents/<page>.md` and `/agents/<page>.json` carry each page as markdown and as JSON. [/agents/semanticops.srs](/agents/semanticops.srs) is the whole repository as one portable archive that an SRS client or MCP server can open and query.\n\nThe same facts reach two readers. Each surface can be designed for its reader because the meaning lives in the records and not in either surface."
-      }
+        "slug": "capability-layering",
+        "title": "Capability layering",
+        "summary": "Implemented once, consumed identically.",
+        "body": "A capability is implemented once, in the core, and consumed identically by every client. Clients add presentation, never semantics. There is no server to run and no database to host. The core works directly on the files. From the inside out: the core holds types and validation and does no I/O. One repository service wraps it. Adapters expose that service: a CLI with a stable JSON envelope, WebAssembly bindings and an MCP server. Clients such as a browser editor and a VS Code extension sit on the adapters.\n\nThe test: if two clients could ever disagree about the answer, the logic is in the wrong place.\n\nEvery adapter answers in the same envelope. A command that ran exits with code 0 either way, so check `ok`, not the exit code. A failure names each problem with a stable `code`, and a WebAssembly error or an MCP tool error carries the same code.",
+        "example": "{\n  \"ok\": true,\n  \"command\": \"repo validate\",\n  \"version\": \"0.1.0\",\n  \"payload\": {\n    \"diagnostics\": [],\n    \"summary\": {\n      \"checked\": 5,\n      \"errors\": 0,\n      \"warnings\": 0,\n      \"advisories\": 0\n    }\n  }\n}\n\n{\n  \"ok\": false,\n  \"command\": \"repo validate\",\n  \"version\": \"0.1.0\",\n  \"payload\": {\n    \"diagnostics\": [\n      {\n        \"severity\": \"error\",\n        \"path\": \"records/tier-2/decision-6e37d4fb.json\",\n        \"message\": \"missing required field key: title\"\n      }\n    ],\n    \"summary\": {\n      \"checked\": 5,\n      \"errors\": 1,\n      \"warnings\": 0,\n      \"advisories\": 0\n    }\n  },\n  \"diagnostics\": [\n    \"[records/tier-2/decision-6e37d4fb.json] missing required field key: title\"\n  ],\n  \"errors\": [\n    {\n      \"code\": \"unclassified\",\n      \"message\": \"[records/tier-2/decision-6e37d4fb.json] missing required field key: title\"\n    }\n  ]\n}",
+        "spec_link": "https://github.com/the-greenman/srs-rust"
+      },
+      "relations": [
+        {
+          "type": "depends-on",
+          "direction": "forward",
+          "label": "Depends on",
+          "targets": [
+            {
+              "instanceId": "81279595-537f-4b6d-b539-83b53d81b9a8",
+              "slug": "spec-independence",
+              "label": "Spec independence"
+            }
+          ]
+        }
+      ]
     },
     {
       "instanceId": "56f5d8bc-a999-4782-9786-17c8bd00a4cf",
@@ -96,44 +98,6 @@
       }
     },
     {
-      "instanceId": "f9ddb5c2-69e5-4d05-a14a-f12f35c15006",
-      "type": "concept",
-      "slug": "capability-layering",
-      "fields": {
-        "slug": "capability-layering",
-        "title": "Capability layering",
-        "summary": "Implemented once, consumed identically.",
-        "body": "A capability is implemented once, in the core, and consumed identically by every client. Clients add presentation, never semantics. There is no server to run and no database to host. The core works directly on the files. From the inside out: the core holds types and validation and does no I/O. One repository service wraps it. Adapters expose that service: a CLI with a stable JSON envelope, WebAssembly bindings and an MCP server. Clients such as a browser editor and a VS Code extension sit on the adapters.\n\nThe test: if two clients could ever disagree about the answer, the logic is in the wrong place.\n\nEvery adapter answers in the same envelope. A command that ran exits with code 0 either way, so check `ok`, not the exit code. A failure names each problem with a stable `code`, and a WebAssembly error or an MCP tool error carries the same code.",
-        "example": "{\n  \"ok\": true,\n  \"command\": \"repo validate\",\n  \"version\": \"0.1.0\",\n  \"payload\": {\n    \"diagnostics\": [],\n    \"summary\": {\n      \"checked\": 5,\n      \"errors\": 0,\n      \"warnings\": 0,\n      \"advisories\": 0\n    }\n  }\n}\n\n{\n  \"ok\": false,\n  \"command\": \"repo validate\",\n  \"version\": \"0.1.0\",\n  \"payload\": {\n    \"diagnostics\": [\n      {\n        \"severity\": \"error\",\n        \"path\": \"records/tier-2/decision-6e37d4fb.json\",\n        \"message\": \"missing required field key: title\"\n      }\n    ],\n    \"summary\": {\n      \"checked\": 5,\n      \"errors\": 1,\n      \"warnings\": 0,\n      \"advisories\": 0\n    }\n  },\n  \"diagnostics\": [\n    \"[records/tier-2/decision-6e37d4fb.json] missing required field key: title\"\n  ],\n  \"errors\": [\n    {\n      \"code\": \"unclassified\",\n      \"message\": \"[records/tier-2/decision-6e37d4fb.json] missing required field key: title\"\n    }\n  ]\n}",
-        "spec_link": "https://github.com/the-greenman/srs-rust"
-      },
-      "relations": [
-        {
-          "type": "depends-on",
-          "direction": "forward",
-          "label": "Depends on",
-          "targets": [
-            {
-              "instanceId": "81279595-537f-4b6d-b539-83b53d81b9a8",
-              "slug": "spec-independence",
-              "label": "Spec independence"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "instanceId": "fc16656d-c300-4c0d-a76d-e87a67d54f89",
-      "type": "concept",
-      "slug": "three-planes",
-      "fields": {
-        "slug": "three-planes",
-        "title": "Three planes",
-        "summary": "Meaning, expression and operation.",
-        "body": "**Meaning** is what things are: the substrate, then definitions, then instances. **Expression** is how meaning becomes something to read: selection, then composition, then presentation, then projection. **Operation** is how people and agents act on it: the core service, then adapters, then clients.\n\nEach layer works without the layers above it. Meaning is complete without any expression, and expression is complete without any client. Meaning and expression are held apart on purpose: the same meaning can take many expressions, and no expression changes the meaning. That separation is what lets one source serve two readers."
-      }
-    },
-    {
       "instanceId": "24f9e2ae-d8e0-4d08-b1b7-7ec2574f5bb6",
       "type": "concept",
       "slug": "agents-and-mcp",
@@ -155,33 +119,6 @@
               "instanceId": "f9ddb5c2-69e5-4d05-a14a-f12f35c15006",
               "slug": "capability-layering",
               "label": "Capability layering"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "instanceId": "1a0df941-9c8d-4e53-bc8e-a7a70bb657e4",
-      "type": "concept",
-      "slug": "tools-over-mimicry",
-      "fields": {
-        "slug": "tools-over-mimicry",
-        "title": "Tools over mimicry",
-        "summary": "Tool-enforced contracts beat look-alike files.",
-        "body": "Agents imitate structure. Asked to add a record, an agent will readily write a JSON file that looks right, satisfies the format and skips validation and referential integrity. That is mimicry.\n\nThe defence is to make the tool the only door. A write goes through a tool that enforces the repository's Type and relation contracts, and a rejected write returns diagnostics and writes nothing. For example, a write tool refuses a relation whose type the package does not define, and says why.",
-        "example": "{\n  \"content\": [\n    {\n      \"type\": \"text\",\n      \"text\": \"relation validation failed for relation a145746d-dde0-4e91-9070-64a8bf3d1143: relation-type-unknown: E1: relation type 'owns' is not installed in the package\"\n    }\n  ],\n  \"structuredContent\": {\n    \"code\": \"relation-validation\",\n    \"message\": \"relation validation failed for relation a145746d-dde0-4e91-9070-64a8bf3d1143: relation-type-unknown: E1: relation type 'owns' is not installed in the package\",\n    \"details\": {\n      \"relationId\": \"a145746d-dde0-4e91-9070-64a8bf3d1143\",\n      \"message\": \"relation-type-unknown: E1: relation type 'owns' is not installed in the package\"\n    }\n  },\n  \"isError\": true\n}",
-        "spec_link": "https://github.com/the-greenman/srs-rust"
-      },
-      "relations": [
-        {
-          "type": "depends-on",
-          "direction": "forward",
-          "label": "Depends on",
-          "targets": [
-            {
-              "instanceId": "24f9e2ae-d8e0-4d08-b1b7-7ec2574f5bb6",
-              "slug": "agents-and-mcp",
-              "label": "Agents and MCP"
             }
           ]
         }

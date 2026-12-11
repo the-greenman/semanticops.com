@@ -84,7 +84,6 @@ const looks: Record<string, Look> = {
   // The method, shown once on one meeting: note, decision, tasks, two readings.
   "home:how-you-work": { visual: "WorkedExample" },
   idea: { band: "ink", visual: "ProjectionFan" },
-  "one-core": { visual: "CapabilityStack" },
   "agents-as-data": { band: "ink", visual: "TwoSurfaces" },
   "try-it": { band: "ink" },
 
@@ -110,7 +109,6 @@ const looks: Record<string, Look> = {
   // ---- architecture
   "spec-independence": { glyph: "structure" },
   "capability-layering": { band: "ink", visual: "CapabilityStack" },
-  "tools-over-mimicry": { band: "ink" },
 
   // ---- principles
   "governing-core": { band: "ink", as: "headline" },
