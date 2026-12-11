@@ -89,11 +89,11 @@ A thin VS Code extension over the srs binary. Tree and navigator views, validati
 **Depends on**: srs-rust
 
 
-### μDemocracy
+### μ.democracy
 
-μDemocracy is the first consumer of SRS.
+μ.democracy is the first consumer of SRS.
 
-It uses the standard for decision practice, which makes it the first test of whether the model holds up outside the specification. What μDemocracy needs from SRS is what SRS is tested against. Visit [mudemocracy.org](https://mudemocracy.org).
+It uses the standard for decision practice, which makes it the first test of whether the model holds up outside the specification. What μ.democracy needs from SRS is what SRS is tested against. Visit [mudemocracy.org](https://mudemocracy.org).
 
 
 ### Where it is going

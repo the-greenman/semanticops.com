@@ -19,7 +19,7 @@ A capability is implemented once, in the core, and consumed identically by every
 
 The core holds types and validation and does no I/O. One repository service wraps it. Adapters expose that service as a command line with a stable JSON contract, as WebAssembly bindings and as an MCP server. Clients, a browser editor and a VS Code extension, add presentation on top. There is no server to run and no database to host: the core works directly on the files.
 
-The test: if two clients could ever disagree about the answer, the logic is in the wrong place. See [architecture](/architecture).
+The test: if two clients could ever disagree about the answer, the logic is in the wrong place.
 
 
 ### Not every job needs the biggest model
