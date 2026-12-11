@@ -89,11 +89,30 @@ A thin VS Code extension over the srs binary. Tree and navigator views, validati
 **Depends on**: srs-rust
 
 
-### μDemocracy
+### A memory agents keep for each other
 
-μDemocracy is the first consumer of SRS.
+Our agents write down what they learn about the code: decisions, working rules and traps. Each one points at the part of the system it is about. [Make one for your project](https://skill.semanticops.com/srs-memory/SKILL.md).
 
-It uses the standard for decision practice, which makes it the first test of whether the model holds up outside the specification. What μDemocracy needs from SRS is what SRS is tested against. Visit [mudemocracy.org](https://mudemocracy.org).
+
+### Give your coding agent a memory
+
+**title**: Give your coding agent a memory
+
+**slug**: try-memory
+
+**line**: Install a skill that keeps your project's decisions, conventions and known traps in an SRS repository your agent reads and writes. The script writes only into .claude/skills/srs-memory/ in your project and prints the next steps.
+
+**action_label**: Install the skill
+
+**command**: curl -fsSLO https://skill.semanticops.com/srs-memory/install.sh
+bash install.sh
+
+
+### μ.democracy
+
+μ.democracy is the first consumer of SRS.
+
+It uses the standard for decision practice, which makes it the first test of whether the model holds up outside the specification. What μ.democracy needs from SRS is what SRS is tested against. Visit [mudemocracy.org](https://mudemocracy.org).
 
 
 ### Where it is going

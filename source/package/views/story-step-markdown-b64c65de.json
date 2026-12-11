@@ -1,0 +1,35 @@
+{
+  "id": "b64c65de-e508-4ea4-a354-7dd80e3fe952",
+  "namespace": "com.semanticops.site",
+  "name": "story-step-markdown",
+  "version": 1,
+  "description": "Renders a story-step record: the title as the heading, then its caption.",
+  "fieldViews": [
+    {
+      "fieldId": "36b6e082-f7e1-4966-a6ca-91722d006256",
+      "order": 0,
+      "visible": false
+    },
+    {
+      "fieldId": "d5fcce40-0710-4b13-a3e3-9d43ad53be63",
+      "order": 1,
+      "visible": false
+    },
+    {
+      "fieldId": "20a91bc4-e0bf-406d-9f53-9f311ecced27",
+      "order": 2,
+      "labelMode": "none"
+    }
+  ],
+  "compatibleTypes": [
+    "com.semanticops.site/story-step"
+  ],
+  "exportConfig": {
+    "omitEmptyFields": true
+  },
+  "createdAt": "2026-12-11T13:44:08.898946116+00:00",
+  "aiGuidance": {
+    "purpose": "Controls how a story-step reads as markdown for agents. It never changes what the record means."
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/view.json"
+}

@@ -1,0 +1,90 @@
+---
+import BrokenRing from "./BrokenRing.astro";
+import Canvas from "./Canvas.astro";
+import Disc from "./Disc.astro";
+import Figure from "./Figure.astro";
+import Link from "./Link.astro";
+import { polar, wrap } from "./geometry";
+import type { Tone } from "./tones";
+
+/**
+ * A repository growing, drawn as the same repository five times: it starts as one statement
+ * of purpose, and each stage keeps everything inside it and adds a ring. The boundary is a
+ * broken ring that is redrawn wider each time, and the last one is still open: there is no
+ * finished state. The destination is the repository itself, never a document.
+ */
+interface Props {
+  number?: number;
+  caption?: string;
+  id?: string;
+  /** One label per stage, in order. */
+  stages?: [string, string, string, string, string];
+  grid?: boolean;
+  motion?: boolean;
+}
+
+const {
+  number = 3,
+  caption = "One repository at five moments. Each stage keeps everything inside it and adds a layer, and the last is still open.",
+  id = "dg-growth",
+  stages = ["1 a purpose", "2 the words", "3 sources and claims", "4 essays and data", "5 new names, still growing"],
+  grid = true,
+  motion = false,
+} = Astro.props;
+
+const title = "A repository growing, stage by stage";
+const desc = `The same repository drawn five times, each larger than the last and containing the one before: ${stages.join("; ")}. The last boundary is open.`;
+
+// The layers, from the centre out: how many marks, what they are, and how much of the circle they fill.
+const layers: { count: number; tone: Tone; fill: number }[] = [
+  { count: 5, tone: "note", fill: 1 },
+  { count: 9, tone: "record", fill: 1 },
+  { count: 13, tone: "record", fill: 1 },
+  // The newest layer is part-way round: it is still being written.
+  { count: 6, tone: "structure", fill: 0.4 },
+];
+
+/** Everything in the repository at `stage` (0 to 4), around a centre, at `k` times the base size. */
+function onion(stage: number, cx: number, cy: number, k: number) {
+  const marks = layers.slice(0, stage).flatMap((layer, i) => {
+    const r = (22 + i * 18) * k;
+    return Array.from({ length: layer.count }, (_, n) => ({ ...polar(cx, cy, r, -90 + (360 * layer.fill * n) / layer.count), tone: layer.tone }));
+  });
+  return { cx, cy, r: radius(stage, k), marks };
+}
+const radius = (stage: number, k: number) => (20 + stage * 18) * k;
+
+// Wide: left to right along one line. Narrow: top to bottom, labels beside.
+const GAP = 30;
+const place = (k: number, start: number) => {
+  let at = start;
+  return [0, 1, 2, 3, 4].map((s) => {
+    const r = radius(s, k);
+    const centre = at + r;
+    at = centre + r + GAP;
+    return centre;
+  });
+};
+const wide = place(1, 20).map((x, s) => onion(s, x, 116, 1));
+const narrow = place(0.8, 12).map((y, s) => onion(s, 92, y, 0.8));
+const widths = [9, 10, 13, 16, 20];
+---
+
+<Figure {number} {caption} {grid} {motion}>
+  <Canvas layout="wide" {id} {title} {desc} viewBox="0 0 740 290">
+    {wide.slice(1).map((o, i) => <Link x1={wide[i].cx + wide[i].r} y1={116} x2={o.cx - o.r} y2={116} tone="ink" arrow="end" inset={7} insetEnd={9} />)}
+    <Link x1={wide[4].cx + wide[4].r} y1={116} x2={736} y2={116} tone="ink" dashed arrow="end" inset={7} insetEnd={0} />
+    {wide.map((o, s) => <BrokenRing cx={o.cx} cy={o.cy} r={o.r} width={3} segments={s === 4 ? 3 : 4} gap={s === 4 ? 50 : 14} start={s === 4 ? 10 : -45} />)}
+    {wide.map((o) => <Disc cx={o.cx} cy={o.cy} r={6} tone="ink" knockout={0} />)}
+    {wide.flatMap((o) => o.marks.map((m) => <Disc cx={m.x} cy={m.y} r={4.5} tone={m.tone} knockout={0} />))}
+    {wide.flatMap((o, s) => wrap(stages[s], widths[s]).map((line, i) => <text class="dg-text" x={o.cx} y={236 + i * 20} text-anchor="middle">{line}</text>))}
+  </Canvas>
+  <Canvas layout="narrow" {id} {title} {desc} viewBox="0 0 340 600">
+    {narrow.slice(1).map((o, i) => <Link x1={92} y1={narrow[i].cy + narrow[i].r} x2={92} y2={o.cy - o.r} tone="ink" arrow="end" inset={6} insetEnd={8} />)}
+    <Link x1={92} y1={narrow[4].cy + narrow[4].r} x2={92} y2={596} tone="ink" dashed arrow="end" inset={6} insetEnd={0} />
+    {narrow.map((o, s) => <BrokenRing cx={o.cx} cy={o.cy} r={o.r} width={3} segments={s === 4 ? 3 : 4} gap={s === 4 ? 50 : 14} start={s === 4 ? 10 : -45} />)}
+    {narrow.map((o) => <Disc cx={o.cx} cy={o.cy} r={5} tone="ink" knockout={0} />)}
+    {narrow.flatMap((o) => o.marks.map((m) => <Disc cx={m.x} cy={m.y} r={3.8} tone={m.tone} knockout={0} />))}
+    {narrow.flatMap((o, s) => wrap(stages[s], 14).map((line, i, all) => <text class="dg-text" x={196} y={o.cy - (all.length - 1) * 10 + i * 20} dominant-baseline="central">{line}</text>))}
+  </Canvas>
+</Figure>

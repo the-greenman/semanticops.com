@@ -1,0 +1,19 @@
+{
+  "instanceId": "e8754cee-83e7-43f5-91bf-9a9a3a8d953e",
+  "typeId": "45cf5189-1b85-4a83-b407-33691f2ddff6",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.site",
+  "typeName": "story-step",
+  "fieldValues": {
+    "title": "Where it started",
+    "slug": "story-words",
+    "line": "The chain ends in a dated note of what was said, kept as spoken."
+  },
+  "createdAt": "2026-12-11T13:44:23.101799662+00:00",
+  "updatedAt": "2026-12-11T13:44:23.101807297+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

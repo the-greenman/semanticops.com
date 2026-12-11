@@ -1,0 +1,19 @@
+{
+  "instanceId": "ad521ab5-e8a3-4d35-a7ef-f342d003401b",
+  "typeId": "45cf5189-1b85-4a83-b407-33691f2ddff6",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.site",
+  "typeName": "story-step",
+  "fieldValues": {
+    "title": "Behind a sentence, a claim",
+    "slug": "story-claim",
+    "line": "A sentence on the page is drawn from a claim record. The page is rendered from the records, never the other way round."
+  },
+  "createdAt": "2026-12-11T13:44:22.004670112+00:00",
+  "updatedAt": "2026-12-11T13:44:22.004681605+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

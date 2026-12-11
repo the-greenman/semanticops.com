@@ -8,10 +8,10 @@
     "title": "Knowledge does not travel intact",
     "slug": "problem",
     "eyebrow": "The problem",
-    "lede": "The hard part is to transfer a complex unit of knowledge, intact, from one mind or system to another, or from one moment to the next. Not a file, not a message, not a row in a database.",
-    "body": "A PDF holds a document's presentation intact as it travels. SRS holds its meaning intact. Share the file and the memory and the raw material behind it come too, so the next team, the next round or another organisation can build on what was learned.\n\nToday we keep two copies: a document people can read and a database software can query. They drift apart, and the database usually lives on someone else's infrastructure. SRS keeps one copy, in a file you hold, that serves both."
+    "lede": "The hard part is to transfer a complex unit of knowledge, intact, from one mind or system to another, or from one moment to the next.",
+    "body": "Today we keep two copies: a document people can read and, somewhere else, the data software can query, in a spreadsheet, a tracker or a database. They drift apart, and the data usually lives on someone else's infrastructure. SRS keeps one copy, in a file you hold, that serves both.\n\nA PDF holds a document's presentation intact as it travels. SRS holds its meaning intact. Share the file and the next team, the next round or another organisation can build on what was learned. [How it compares with markdown, wikis and linked data](/architecture#compared-with)."
   },
   "createdAt": "2026-10-05T19:18:39.685954442+00:00",
-  "updatedAt": "2026-12-11T13:32:08.185258410+00:00",
+  "updatedAt": "2026-12-11T14:33:31.063229232+00:00",
   "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
 }

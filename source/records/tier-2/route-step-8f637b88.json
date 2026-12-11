@@ -8,9 +8,9 @@
     "title": "Patterns",
     "slug": "route-patterns",
     "target": "/agents/patterns.md",
-    "why": "Four situations where records beat prose, with the mechanism for each."
+    "why": "Six situations where records beat prose, with the mechanism for each."
   },
   "createdAt": "2026-10-06T09:33:01.162953336+00:00",
-  "updatedAt": "2026-10-06T09:33:01.162957895+00:00",
+  "updatedAt": "2026-12-11T14:28:21.447156969+00:00",
   "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
 }

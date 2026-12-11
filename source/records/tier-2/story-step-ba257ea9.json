@@ -1,0 +1,19 @@
+{
+  "instanceId": "ba257ea9-13ad-4cbc-88d2-9a66afc95796",
+  "typeId": "45cf5189-1b85-4a83-b407-33691f2ddff6",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.site",
+  "typeName": "story-step",
+  "fieldValues": {
+    "title": "A story people can read",
+    "slug": "story-published",
+    "line": "The small democracy story is a published page. Anyone can read its chapters and charts."
+  },
+  "createdAt": "2026-12-11T13:44:21.731710265+00:00",
+  "updatedAt": "2026-12-11T13:44:21.731717024+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

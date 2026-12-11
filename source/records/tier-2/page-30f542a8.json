@@ -7,10 +7,10 @@
   "fieldValues": {
     "title": "Working with AI",
     "slug": "ai",
-    "summary": "Information in an age of AI: SRS holds depth, not proof. Context beneath each statement lets people and agents follow it back to where it came from."
+    "summary": "Information in an age of AI: SRS holds depth, not proof. Then how agents work with the records: a small model on a small job, writes checked by the tools, an editor where agents annotate and you write, and this site read as data."
   },
   "createdAt": "2026-12-11T13:31:59.605338389+00:00",
-  "updatedAt": "2026-12-11T13:31:59.605353317+00:00",
+  "updatedAt": "2026-12-11T14:46:50.325803306+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "claude-code"

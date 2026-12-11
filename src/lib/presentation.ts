@@ -21,6 +21,9 @@ import ProjectionFan from "../components/diagram/ProjectionFan.astro";
 import RelationSentence from "../components/diagram/RelationSentence.astro";
 import RecordsToDocument from "../components/diagram/RecordsToDocument.astro";
 import RenameDrift from "../components/diagram/RenameDrift.astro";
+import RepositoryGrowth from "../components/diagram/RepositoryGrowth.astro";
+import RepositoryStrata from "../components/diagram/RepositoryStrata.astro";
+import TwoCopies from "../components/diagram/TwoCopies.astro";
 import TwoSurfaces from "../components/diagram/TwoSurfaces.astro";
 import WorkedExample from "../components/diagram/WorkedExample.astro";
 
@@ -42,6 +45,9 @@ export const visuals = {
   RecordsToDocument,
   RelationSentence,
   RenameDrift,
+  RepositoryGrowth,
+  RepositoryStrata,
+  TwoCopies,
   TwoSurfaces,
   WorkedExample,
 };
@@ -73,9 +79,11 @@ const looks: Record<string, Look> = {
   "home:hero": { hero: true, actions: ["model", "architecture"] },
   // The worked example sits in a band of its own, right after the hero.
   "worked-example": { band: "page", visual: "WorkedExample" },
-  problem: { ledeAs: "quote" },
+  problem: { ledeAs: "quote", visual: "TwoCopies" },
+  "how-it-grew": { visual: "RepositoryGrowth" },
+  // The method, shown once on one meeting: note, decision, tasks, two readings.
+  "home:how-you-work": { visual: "WorkedExample" },
   idea: { band: "ink", visual: "ProjectionFan" },
-  "one-core": { visual: "CapabilityStack" },
   "agents-as-data": { band: "ink", visual: "TwoSurfaces" },
   "try-it": { band: "ink" },
 
@@ -83,6 +91,7 @@ const looks: Record<string, Look> = {
   "markdown-decays": { visual: "RenameDrift" },
   "claims-with-sources": { visual: "ClaimChain" },
   "agent-annotates": { visual: "AgentAnnotates" },
+  "essay-editor": { visual: "AgentAnnotates" },
   "standard-as-records": { visual: "RecordsToDocument" },
   // A real repository, after the invented cases.
   "essay-as-records": { visual: "EssayAsRecords" },
@@ -101,7 +110,6 @@ const looks: Record<string, Look> = {
   // ---- architecture
   "spec-independence": { glyph: "structure" },
   "capability-layering": { band: "ink", visual: "CapabilityStack" },
-  "tools-over-mimicry": { band: "ink" },
 
   // ---- principles
   "governing-core": { band: "ink", as: "headline" },

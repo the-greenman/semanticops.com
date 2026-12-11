@@ -4,6 +4,7 @@ import type { Entry } from "../lib/content";
 import { toBands } from "../lib/bands";
 import { lookTable } from "../lib/presentation";
 import AgentEdition from "../components/AgentEdition.astro";
+import BuiltOnSrs from "../components/BuiltOnSrs.astro";
 import BrandAsset from "../components/BrandAsset.astro";
 import Button from "../components/Button.astro";
 import Chip from "../components/Chip.astro";
@@ -40,6 +41,10 @@ import Figure from "../components/diagram/Figure.astro";
 import Glyph from "../components/diagram/Glyph.astro";
 import Halves from "../components/diagram/Halves.astro";
 import HeroCluster from "../components/diagram/HeroCluster.astro";
+import StoryLayers from "../components/diagram/StoryLayers.astro";
+import Explainer from "../components/story/Explainer.astro";
+import { storyOf } from "../lib/story";
+import { getPage as storyPage } from "../lib/content";
 import Knockout from "../components/diagram/Knockout.astro";
 import Link from "../components/diagram/Link.astro";
 import MaturityLadder from "../components/diagram/MaturityLadder.astro";
@@ -47,6 +52,9 @@ import ProjectionFan from "../components/diagram/ProjectionFan.astro";
 import RelationSentence from "../components/diagram/RelationSentence.astro";
 import RingNode from "../components/diagram/RingNode.astro";
 import Target from "../components/diagram/Target.astro";
+import RepositoryGrowth from "../components/diagram/RepositoryGrowth.astro";
+import RepositoryStrata from "../components/diagram/RepositoryStrata.astro";
+import TwoCopies from "../components/diagram/TwoCopies.astro";
 import TwoSurfaces from "../components/diagram/TwoSurfaces.astro";
 import PatternEntry from "../components/PatternEntry.astro";
 import TryIt from "../components/TryIt.astro";
@@ -167,6 +175,7 @@ const relationJson = `{
   "sourceInstanceId": "7c2e9f41-3b8a-4d6e-a1f0-52c9e8d3b764",
   "targetInstanceId": "b19d4e07-5a3c-4f82-8e6b-91c0d7a3f258"
 }`;
+const sgStory = storyOf(storyPage("home"));
 ---
 
 <Base title="Styleguide" noindex>
@@ -311,7 +320,11 @@ const relationJson = `{
           ]}
         />
       </Specimen>
-      <Specimen title="AgentEdition" note="The quiet link from a human page to its own data: the same records as markdown and as JSON. Every page carries one, so the two-surfaces idea is something a reader can click. The hollow ring is the glyph of derived output. Each link says what it is to assistive technology, for example Markdown edition of this page, before its path." code={`<AgentEdition md="/agents/model.md" json="/agents/model.json" />`}>
+      <Specimen title="BuiltOnSrs" note="The Built on SRS mark: the SRS mark and three words in a hairline box, for anything drawn from an SRS repository. It leads the AgentEdition line on every page and the last line of the footer. With href it is a link to where that is explained." code={`<BuiltOnSrs href="/ai#agents-as-data" />`}>
+        <BuiltOnSrs />
+        <BuiltOnSrs href="/ai#agents-as-data" />
+      </Specimen>
+      <Specimen title="AgentEdition" note="The quiet link from a human page to its own data: the same records as markdown and as JSON. Every page carries one, so the two-surfaces idea is something a reader can click. The Built on SRS mark leads it. Each link says what it is to assistive technology, for example Markdown edition of this page, before its path." code={`<AgentEdition md="/agents/model.md" json="/agents/model.json" />`}>
         <AgentEdition md="/agents/model.md" json="/agents/model.json" />
       </Specimen>
       <Specimen layout="stack" title="PageLinks" note="Where to read next: the other pages, each a title and its summary, the whole item a link. The pages come from the data, so a page added to the repository appears here." code={`<PageLinks items={[{ href: "/model", title: "Model", summary: "..." }]} />`}>
@@ -700,6 +713,14 @@ const relationJson = `{
       <Specimen layout="bare" title="HeroCluster" note="The signature visual: a repository drawn as a broken ring, one record opening into its own cluster, and that into another. Layered and drillable. Every record carries its label, the one that opens included. It plays its drawing-in on load as one sequence: the ring, the records, the relations, then the cluster that opens. The narrow layout turns it so the same record opens downward. Props: labels (six record names), caption." code={`<HeroCluster labels={["decision", "claim", "task", "source", "risk", "rule"]} />`}>
         <HeroCluster number={1} id="sg-hero" />
       </Specimen>
+      <Specimen layout="bare" title="Explainer and StoryLayers" note="A stepped animation. Explainer is the host for any of them: the explainer engine's player around one drawing, with the steps listed beneath as captions and navigation. It plays when scrolled into view; without JavaScript, or with reduced motion, it is the finished drawing and the steps as text. StoryLayers is one drawing, the research case in five steps. Every word in both is a story-step or story-label record on the page (src/lib/story.ts): to add an animation, add its records and one drawing whose parts are wrapped in Reveal." code={`<Figure number={1} caption={story.label("label-caption")} grid={false}>\n  <Explainer id="fig" manifest={story.manifest("fig")} steps={story.steps} wide="640x480" narrow="340x640">\n    <StoryLayers slot="poster" story={story} id="fig-poster" />\n    <StoryLayers slot="scene" story={story} id="fig-scene" />\n  </Explainer>\n</Figure>`}>
+        <Figure number={14} caption={sgStory.label("label-caption")} grid={false}>
+          <Explainer id="sg-story" manifest={sgStory.manifest("sg-story")} steps={sgStory.steps} wide="640x480" narrow="340x640">
+            <StoryLayers slot="poster" story={sgStory} id="sg-story-poster" />
+            <StoryLayers slot="scene" story={sgStory} id="sg-story-scene" />
+          </Explainer>
+        </Figure>
+      </Specimen>
       <Specimen layout="bare" title="ProjectionFan" note="Records fan out into projections. Edits go only into the records; every projection is derived. Props: outputs, edit, derived. Narrow layout hangs the outputs off one trunk." code={`<ProjectionFan outputs={["Markdown", "HTML", "JSON", "agent context"]} />`}>
         <ProjectionFan number={2} id="sg-fan" />
       </Specimen>
@@ -720,6 +741,15 @@ const relationJson = `{
       </Specimen>
       <Specimen layout="bare" title="RenameDrift" note="A rename in two kinds of knowledge base. Notes link by name, so links to the old name become dashed lines ending in a cross. Records link by id, so solid arrows still land. Props: oldName, newName, notesResult, recordsResult." code={`<RenameDrift oldName="Decision architecture" newName="Decision practice" />`}>
         <RenameDrift number={8} id="sg-rename" />
+      </Specimen>
+      <Specimen layout="bare" title="TwoCopies" note="The problem and the answer side by side: a document and a database kept as two copies that drift apart, then one file of records read as a document by a person and as data by an agent. Props: before, after, document, database, drift, file, person, agent." code={`<TwoCopies />`}>
+        <TwoCopies number={15} id="sg-two-copies" />
+      </Specimen>
+      <Specimen layout="bare" title="RepositoryGrowth" note="A repository growing: the same repository at five moments, each keeping everything inside it and adding a ring, from one statement of purpose outward. The boundary is redrawn wider each time and the last is open, with a newest layer only part-way round: there is no finished state. Use it where the subject is the repository itself, not a document made from it. Props: stages (five labels)." code={`<RepositoryGrowth stages={["1 a purpose", "2 the words", "3 sources and claims", "4 essays and data", "5 new names, still growing"]} />`}>
+        <RepositoryGrowth number={17} id="sg-growth" />
+      </Specimen>
+      <Specimen layout="bare" title="RepositoryStrata" note="How a repository grows, as strata: the first layer at the bottom, each later layer linked down to what it was built on, the rendered story on top. Beside the stack a new name supersedes an old one, and the layers stay. Props: layers (six, bottom to top), change, oldName, newName, supersedes, kept." code={`<RepositoryStrata oldName="markers" newName="six capacities" />`}>
+        <RepositoryStrata number={16} id="sg-strata" />
       </Specimen>
       <Specimen layout="bare" title="ClaimChain" note="A claim that shows its working: quotations from sources evidence a claim and its counter-claim, and a guide page is rendered from the chain. Props: claim, counter, source, counterSource, the relation labels, guide." code={`<ClaimChain claim="Remote standups reduce meeting load" />`}>
         <ClaimChain number={9} id="sg-claims" />

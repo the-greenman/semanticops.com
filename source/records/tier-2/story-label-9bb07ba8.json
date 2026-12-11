@@ -1,0 +1,18 @@
+{
+  "instanceId": "9bb07ba8-2c8c-4e6f-b15f-1806aa9c3edc",
+  "typeId": "4881210c-74a9-49eb-b8b8-91d263e1e52c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.site",
+  "typeName": "story-label",
+  "fieldValues": {
+    "title": "47 co-operative societies in 2000",
+    "slug": "label-claim"
+  },
+  "createdAt": "2026-12-11T13:44:22.145054322+00:00",
+  "updatedAt": "2026-12-11T13:44:22.145061090+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

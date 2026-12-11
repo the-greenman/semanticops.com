@@ -84,12 +84,16 @@ function build() {
     const { composition } = srs("composition", "get", compositionId);
     const containers = [...new Set(composition.sections.map((s) => s.source?.containerId).filter(Boolean))];
     if (containers.length !== 1) fail(`composition ${compositionId} must name exactly one page container`);
-    const render = (fmt) => {
-      const r = srs("render", "composition", "--view", compositionId, "--container", containers[0], "--view-format", fmt);
+    const render = (fmt, ...more) => {
+      const r = srs("render", "composition", "--view", compositionId, "--container", containers[0], "--view-format", fmt, ...more);
       if (r.diagnostics.length) fail(`render ${page} (${fmt}): ${r.diagnostics.join("; ")}`);
       return r;
     };
-    pages.push({ page, md: render("markdown").rendered, projection: render("json").projection });
+    const projection = render("json").projection;
+    // Words drawn inside a figure (story-label) mean nothing without the drawing: the markdown leaves
+    // them out. They stay in the JSON, where their type says what they are.
+    const drawn = projection.sections.flatMap((s) => s.records).filter((r) => r.typeName === "story-label");
+    pages.push({ page, md: render("markdown", ...drawn.flatMap((r) => ["--exclude", r.instanceId])).rendered, projection });
   }
 
   // 3. thin presentation transform: rename keys, drop volatile ones, give relation targets their slug.

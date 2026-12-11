@@ -5,13 +5,13 @@
   "typeNamespace": "com.semanticops.site",
   "typeName": "section",
   "fieldValues": {
-    "title": "Open the example, in order of effort",
+    "title": "Open that meeting yourself",
     "slug": "try-it",
     "eyebrow": "Try it",
-    "lede": "Four ways in, from no install to an agent that keeps its own memory.",
-    "body": "The people view of the sample is [meeting.md](/try/meeting.md)."
+    "lede": "The meeting example is a real SRS file. Open it in the browser to read it and change it, with no install and no account.",
+    "body": "You will see the note, the decision and the two tasks, and the links between them. To read it without opening anything, here it is [as a document](/try/meeting.md) and [as data](/try/meeting.json). Engineers can run the same file from the command line or hand it to an agent, and can see [what it holds on disk](/model#repository)."
   },
   "createdAt": "2026-10-06T09:33:00.979846221+00:00",
-  "updatedAt": "2026-10-07T19:33:53.111700664+00:00",
+  "updatedAt": "2026-12-11T14:33:31.203369704+00:00",
   "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
 }

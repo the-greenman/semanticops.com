@@ -12,7 +12,7 @@
 
 - [What SRS is](/agents/home.md): The purpose, the idea and the worked example in one page.
 - [The model](/agents/model.md): Field, Type, Package, Note, Record, Relation and Container, each with real JSON from the sample.
-- [Patterns](/agents/patterns.md): Four situations where records beat prose, with the mechanism for each.
+- [Patterns](/agents/patterns.md): Six situations where records beat prose, with the mechanism for each.
 - [Try the sample](/try/meeting.srs): Unpack it, run srs repo validate and srs repo map, then read the same facts as records.
 - [Principles](/agents/principles.md): The scope test and the rules behind the design.
 - [Agent memory skill](https://skill.semanticops.com/srs-memory/SKILL.md): A skill that keeps a codebase's decisions, conventions and known traps in an SRS repository, with its setup script, session hook and package beside it.
@@ -22,8 +22,8 @@
 - [Home](/agents/home.md): SRS is an open file format for knowledge that keeps changing: structured enough to analyse, open enough to grow, and readable by people and AI alike. This site is generated from the records of an SRS repository. ([JSON](/agents/home.json))
 - [Model](/agents/model.md): The SRS model in order: Field, Type, Package, Note, Record, Relation, Container, repository, validation, rendering and identity, each with a real example. ([JSON](/agents/model.json))
 - [Patterns](/agents/patterns.md): Six ordinary situations where meaning gets lost in prose and what SRS does about each, followed by real repositories, the rules we add on top, and an open question about sovereignty. ([JSON](/agents/patterns.json))
-- [Working with AI](/agents/ai.md): Information in an age of AI: SRS holds depth, not proof. Context beneath each statement lets people and agents follow it back to where it came from. ([JSON](/agents/ai.json))
-- [Architecture](/agents/architecture.md): How SRS is layered: a standard independent of any implementation, one core consumed identically by every client, and tool-enforced contracts for agents. ([JSON](/agents/architecture.json))
+- [Working with AI](/agents/ai.md): Information in an age of AI: SRS holds depth, not proof. Then how agents work with the records: a small model on a small job, writes checked by the tools, an editor where agents annotate and you write, and this site read as data. ([JSON](/agents/ai.json))
+- [Architecture](/agents/architecture.md): How SRS is layered: a standard independent of any implementation, one core consumed identically by every client, and the forms a repository travels in. ([JSON](/agents/architecture.json))
 - [Principles](/agents/principles.md): The purpose, the governing core, the pairs SRS holds without settling, and the scope test that keeps the standard small. ([JSON](/agents/principles.json))
 - [Projects](/agents/projects.md): The four SemanticOps projects as kinds of technology: the standard, the reference engine, the browser editor and the VS Code extension. ([JSON](/agents/projects.json))
 - [About](/agents/about.md): Who makes SemanticOps and why: a project by Peter Brownell, built for work that is structured but keeps changing. ([JSON](/agents/about.json))

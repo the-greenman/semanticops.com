@@ -9,9 +9,9 @@
     "slug": "architecture-intro",
     "eyebrow": "Architecture",
     "lede": "Meaning, expression and operation are separate planes, and each layer works without the layers above it.",
-    "body": "SRS is built so that the standard, the engine and the clients can each be replaced without rewriting the others. This page explains the layering, how agents use it, and why a tool is a safer door than a file."
+    "body": "SRS is built so that the standard, the engine and the clients can each be replaced without rewriting the others. How agents work with it is on [Working with AI](/ai)."
   },
   "createdAt": "2026-10-05T19:18:40.238084769+00:00",
-  "updatedAt": "2026-10-05T19:18:40.238092240+00:00",
+  "updatedAt": "2026-12-11T14:45:39.827822106+00:00",
   "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
 }

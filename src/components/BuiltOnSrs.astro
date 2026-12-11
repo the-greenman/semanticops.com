@@ -1,0 +1,46 @@
+---
+import SrsMark from "./SrsMark.astro";
+
+/**
+ * The "Built on SRS" mark: the SRS mark and three words in a hairline box. It says that
+ * what you are looking at is drawn from an SRS repository. A site built on SRS can carry
+ * it; with `href` it links to where that is explained.
+ */
+interface Props {
+  href?: string;
+  class?: string;
+}
+
+const { href, class: className } = Astro.props;
+const Tag = href ? "a" : "span";
+---
+
+<Tag class:list={["built-on", className]} {href}>
+  <SrsMark variant="halves" size={16} />
+  <span>Built on SRS</span>
+</Tag>
+
+<style>
+  @layer components {
+    .built-on {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2xs);
+      padding: var(--space-2xs) var(--space-xs);
+      border: 1px solid var(--color-line);
+      border-radius: var(--radius-sm);
+      color: var(--color-text);
+      font-family: var(--font-mono);
+      font-size: var(--size-xs);
+      line-height: var(--leading-solid);
+      letter-spacing: var(--tracking-label);
+      text-transform: uppercase;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    a.built-on:hover {
+      border-color: var(--color-muted-strong);
+    }
+  }
+</style>

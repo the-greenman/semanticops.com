@@ -1,0 +1,30 @@
+{
+  "id": "61418aad-887b-4d85-96d1-f67d05d21383",
+  "namespace": "com.semanticops.site",
+  "name": "story-label-markdown",
+  "version": 1,
+  "description": "Renders a story-label record: the title as the heading.",
+  "fieldViews": [
+    {
+      "fieldId": "36b6e082-f7e1-4966-a6ca-91722d006256",
+      "order": 0,
+      "visible": false
+    },
+    {
+      "fieldId": "d5fcce40-0710-4b13-a3e3-9d43ad53be63",
+      "order": 1,
+      "visible": false
+    }
+  ],
+  "compatibleTypes": [
+    "com.semanticops.site/story-label"
+  ],
+  "exportConfig": {
+    "omitEmptyFields": true
+  },
+  "createdAt": "2026-12-11T13:44:08.964296704+00:00",
+  "aiGuidance": {
+    "purpose": "Controls how a story-label reads as markdown for agents. It never changes what the record means."
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/view.json"
+}

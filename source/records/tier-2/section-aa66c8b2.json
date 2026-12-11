@@ -5,14 +5,14 @@
   "typeNamespace": "com.semanticops.site",
   "typeName": "section",
   "fieldValues": {
-    "title": "Define what you need. The definitions travel with the data.",
+    "title": "A meeting note becomes a decision and two tasks",
     "slug": "how-you-work",
-    "eyebrow": "The working process",
-    "lede": "SRS does not ship a fixed schema. You define the types your work needs, when it needs them, and those definitions travel in the file beside the records that use them. Anyone who receives it, person or agent, receives the vocabulary needed to read it.",
-    "body": "1. **Capture.** Start with notes, as said or written.\n2. **Shape.** When a pattern emerges, define a type for it: a finding has a statement and its evidence; a decision has its reasons.\n3. **Graduate.** Turn notes into records. The notes stay, linked to what was made from them.\n4. **Link.** Connect sources, claims and decisions with named relations, such as `evidences`, `derived-from` and `supersedes`.\n5. **Read two ways.** Documents for people, data for agents, from the same records.\n6. **Share.** Pass your vocabulary on as a package, so another team can start from yours.\n\nTypes are versioned, so the vocabulary can change as the work does without breaking what was written under the old one."
+    "eyebrow": "An example",
+    "lede": "A team writes up its weekly planning meeting. From that note come a decision, with its reasons, and two tasks. Each task links to the decision, and the decision links back to the note, which is kept as written.",
+    "body": "That is the whole method, and each piece has a name:\n\n- **Note.** What was said or written, kept as it was.\n- **Type.** The shape you give a kind of thing once a pattern emerges. Here a decision has a statement and its reasons. SRS does not ship a fixed schema: you define the types your work needs, when it needs them.\n- **Record.** A note turned into a typed thing. The note stays, linked to what was made from it.\n- **Relation.** A named link between two records, such as `depends-on` or `derived-from`.\n\nPeople read the result as a document. Agents work with the same records as data. The types travel in the file beside the records, so anyone who receives it, person or agent, receives the vocabulary needed to read it.\n\nTypes are versioned, so the vocabulary can change as the work does, and it can be passed on so another team starts from yours. [The model in full](/model)."
   },
   "createdAt": "2026-10-07T19:33:51.206031548+00:00",
-  "updatedAt": "2026-12-11T12:24:29.833661505+00:00",
+  "updatedAt": "2026-12-11T14:33:31.135072920+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "claude-code"

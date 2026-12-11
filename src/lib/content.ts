@@ -46,13 +46,18 @@ export type PatternRecord = Base<"pattern", { slug: string; title: string; patte
 
 export type TryOptionRecord = Base<"try-option", { slug: string; title: string; line: string; action_label: string; action_url?: string; command?: string }>;
 
+/** One step of a stepped animation, and one piece of text drawn in it (see src/lib/story.ts). */
+export type StoryStepRecord = Base<"story-step", { slug: string; title: string; line: string }>;
+export type StoryLabelRecord = Base<"story-label", { slug: string; title: string }>;
+export type StoryRecord = StoryStepRecord | StoryLabelRecord;
+
 export type Entry = SectionRecord | ConceptRecord | ProjectRecord | PrincipleRecord | PatternRecord | TryOptionRecord;
 export type EntryType = Entry["type"];
 
 interface PageFile {
   page: string;
   title: string;
-  entries: [PageRecord, ...Entry[]];
+  entries: [PageRecord, ...(Entry | StoryRecord)[]];
 }
 
 export interface SiteFile {
@@ -84,6 +89,8 @@ export interface Page {
   summary: string;
   /** The content, in render order. */
   entries: Entry[];
+  /** The page's animation records (steps, each followed by its labels), in order. They are drawn by an animation, never as bands. */
+  story: StoryRecord[];
 }
 
 const homeKey = "home";
@@ -92,8 +99,10 @@ const routeOf = (key: string) => (key === homeKey ? "/" : `/${key}`);
 function load(key: string): Page {
   const file = pageFiles.get(key);
   if (!file) throw new Error(`site.json lists page "${key}" but src/data/${key}.json is missing: run npm run source`);
-  const [record, ...entries] = file.entries;
-  return { key, href: routeOf(key), record, title: record.fields.title, summary: record.fields.summary, entries };
+  const [record, ...rest] = file.entries;
+  const isStory = (e: Entry | StoryRecord): e is StoryRecord => e.type === "story-step" || e.type === "story-label";
+  const entries = rest.filter((e): e is Entry => !isStory(e));
+  return { key, href: routeOf(key), record, title: record.fields.title, summary: record.fields.summary, entries, story: rest.filter(isStory) };
 }
 
 /** Every page, in navigation order. */

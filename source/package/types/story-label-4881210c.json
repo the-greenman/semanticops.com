@@ -1,0 +1,25 @@
+{
+  "id": "4881210c-74a9-49eb-b8b8-91d263e1e52c",
+  "namespace": "com.semanticops.site",
+  "name": "story-label",
+  "version": 1,
+  "description": "One piece of text drawn inside an animation: the title is the text, and the slug is the key the drawing asks for.",
+  "fields": [
+    {
+      "fieldId": "d5fcce40-0710-4b13-a3e3-9d43ad53be63",
+      "order": 1,
+      "required": true
+    },
+    {
+      "fieldId": "36b6e082-f7e1-4966-a6ca-91722d006256",
+      "order": 2,
+      "required": true
+    }
+  ],
+  "identityFieldId": "d5fcce40-0710-4b13-a3e3-9d43ad53be63",
+  "aiGuidance": {
+    "purpose": "Use for a word or phrase drawn in an animation's picture: a node label, a relation name, a quoted sentence. Change the title to change what is drawn. Never change the slug: the drawing looks the text up by it, and the build fails if it is missing."
+  },
+  "createdAt": "2026-12-11T13:44:08.836342904+00:00",
+  "$schema": "https://srs.semanticops.com/schema/2.0/type.json"
+}

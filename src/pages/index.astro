@@ -7,16 +7,19 @@ import Prose from "../components/Prose.astro";
 import Section from "../components/Section.astro";
 import SectionHeader from "../components/SectionHeader.astro";
 import SrsMark from "../components/SrsMark.astro";
-import HeroCluster from "../components/diagram/HeroCluster.astro";
+import Figure from "../components/diagram/Figure.astro";
+import StoryLayers from "../components/diagram/StoryLayers.astro";
+import Explainer from "../components/story/Explainer.astro";
 import PageBands from "../components/page/PageBands.astro";
 import { toBands } from "../lib/bands";
 import { agentEdition, getPage, homePage, site } from "../lib/content";
 import { markdown, markdownInline } from "../lib/markdown";
 import { lookFor } from "../lib/presentation";
+import { storyOf } from "../lib/story";
 
 /**
  * Home is a landing page, so its first band is composed by hand: the mark, the name lockup, the
- * hero record's words and the signature diagram. Which record that is, and where its calls to
+ * hero record's words and the intro animation (its steps and labels are the home page's story records). Which record that is, and where its calls to
  * action lead, are looks in the presentation map (`hero`, `actions`). Everything below it is the
  * same band assembly as every other page. The hero is the one entry taken out of the flow; the
  * rest keep the data's order.
@@ -24,6 +27,7 @@ import { lookFor } from "../lib/presentation";
 const hero = homePage.entries.find((e) => lookFor(homePage.key, e.slug).hero);
 if (hero?.type !== "section") throw new Error("home has no hero section in the presentation map: run npm run source, or fix src/lib/presentation.ts");
 const actions = (lookFor(homePage.key, hero.slug).actions ?? []).map(getPage);
+const story = storyOf(homePage);
 const bands = toBands(homePage.entries.filter((e) => e !== hero), homePage.key);
 ---
 
@@ -44,7 +48,12 @@ const bands = toBands(homePage.entries.filter((e) => e !== hero), homePage.key);
         </div>
         <AgentEdition {...agentEdition(homePage.key)} />
       </div>
-      <HeroCluster number={1} id="fig-hero" />
+      <Figure number={1} caption={story.label("label-caption")} grid={false}>
+        <Explainer id="fig-hero" manifest={story.manifest("fig-hero")} steps={story.steps} wide="640x480" narrow="340x640">
+          <StoryLayers slot="poster" {story} id="fig-hero-poster" />
+          <StoryLayers slot="scene" {story} id="fig-hero-scene" />
+        </Explainer>
+      </Figure>
     </div>
   </Section>
   <PageBands {bands} page={homePage.key} figureStart={2} />

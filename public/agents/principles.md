@@ -10,7 +10,7 @@ The purpose, the governing core, the pairs SRS holds without settling, and the s
 
 SRS exists for one reason: to transfer a complex unit of knowledge, intact, from one mind or system to another.
 
-Not a file, not a message, not a row in a database: a unit of knowledge with its meaning attached, It preserves declared meaning and context, giving the receiver a better basis for interpretation. Everything else in the system is in service of that.
+Not a file, not a message, not a row in a database: a unit of knowledge with its meaning attached. It preserves declared meaning and context, giving the receiver a better basis for interpretation. Everything else in the system is in service of that.
 
 Two responsibilities follow. Transfer knowledge in layers, so it can be received without overload. And structure it with shared building blocks, so its meaning can be shared. A Type's required Fields mean a unit of knowledge cannot be transferred half-formed.
 
@@ -56,7 +56,7 @@ SRS records what was decided and why. It never takes the decision, and it carrie
 
 Some principles come as pairs. SRS does not pick a winner. It holds both, and a specific mechanism holds each pair.
 
-Depth without overload, above, is the first. The pairs below are held the same way. None is a slogan to balance by feel: each is held by something concrete in the data model, so you can check it.
+Depth without overload is the first. The other pairs are held the same way. None is a slogan to balance by feel: each is held by something concrete in the data model, so you can check it.
 
 
 ### Fixed meaning, changing state

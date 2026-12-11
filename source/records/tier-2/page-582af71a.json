@@ -7,9 +7,9 @@
   "fieldValues": {
     "title": "Architecture",
     "slug": "architecture",
-    "summary": "How SRS is layered: a standard independent of any implementation, one core consumed identically by every client, and tool-enforced contracts for agents."
+    "summary": "How SRS is layered: a standard independent of any implementation, one core consumed identically by every client, and the forms a repository travels in."
   },
   "createdAt": "2026-10-05T19:18:39.425522057+00:00",
-  "updatedAt": "2026-10-05T19:18:39.425528450+00:00",
+  "updatedAt": "2026-12-11T14:45:39.899717441+00:00",
   "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
 }
