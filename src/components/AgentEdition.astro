@@ -16,7 +16,7 @@ interface Props {
   class?: string;
 }
 
-const { md, json, label = "The data:", context = { md: "Markdown edition of this page", json: "JSON edition of this page" }, class: className } = Astro.props;
+const { md, json, label = "The source:", context = { md: "Markdown edition of this page", json: "JSON edition of this page" }, class: className } = Astro.props;
 ---
 
 <p class:list={["agent-edition", className]}>
