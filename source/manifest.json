@@ -65,6 +65,11 @@
       "compositionId": "abf29786-2466-40a0-8943-61ccedd5f9a7",
       "format": "markdown",
       "outputPath": "projections/about.md"
+    },
+    {
+      "compositionId": "aeae1a31-5059-47ef-bb1d-9a1688c3d264",
+      "format": "markdown",
+      "outputPath": "projections/ai.md"
     }
   ],
   "repositoryId": "0dbab76e-7f8e-4276-8791-c00a8627965d",

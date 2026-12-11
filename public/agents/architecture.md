@@ -33,6 +33,15 @@ In SRS the structure is written down. A record has a type. The type says which f
 The work that needs judgement goes to a larger model, or to a person. They all work on the same files. And because the meaning is in the records, you can swap one model for another, or run one on your own machine. The records stay the same.
 
 
+### Agents read this site as data
+
+This site has two surfaces built from one source. People get the pages. Agents get the records.
+
+Every page is projected from an SRS repository, so an agent never needs to scrape HTML. [/llms.txt](/llms.txt) is the entry point. `/agents/<page>.md` and `/agents/<page>.json` carry each page as markdown and as JSON. [/agents/semanticops.srs](/agents/semanticops.srs) is the whole repository as one portable archive that an SRS client or MCP server can open and query.
+
+The same facts reach two readers. Each surface can be designed for its reader because the meaning lives in the records and not in either surface.
+
+
 ### Compared with
 
 What you get over the usual alternatives, and what you keep.

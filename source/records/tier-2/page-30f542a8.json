@@ -1,0 +1,19 @@
+{
+  "instanceId": "30f542a8-5321-400f-b49f-ebfec6fa70d1",
+  "typeId": "f0a4a712-f691-4ece-ba4f-fddad4e08169",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.site",
+  "typeName": "page",
+  "fieldValues": {
+    "title": "Working with AI",
+    "slug": "ai",
+    "summary": "Information in an age of AI: SRS holds depth, not proof. Context beneath each statement lets people and agents follow it back to where it came from."
+  },
+  "createdAt": "2026-12-11T13:31:59.605338389+00:00",
+  "updatedAt": "2026-12-11T13:31:59.605353317+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

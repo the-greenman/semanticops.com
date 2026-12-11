@@ -1,0 +1,42 @@
+{
+  "id": "aeae1a31-5059-47ef-bb1d-9a1688c3d264",
+  "namespace": "com.semanticops.site",
+  "name": "ai-page",
+  "version": 1,
+  "description": "The working with AI page: the entries of its container, in the container's own order and depth.",
+  "sections": [
+    {
+      "sectionId": "entries",
+      "order": 0,
+      "source": {
+        "type": "container-subset",
+        "containerId": "1fb42a50-13ac-4790-abe2-eec95f3b28fd"
+      },
+      "typeDispatch": {
+        "com.semanticops.site/page": "bf437791-6496-43bc-8cb6-26c4855d2c28",
+        "com.semanticops.site/section": "9ae6f0a2-df52-49c3-9d9a-169c78770b34"
+      },
+      "ordering": {
+        "source": "arranged"
+      },
+      "emptyBehavior": "hide",
+      "relationsPresentation": {
+        "include": [
+          {
+            "relationType": "depends-on",
+            "directions": "forward",
+            "forwardLabel": "Depends on"
+          }
+        ]
+      }
+    }
+  ],
+  "exportConfig": {
+    "format": "markdown"
+  },
+  "createdAt": "2026-12-11T13:31:59.817766609+00:00",
+  "aiGuidance": {
+    "purpose": "Projects the working with AI page. Order and nesting come from the page container, never from this Composition."
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/composition.json"
+}

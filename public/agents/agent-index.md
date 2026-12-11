@@ -4,7 +4,7 @@
 
 Repository ID: `0dbab76e-7f8e-4276-8791-c00a8627965d`
 
-Contents: 128 instances (128 records, 0 notes)
+Contents: 129 instances (129 records, 0 notes)
 
 ## Types
 
@@ -23,6 +23,7 @@ Contents: 128 instances (128 records, 0 notes)
 - **Home** (`e84378a8-016b-4cfc-871c-ca594aa2986b`, type `page`)
 - **Model** (`f902a0ee-d308-4711-8b4b-1a722dfeadca`, type `page`)
 - **Patterns** (`c95aa0c9-4aa9-415a-94d0-767f17389de2`, type `page`)
+- **Working with AI** (`30f542a8-5321-400f-b49f-ebfec6fa70d1`, type `page`)
 - **Architecture** (`582af71a-eed6-4a38-a1a0-1a9f048c9710`, type `page`)
 - **Principles** (`92d6197a-4325-41fd-b236-bd12997e86c8`, type `page`)
 - **Projects** (`de391831-5aac-4610-a23f-b2982489c4d7`, type `page`)
