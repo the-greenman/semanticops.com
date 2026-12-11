@@ -5,7 +5,7 @@
     {
       "page": "home",
       "title": "Home",
-      "summary": "SRS is an open standard for portable semantic documents that people and AI can both understand and use. This site is generated from the records of an SRS repository."
+      "summary": "SRS is an open file format for knowledge that keeps changing: structured enough to analyse, open enough to grow, and readable by people and AI alike. This site is generated from the records of an SRS repository."
     },
     {
       "page": "model",
@@ -15,7 +15,7 @@
     {
       "page": "patterns",
       "title": "Patterns",
-      "summary": "Five ordinary situations where meaning gets lost in prose, what SRS does about each, mechanism by mechanism, and real repositories that show it."
+      "summary": "Six ordinary situations where meaning gets lost in prose and what SRS does about each, followed by real repositories, the rules we add on top, and an open question about sovereignty."
     },
     {
       "page": "architecture",
@@ -31,6 +31,11 @@
       "page": "projects",
       "title": "Projects",
       "summary": "The four SemanticOps projects as kinds of technology: the standard, the reference engine, the browser editor and the VS Code extension."
+    },
+    {
+      "page": "about",
+      "title": "About",
+      "summary": "Who makes SemanticOps and why: a project by Peter Brownell, built for work that is structured but keeps changing."
     }
   ],
   "policies": [

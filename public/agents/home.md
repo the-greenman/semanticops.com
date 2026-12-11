@@ -3,41 +3,16 @@
 
 ### Home
 
-SRS is an open standard for portable semantic documents that people and AI can both understand and use. This site is generated from the records of an SRS repository.
+SRS is an open file format for knowledge that keeps changing: structured enough to analyse, open enough to grow, and readable by people and AI alike. This site is generated from the records of an SRS repository.
 
 
-### A document for people. A datastore for agents.
+### Structured enough to analyse. Open enough to grow.
 
-SRS is an open format for knowledge. You define the types you need, write records, and link them. People read the result as a document. Agents query it as data. As your understanding changes, the types and records change with it, and the record keeps where each part came from. It is plain files: no database, no server, no lock-in.
+SRS is an open file format for knowledge that keeps changing. People read it as a document, agents work with it as data, and the picture can grow without losing where any of it came from. It is just a file you can take anywhere: no database, no infrastructure required.
 
-Like a PDF, it travels: move the folder to another tool, another machine or another decade, and the identity, types, relations and context come with it. Unlike a PDF, it grows.
+A PDF holds a document's presentation intact as it travels. SRS holds its meaning intact. Share the file and you share more than the surface: the memory and the raw material behind it come too, so the next team, the next round or another organisation can build on what was learned. And unlike a PDF, it can keep growing.
 
-
-### A meeting becomes a decision and two tasks
-
-One meeting note yields a decision with its reasons and two tasks. The tasks link to the decision, and the decision links back to the note it came from.
-
-The meeting is "Weekly planning, 6 October". From its notes the team captures the decision "Move the weekly standup to Tuesdays", with the reasons "Monday is lost to incident reviews; two people are part-time on Mondays", and two tasks: "Update the calendar invite" and "Tell the support rota".
-
-Each task `depends-on` the decision. The decision is `derived-from` the meeting note, and the note is kept. A person opens the folder and reads a decision document. An agent opens the same folder and queries it like a datastore: find every task that depends on this decision, or every decision derived from this meeting. Nothing is copied between the two. Move the folder to another tool and the types, fields and links come with it.
-
-The types used here (meeting note, decision, task) are not built into SRS. They were defined for this job, and their definitions sit in the same folder as the records.
-
-This is a real SRS repository, and every example on the [model page](/model) is trimmed from it. [Try it yourself](#try-it).
-
-
-### Define what you need. The definitions travel with the data.
-
-SRS does not ship a fixed schema. You define the types your work needs, when it needs them, and those definitions live in the repository beside the records that use them. Anyone who receives the folder, person or agent, receives the vocabulary needed to read it.
-
-1. **Capture.** Start with notes: loose, untyped, as written.
-2. **Define.** When a shape emerges, define a Type for it from reusable Fields: a decision has a statement and reasons; a risk has a likelihood and an owner.
-3. **Graduate.** Promote a note into a record bound to a type. The note is kept; the record links back to it.
-4. **Relate.** Link records with typed relations: `depends-on`, `derived-from`, `supersedes`.
-5. **Read two ways.** Compose records into documents for people. Let agents query the same records directly.
-6. **Share the vocabulary.** Bundle Fields and Types as a Package so another group can start from yours, or fork it.
-
-Types are versioned, so the vocabulary can change as the work does without breaking the records written under the old one.
+It is made for research and learning teams, programmes that learn across many cases, groups that govern themselves, and the engineers who build for them.
 
 
 ### Knowledge does not travel intact
@@ -46,22 +21,71 @@ The hard part is to transfer a complex unit of knowledge, intact, from one mind 
 
 Prose leaves structure and relationships to be inferred, by people and agents alike. A database row can be queried, but the meaning around it stays behind. The context of a collaboration is usually lost the moment it leaves the room: the decision survives, while the reasons, the objections and the dependencies do not.
 
-So we keep two copies: a document people can read and a database software can query. They drift apart, and the database usually lives on someone else's infrastructure. SRS keeps one copy, in files you hold, that serves both.
-
-Two demands pull against each other. The receiver needs depth of context to understand, and no one, human or AI, can take in everything at once. SRS keeps both. Knowledge is layered and drillable: a meaningful surface that can be entered progressively, deeper on demand.
+So we keep two copies: a document people can read and a database software can query. They drift apart, and the database usually lives on someone else's infrastructure. SRS keeps one copy, in a file you hold, that serves both.
 
 Knowledge also has to travel through time. Research adds to itself, names change, and categories are split or merged as understanding shifts. If each change overwrites the last, nobody can say what an earlier conclusion rested on. SRS keeps identities stable while the words around them change, so new understanding is built on the old instead of replacing it.
 
 
 ### From conversation to record
 
-Meaning starts informal: in a meeting, a call or a voice note, long before anyone knows what it will become. SRS keeps as much of that as it can.
+Meaning starts informal: in a meeting, a call or a voice note, long before anyone knows what it will become. SRS can hold as much of that as a group wants to keep.
 
-The words are held as spoken, dated, with who said them and how. Structure comes later and in layers. A passage is linked to the decision it shaped. A remark from weeks ago turns out to be evidence for a choice made today. A suggestion becomes firm only when a person affirms it.
+Words can be kept as spoken, dated, with who said them and how. Structure can come later and in layers. A note can graduate into records, and the note stays, linked to what was made from it. A passage can be linked to the decision it shaped, and a remark from weeks ago can be linked as evidence for a choice made today.
 
-The formal record never replaces the conversation it came from; it points back to it. The reasons survive with the decision, and anyone can go back to how it sounded when it was first said.
+The formal record does not have to replace the conversation it came from; it can point back to it. The reasons can survive with the decision, and anyone can go back to how it sounded when it was first said.
 
-We are trying to keep the data warm, in the sense Nora Bateson gives [Warm Data](https://batesoninstitute.org/warm-data-labs): information about the relationships that hold a system together, kept in the contexts that give it meaning. Moving from informal to formal is where that warmth is usually lost, so it is where SRS takes the most care.
+We are trying to keep the data warm, in the sense Nora Bateson gives [Warm Data](https://batesoninstitute.org/warm-data-labs): information about the relationships that hold a system together, kept in the contexts that give it meaning. Moving from informal to formal is where that warmth is usually lost. The format is built so that it does not have to be: the informal and the formal sit side by side, joined by links. How a group moves between them is up to the group.
+
+
+### How one repository grew
+
+μ.democracy is research into the craft that lets people act together to bring about change. Its repository started as a single statement of purpose and grew, layer by layer, into a published story with open data behind it.
+
+First came the words: dated notes of what was said, by voice or in chat, with an AI's answers labelled as unchecked until the sources were found. Then conversations, sources with a warrant for how far each was checked, and quotations that say which words and where. Claims and arguments were built on those, essays were written from them, and comments tested each paragraph against the evidence.
+
+Then the numbers: datasets in which every figure keeps its source, with a recorded rule for when sources disagree. From all of it came the [small democracy story](https://mudemocracy.org/small-democracy), whose charts and chapters are drawn from the same records.
+
+Then the understanding changed. Markers became six capacities. The old names were kept, the data was graded again, and anything worked out from the old shape was marked for checking. Nothing was lost on the way. [Follow the research case](/patterns#research-case).
+
+
+### Information in an age of AI
+
+AI is now part of almost everything we write, and the text alone can no longer tell us where it came from. SRS holds depth, not proof.
+
+We used to assume a person wrote what we read. That assumption is gone. Anyone can paste a passage and call it their own, and any check that claims to prove who wrote something can be gamed. SRS does not try. A record says who made it, a person or a named agent, but that is a declaration, not a guarantee.
+
+What SRS holds instead is depth: layers of context beneath each statement. Claims can link to the evidence they rest on, the evidence can say how far it has been checked, and the definitions travel with the data, so an agent reading a record knows what each field means and how to write it. Depth is what lets a person follow a statement back to where it came from, and what lets an agent work inside the meanings a group has agreed.
+
+Working at the pace and scale AI makes possible means accepting that AI will miss the point, that data will be incomplete, and that some of it will be wrong or invented. One answer is to keep adding meaning over time: each source checked, each link made, each correction kept, each conversation held. SRS is a file format, not a method, but it is built to hold that kind of accumulation. Errors can be found when they sit among enough context to contradict them.
+
+Because the structure is written down, the work can be shared out. A small model can take one narrow job and have its writes checked against the types. Work that needs judgement goes to a larger model or a person, and they all work on the same files. One agent can also work across several repositories at once, so separate cases can be searched together while each stays in its own file.
+
+Accumulated context is what makes wide exploration and synthesis possible, bringing far more material together than anyone could hold alone, while still supporting careful analysis of any single part. How a group builds that context, and what it decides it means, is up to the group.
+
+
+### Who holds the record
+
+Groups that govern themselves need a record that nobody else holds.
+
+Co-ops, collectives, communities and research teams make decisions together, and more and more alongside agents that draft, summarise and act. If the record lives inside a platform, the platform holds the memory and sets the vocabulary, and can take both away. SRS keeps the record in a file the group owns, in types the group defined, readable by every participant, human or not. It can sit alongside the systems a group already uses; it does not ask them to move.
+
+Holding the file is not the same as holding the meaning. Where sovereignty sits when agents do most of the writing is a question we are still working on. [See the open question](/patterns#where-sovereignty-lies).
+
+SRS was first built to support [μ.democracy](https://mudemocracy.org), and it stands on its own. [About the project](/about).
+
+
+### Define what you need. The definitions travel with the data.
+
+SRS does not ship a fixed schema. You define the types your work needs, when it needs them, and those definitions travel in the file beside the records that use them. Anyone who receives it, person or agent, receives the vocabulary needed to read it.
+
+1. **Capture.** Start with notes, as said or written.
+2. **Shape.** When a pattern emerges, define a type for it: a finding has a statement and its evidence; a decision has its reasons.
+3. **Graduate.** Turn notes into records. The notes stay, linked to what was made from them.
+4. **Link.** Connect sources, claims and decisions with named relations, such as `evidences`, `derived-from` and `supersedes`.
+5. **Read two ways.** Documents for people, data for agents, from the same records.
+6. **Share.** Pass your vocabulary on as a package, so another team can start from yours.
+
+Types are versioned, so the vocabulary can change as the work does without breaking what was written under the old one.
 
 
 ### Records are the source. Documents are projections.
@@ -71,21 +95,6 @@ Records are the source of truth: the authoritative stored representation. Render
 Instead of writing a document and hoping its structure can be recovered later, SRS captures knowledge as small, typed, addressable records with explicit relations between them. You decide how records become a document, and the document can be regenerated at any time. Edits go into the records, never into the output.
 
 This site works that way. Every page, and every file in the agent section below, is generated from records in an SRS repository.
-
-
-### Self-governance needs a record no one else holds
-
-Groups that govern themselves keep their memory in files they own, in types they defined.
-
-Groups that govern themselves (co-ops, collectives, communities, teams) make decisions together. More and more, they make them alongside agents that draft, summarise and act.
-
-If the record of those decisions lives inside a platform, the platform holds the memory, sets the vocabulary and can take both away. SRS keeps the record in plain files the group owns, in types the group defined, readable by every participant, human or not.
-
-Decision sovereignty is the property this protects: the group decides what it decided, why, and what follows from it, and can show it later.
-
-Research keeps adding to itself. SRS keeps the provenance and the integrity of a growing picture, so each new understanding stands on what came before instead of replacing it.
-
-SRS was first built to support [μDemocracy](https://mudemocracy.org), and stands on its own.
 
 
 ### Six constructs, each small
@@ -100,26 +109,6 @@ Six small constructs. You use the first two to define your own vocabulary, and t
 - **Package**: the Fields and Types a repository uses, distributed together.
 
 The [model page](/model) takes each in turn, with real examples.
-
-
-### Implemented once, consumed the same everywhere
-
-A capability is implemented once, in the core, and consumed identically by every client. Clients add presentation, never semantics.
-
-The core holds types and validation and does no I/O. One repository service wraps it. Adapters expose that service as a command line with a stable JSON contract, as WebAssembly bindings and as an MCP server. Clients, a browser editor and a VS Code extension, add presentation on top. There is no server to run and no database to host: the core works directly on the files.
-
-The test: if two clients could ever disagree about the answer, the logic is in the wrong place. See [architecture](/architecture).
-
-
-### Not every job needs the biggest model
-
-SRS writes the structure down, in the data. So a small model can take a small job and have its work checked, and the large model is kept for the work that needs judgement.
-
-Hand an agent a page of markdown and it has to work out the structure for itself: which line is a decision, and which task depends on it. A large model usually manages. A small one often guesses.
-
-In SRS the structure is written down. A record has a type. The type says which fields it needs, and each field says what goes in it. A relation has a type too. So you can give a small model one type and one job, like tagging meeting notes or sorting tasks. When it writes through the tools, the write is checked before it is saved. If it gets the shape wrong, it is told.
-
-The work that needs judgement goes to a larger model, or to a person. They all work on the same files. And because the meaning is in the records, you can swap one model for another, or run one on your own machine. The records stay the same.
 
 
 ### A standard, an engine and two editors

@@ -1,0 +1,20 @@
+{
+  "instanceId": "cbbc15c5-b1e3-44f2-bc37-e282169c3a3b",
+  "typeId": "f0a4a712-f691-4ece-ba4f-fddad4e08169",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.site",
+  "typeName": "page",
+  "fieldValues": {
+    "title": "About",
+    "slug": "about",
+    "summary": "Who makes SemanticOps and why: a project by Peter Brownell, built for work that is structured but keeps changing."
+  },
+  "createdAt": "2026-12-10T15:09:04.971193743+00:00",
+  "updatedAt": "2026-12-10T15:09:04.971195221+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

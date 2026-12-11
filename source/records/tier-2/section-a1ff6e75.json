@@ -5,14 +5,14 @@
   "typeNamespace": "com.semanticops.site",
   "typeName": "section",
   "fieldValues": {
-    "title": "Self-governance needs a record no one else holds",
+    "title": "Who holds the record",
     "slug": "why",
     "eyebrow": "Why",
-    "lede": "Groups that govern themselves keep their memory in files they own, in types they defined.",
-    "body": "Groups that govern themselves (co-ops, collectives, communities, teams) make decisions together. More and more, they make them alongside agents that draft, summarise and act.\n\nIf the record of those decisions lives inside a platform, the platform holds the memory, sets the vocabulary and can take both away. SRS keeps the record in plain files the group owns, in types the group defined, readable by every participant, human or not.\n\nDecision sovereignty is the property this protects: the group decides what it decided, why, and what follows from it, and can show it later.\n\nResearch keeps adding to itself. SRS keeps the provenance and the integrity of a growing picture, so each new understanding stands on what came before instead of replacing it.\n\nSRS was first built to support [μDemocracy](https://mudemocracy.org), and stands on its own."
+    "lede": "Groups that govern themselves need a record that nobody else holds.",
+    "body": "Co-ops, collectives, communities and research teams make decisions together, and more and more alongside agents that draft, summarise and act. If the record lives inside a platform, the platform holds the memory and sets the vocabulary, and can take both away. SRS keeps the record in a file the group owns, in types the group defined, readable by every participant, human or not. It can sit alongside the systems a group already uses; it does not ask them to move.\n\nHolding the file is not the same as holding the meaning. Where sovereignty sits when agents do most of the writing is a question we are still working on. [See the open question](/patterns#where-sovereignty-lies).\n\nSRS was first built to support [μ.democracy](https://mudemocracy.org), and it stands on its own. [About the project](/about)."
   },
   "createdAt": "2026-10-07T19:33:51.844065868+00:00",
-  "updatedAt": "2026-12-10T10:34:03.635289390+00:00",
+  "updatedAt": "2026-12-11T12:24:21.712934274+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "claude-code"

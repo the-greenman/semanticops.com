@@ -1,0 +1,22 @@
+{
+  "instanceId": "d557eec3-dd84-4918-a075-436f45fea431",
+  "typeId": "a17e2e07-6dd3-4f47-b71b-080cd7f7918d",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.site",
+  "typeName": "section",
+  "fieldValues": {
+    "title": "Where does sovereignty lie?",
+    "slug": "where-sovereignty-lies",
+    "eyebrow": "An open question",
+    "lede": "Holding the files is not the same as holding the meaning. We are working out where sovereignty sits when agents do most of the writing.",
+    "body": "A group can own every file and still lose control of what its record says. When agents cluster, link and derive faster than anyone can follow, approving each change turns into clicking through things nobody has read. As I put it in a working session: \"I maintain sovereignty by doing the things I'm good at, not being a click monkey affirming things I can't review.\" A week later the record caught the problem plainly: decisions are very hard to judge, so I tend to just click the recommended option.\n\nOur current answer, held loosely, is that sovereignty sits with the account people give in their own words, with the decisions only they can take, and with the small part of the record they choose to manage closely. Agents carry the volume: clustering, linking, deriving, and the assurance that comes from cross-checks.\n\nWhat a person should review, and in what form, so that reviewing stays an act of judgement and not a ritual, is still open. A story of what changed, a diff, or only the items an agent is least sure of are the options on the table."
+  },
+  "createdAt": "2026-12-11T11:59:28.268708370+00:00",
+  "updatedAt": "2026-12-11T13:23:50.491879742+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
