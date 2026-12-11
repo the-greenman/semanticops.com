@@ -19,7 +19,7 @@
 
 ## Pages
 
-- [Home](/agents/home.md): SRS is an open file format for knowledge that keeps changing: structured enough to analyse, open enough to grow, and readable by people and AI alike. This site is generated from the records of an SRS repository. ([JSON](/agents/home.json))
+- [Home](/agents/home.md): SRS is an open file format for knowledge that keeps changing: structured enough to analyse, open enough to grow, and readable by people and by AI. This site is generated from the records of an SRS repository. ([JSON](/agents/home.json))
 - [Model](/agents/model.md): The SRS model in order: Field, Type, Package, Note, Record, Relation, Container, repository, validation, rendering and identity, each with a real example. ([JSON](/agents/model.json))
 - [Patterns](/agents/patterns.md): Six ordinary situations where meaning gets lost in prose and what SRS does about each, followed by real repositories, the rules we add on top, and an open question about sovereignty. ([JSON](/agents/patterns.json))
 - [Working with AI](/agents/ai.md): Information in an age of AI: SRS holds depth, not proof. Then how agents work with the records: a small model on a small job, writes checked by the tools, an editor where agents annotate and you write, and this site read as data. ([JSON](/agents/ai.json))

@@ -112,12 +112,12 @@ bash install.sh
 
 μ.democracy is the first consumer of SRS.
 
-It uses the standard for decision practice, which makes it the first test of whether the model holds up outside the specification. What μ.democracy needs from SRS is what SRS is tested against. Visit [mudemocracy.org](https://mudemocracy.org).
+It uses the standard for decision practice, which makes it the first test of whether the model holds up outside the specification. SRS is tested against what μ.democracy needs. Visit [mudemocracy.org](https://mudemocracy.org).
 
 
 ### Where it is going
 
-The direction is more portability, not more platform.
+The direction is towards more portability, and away from becoming a platform.
 
 Planned: working offline and reintegrating changes afterwards, a richer semantic diff, and federation between repositories. The standard is in a formation phase, so these will move.
 

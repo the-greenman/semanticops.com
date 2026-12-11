@@ -82,6 +82,20 @@ Facts live in `source/` (an SRS repository). `npm run source` validates `example
 - Explain the kind of technology and where it is going, not its current state. No issue numbers, RFC numbers, record or test counts, revision numbers or build numbers.
 - **Engage the source, do not adopt the language.** The design is shaped by held pairs (paper and ink, one source and two readers, meaning and expression) and by boundaries that are drawn and redrawn. Express that through geometry and structure. Visible copy never uses "yin", "yang", "Tao", "taiji", "wuji", "harmony of opposites" or cybernetic jargon, and nothing decorative that quotes an Eastern tradition. Code comments may name the lineage.
 - Never say (dead or over-claimed): Tier 1, TypedRecord, "three tiers", `graduatedAt`; federation, registry or cross-repository relations as current; changelog, revisions, audit trail; relation `assertedBy`, `confidence`, `status`; `createdBy`; `rootInstanceIds`, `instanceIndex`, `relations.json`, hyperedges; "export" as the rendering word. Never describe SRS as a workflow or permission engine, a storage or sync service, a knowledge graph, a universal ontology, cryptographically signed, or auto-merging. `find` and `similar` are lexical. AI never decides or ratifies. No stability or 1.0 promises.
+- **Voice.** The site speaks as a person who built the thing and is explaining it to a peer: "we" and "you", short plain declarative sentences, one concrete example before any abstraction. A sentence may open with But, So or And. A blunt aside is welcome ("This is a folder."). Say what a thing does, then stop. The reference is the owner's own essay paragraphs on mudemocracy.org; lean toward them a little, not all the way, because this site is more technical.
+- **Write none of these** (they read as machine-written, and the owner removes them on sight):
+  - the antithesis closer: "X, not Y." or "X. Not Y." used for effect ("a ladder, not a gate", "defaults, not laws"). Keep a contrast only when the reader would otherwise assume Y.
+  - the aphorism: a sentence built to be quoted and not to inform ("a capability that exists only in place is captivity").
+  - the negative run-up: "Not a file, not a message, not a row: a unit of knowledge".
+  - stacked parallels: "each source checked, each link made, each correction kept", "every A, every B, every C".
+  - the inserted triad, where two items or one would do.
+  - "is what lets", "is what makes" and other cleft sentences that delay the subject.
+  - the balanced semicolon ("The understanding moved; the provenance did not."). Use a full stop.
+  - intensifiers and stage directions: quietly, plainly, simply, truly, deeply, fundamentally, crucially, "it is worth noting", "in other words".
+  - a closing line that restates the paragraph as a moral.
+  - a label standing in for a sentence ("Enforcement is honest.").
+- A principle's name may keep its "this over that" form: that is its structure, not a flourish. The rule applies to the prose that explains it.
+- When you revise copy, say what changed in substance, not only in wording.
 - Do not lift prose from stale docs (`srs/docs/overview/*`, `srs-rust/skills/SKILL.md`, the root `srs-usage.md`, `srs/docs/research/*`).
 
 ### 6. Static build, portable hosting

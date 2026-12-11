@@ -8,9 +8,9 @@
     "claim": "Give the receiver enough context to understand, and never more than they can take in.",
     "title": "Depth without overload",
     "slug": "depth-without-overload",
-    "explanation": "Depth of context and freedom from overload pull against each other, and SRS keeps both. Knowledge is layered and drillable: a meaningful surface that can be entered progressively, deeper on demand. In the model, a Container's outline is the surface and the records nested beneath an entry are the depth. Going deeper adds detail. It does not change the story."
+    "explanation": "Depth of context and freedom from overload pull against each other, and SRS keeps both. Knowledge is layered: a surface that makes sense on its own, with more beneath it when you ask. In the model, a Container's outline is the surface and the records nested beneath an entry are the depth. Going deeper adds detail without changing the story."
   },
   "createdAt": "2026-10-05T19:18:42.122091865+00:00",
-  "updatedAt": "2026-10-05T19:18:42.122097667+00:00",
+  "updatedAt": "2026-12-11T15:21:32.404512917+00:00",
   "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
 }

@@ -21,7 +21,7 @@ SRS is that structure. It started as a way to support [μ.democracy](https://mud
 
 Groups that govern themselves need a record that nobody else holds.
 
-Co-ops, collectives, communities and research teams make decisions together, and more and more alongside agents that draft, summarise and act. If the record lives inside a platform, the platform holds the memory and sets the vocabulary, and can take both away. SRS keeps the record in a file the group owns, in types the group defined, readable by every participant, human or not. It can sit alongside the systems a group already uses; it does not ask them to move.
+Co-ops, collectives, communities and research teams make decisions together, and more and more alongside agents that draft, summarise and act. If the record lives inside a platform, the platform holds the memory and sets the vocabulary, and can take both away. SRS keeps the record in a file the group owns, in types the group defined, readable by every participant, human or not. It can sit alongside the systems a group already uses. It does not ask them to move.
 
 Where sovereignty sits when agents do most of the writing is a question we are still working on. [See the open question](/patterns#where-sovereignty-lies).
 
@@ -30,6 +30,6 @@ Where sovereignty sits when agents do most of the writing is a question we are s
 
 Write to Peter Brownell at greenman@the-organization.com.
 
-The standard and the code are open source on [GitHub](https://github.com/the-greenman/srs). The services at semanticops.com are run by The-Organization.com Ltd; see the [privacy policy](/privacy) and [terms](/terms).
+The standard and the code are open source on [GitHub](https://github.com/the-greenman/srs). The services at semanticops.com are run by The-Organization.com Ltd. See the [privacy policy](/privacy) and [terms](/terms).
 
 

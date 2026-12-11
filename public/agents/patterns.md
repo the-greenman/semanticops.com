@@ -67,7 +67,7 @@ In some cases we choose to keep an agent out of the text. A person writes it, as
 - **Structure lives in separate records.** Titles, links and counter-claims are records and relations beside the text.
 - **Removal is clean.** Delete the agent's records and the text is byte-identical.
 - **Each annotation is its own record**, so what the agent added can be told apart from what the person wrote.
-- **Enforcement is honest.** SRS gives the mechanism: records, relations, and a session write guard that a client can apply. The rule that agents never edit the text is the repository's own governance, not a tool rule.
+- **What enforces it.** SRS gives the mechanism: records, relations, and a session write guard that a client can apply. The rule that agents never edit the text is the repository's own governance, not a tool rule.
 
 **Case**: A paragraph has no title. The agent adds a title record, a link to a source and a counter-claim, each as its own record. The paragraph itself is never touched. Remove the three records and the text is exactly what the author wrote.
 
@@ -105,8 +105,8 @@ A person writes a long piece over weeks, changing its order and wording as the a
 - **A comment is a record** linked to exactly one paragraph by `comments-on`, with a kind such as suggestion, objection, evidence, question or task. Rewriting or moving the paragraph keeps the comment attached.
 - **Order is an arrangement in a container**, kept apart from the paragraphs, so reordering is one change and a comment can be about order.
 - **Draft, bin and snapshots are containers** kept beside the piece, so taking text out or going back is a change to records, not a loss.
-- **Evidence is related, not pasted.** A source record `evidences` a paragraph, so a comment can point at what is attached and how strong it is.
-- **The words stay the author's.** Comments sit beside the paragraphs. That an agent comments and does not rewrite is the repository's own governance, as in the pattern where an agent annotates and never edits.
+- **Evidence is linked to the paragraph.** A source record `evidences` a paragraph, so a comment can point at what is attached and how strong it is.
+- **The words stay the author's.** Comments sit beside the paragraphs. That an agent comments and does not rewrite is the repository's own governance, as in the pattern where an agent annotates without editing.
 
 **Case**: An essay on a community garden has a paragraph P3, "Why volunteers leave". A reader adds comment C1 (evidence) that points at survey S1, and comment C2 (suggestion): "swap P3 and P4". The author swaps them, and C1 and C2 still point at P3. The last line of P2 led into P3 and now leads into nothing, so comment C3 on P2 says so. Before: margin notes slide off the text they were about. After: every comment keeps its paragraph.
 
@@ -157,7 +157,7 @@ A programme supports ten organisations and wants to learn from all of them: how 
 
 **Conversations as evidence.** Each conversation where the work is explained, such as a call with a funder or a meeting with a councillor, becomes a record of who used a word first, whether the other side took it up, and the gaps it showed in the argument. A transcript that names third parties stays private, and records cite it by line number.
 
-**A picture that grows.** The research began with decisions. Looking at how groups record them led to markers: signs of self-government that could be traced in historical sources. The markers then became six capacities, the standard things an organisation has to be able to do. At each step the earlier shape stayed in the record. A capacity keeps the names it had before, and every claim, source and chart that used an old name still points at the same thing. The evidence was graded again against the new definitions, and anything worked out from the old shape was marked stale until it was checked. The understanding moved; the provenance did not.
+**A picture that grows.** The research began with decisions. Looking at how groups record them led to markers: signs of self-government that could be traced in historical sources. The markers then became six capacities, the standard things an organisation has to be able to do. At each step the earlier shape stayed in the record. A capacity keeps the names it had before, and every claim, source and chart that used an old name still points at the same thing. The evidence was graded again against the new definitions, and anything worked out from the old shape was marked stale until it was checked.
 
 **Evaluation in the same records.** The theory of change is built from records of distinct types: observations, mechanisms, conditions, outcomes, indicators and measurement results. Impact is a contribution claim, never sole attribution.
 
@@ -168,7 +168,7 @@ A programme supports ten organisations and wants to learn from all of them: how 
 
 SRS is a format. Each of our own repositories adds rules on top of it, and those rules are where most of the learning happens.
 
-**Agents comment; the author writes.** In the [SemanticOps essay editor](https://essay.semanticops.com), a general tool for writing with agent support while keeping control of the text, an agent can attach a comment to a paragraph, with a kind such as evidence, suggestion or objection. It does not rewrite the paragraph. The pattern [An agent annotates without editing](#agent-annotates) is this choice in general form.
+**Agents comment, and the author writes.** In the [SemanticOps essay editor](https://essay.semanticops.com), a general tool for writing with agent support while keeping control of the text, an agent can attach a comment to a paragraph, with a kind such as evidence, suggestion or objection. It does not rewrite the paragraph. The pattern [An agent annotates without editing](#agent-annotates) is this choice in general form.
 
 **Maintenance agents hold a mandate.** The μ.democracy repository is kept by agents that each work from one stance. One of them, the Synthesizer, has a brief that reads, in part: "Read all its claims. Write ONE record of what they show together; state the pattern, what it rules out, what would falsify it." Each job carries an authority: mechanical work can land on its own, judgement waits for the owner, and owner-level questions only ever become proposals.
 
@@ -183,10 +183,10 @@ None of these rules are part of SRS. They are each repository's own governance, 
 
 Holding the files is not the same as holding the meaning. We are working out where sovereignty sits when agents do most of the writing.
 
-A group can own every file and still lose control of what its record says. When agents cluster, link and derive faster than anyone can follow, approving each change turns into clicking through things nobody has read. As Peter Brownell, who started the project, put it in a working session: "I maintain sovereignty by doing the things I'm good at, not being a click monkey affirming things I can't review." A week later the record caught the problem plainly: decisions are very hard to judge, so the temptation is to just click the recommended option.
+A group can own every file and still lose control of what its record says. When agents cluster, link and derive faster than anyone can follow, approving each change turns into clicking through things nobody has read. As Peter Brownell, who started the project, put it in a working session: "I maintain sovereignty by doing the things I'm good at, not being a click monkey affirming things I can't review." A week later the record caught the problem: decisions are very hard to judge, so the temptation is to just click the recommended option.
 
 Our current answer, held loosely, is that sovereignty sits with the account people give in their own words, with the decisions only they can take, and with the small part of the record they choose to manage closely. Agents carry the volume: clustering, linking, deriving, and the assurance that comes from cross-checks.
 
-What a person should review, and in what form, so that reviewing stays an act of judgement and not a ritual, is still open. A story of what changed, a diff, or only the items an agent is least sure of are the options on the table.
+What a person should review, and in what form, so that reviewing stays an act of judgement, is still open. A story of what changed, a diff, or only the items an agent is least sure of are the options on the table.
 
 

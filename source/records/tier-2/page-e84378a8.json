@@ -7,9 +7,9 @@
   "fieldValues": {
     "title": "Home",
     "slug": "home",
-    "summary": "SRS is an open file format for knowledge that keeps changing: structured enough to analyse, open enough to grow, and readable by people and AI alike. This site is generated from the records of an SRS repository."
+    "summary": "SRS is an open file format for knowledge that keeps changing: structured enough to analyse, open enough to grow, and readable by people and by AI. This site is generated from the records of an SRS repository."
   },
   "createdAt": "2026-10-05T19:18:39.296479427+00:00",
-  "updatedAt": "2026-12-11T12:24:20.550948059+00:00",
+  "updatedAt": "2026-12-11T15:21:31.440763039+00:00",
   "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
 }

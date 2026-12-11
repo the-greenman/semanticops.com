@@ -9,10 +9,10 @@
     "slug": "about-contact",
     "eyebrow": "Get in touch",
     "lede": "Write to Peter Brownell at greenman@the-organization.com.",
-    "body": "The standard and the code are open source on [GitHub](https://github.com/the-greenman/srs). The services at semanticops.com are run by The-Organization.com Ltd; see the [privacy policy](/privacy) and [terms](/terms)."
+    "body": "The standard and the code are open source on [GitHub](https://github.com/the-greenman/srs). The services at semanticops.com are run by The-Organization.com Ltd. See the [privacy policy](/privacy) and [terms](/terms)."
   },
   "createdAt": "2026-12-10T15:09:10.826859341+00:00",
-  "updatedAt": "2026-12-11T13:23:50.403108829+00:00",
+  "updatedAt": "2026-12-11T15:22:11.791355552+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:musrs-relay",

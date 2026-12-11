@@ -9,7 +9,7 @@
       "fields": {
         "slug": "home",
         "title": "Home",
-        "summary": "SRS is an open file format for knowledge that keeps changing: structured enough to analyse, open enough to grow, and readable by people and AI alike. This site is generated from the records of an SRS repository."
+        "summary": "SRS is an open file format for knowledge that keeps changing: structured enough to analyse, open enough to grow, and readable by people and by AI. This site is generated from the records of an SRS repository."
       }
     },
     {
@@ -239,7 +239,7 @@
         "title": "A meeting note becomes a decision and two tasks",
         "eyebrow": "An example",
         "lede": "A team writes up its weekly planning meeting. From that note come a decision, with its reasons, and two tasks. Each task links to the decision, and the decision links back to the note, which is kept as written.",
-        "body": "That is the whole method, and each piece has a name:\n\n- **Note.** What was said or written, kept as it was.\n- **Type.** The shape you give a kind of thing once a pattern emerges. Here a decision has a statement and its reasons. SRS does not ship a fixed schema: you define the types your work needs, when it needs them.\n- **Record.** A note turned into a typed thing. The note stays, linked to what was made from it.\n- **Relation.** A named link between two records, such as `depends-on` or `derived-from`.\n\nPeople read the result as a document. Agents work with the same records as data. The types travel in the file beside the records, so anyone who receives it, person or agent, receives the vocabulary needed to read it.\n\nTypes are versioned, so the vocabulary can change as the work does, and it can be passed on so another team starts from yours. [The model in full](/model)."
+        "body": "Each piece has a name:\n\n- **Note.** What was said or written, kept as it was.\n- **Type.** The shape you give a kind of thing once a pattern emerges. Here a decision has a statement and its reasons. SRS does not ship a fixed schema: you define the types your work needs, when it needs them.\n- **Record.** A note turned into a typed thing. The note stays, linked to what was made from it.\n- **Relation.** A named link between two records, such as `depends-on` or `derived-from`.\n\nPeople read the result as a document. Agents work with the same records as data. The types travel in the file beside the records, so anyone who receives it, person or agent, receives the vocabulary needed to read it.\n\nTypes are versioned, so the vocabulary can change as the work does, and it can be passed on so another team starts from yours. [The model in full](/model)."
       }
     },
     {

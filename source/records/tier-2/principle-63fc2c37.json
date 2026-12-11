@@ -8,9 +8,9 @@
     "claim": "The people who create knowledge own it. It is portable and readable without permission from any central service or vendor.",
     "title": "Data sovereignty",
     "slug": "data-sovereignty",
-    "explanation": "Sovereignty is structural, not aspirational. A repository is a folder of plain JSON files, and its definitions travel with it. Reading it depends on no service staying in business."
+    "explanation": "A repository is a folder of plain JSON files, and its definitions travel with it. Reading it depends on no service staying in business."
   },
   "createdAt": "2026-10-05T19:18:42.306159526+00:00",
-  "updatedAt": "2026-10-05T19:18:42.306163875+00:00",
+  "updatedAt": "2026-12-11T15:21:32.535921243+00:00",
   "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
 }

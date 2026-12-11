@@ -10,7 +10,7 @@ The purpose, the governing core, the pairs SRS holds without settling, and the s
 
 SRS exists for one reason: to transfer a complex unit of knowledge, intact, from one mind or system to another.
 
-Not a file, not a message, not a row in a database: a unit of knowledge with its meaning attached. It preserves declared meaning and context, giving the receiver a better basis for interpretation. Everything else in the system is in service of that.
+The unit is more than a file, a message or a row in a database: it carries its meaning with it. SRS preserves the declared meaning and context, so the receiver has a better basis for interpretation.
 
 Two responsibilities follow. Transfer knowledge in layers, so it can be received without overload. And structure it with shared building blocks, so its meaning can be shared. A Type's required Fields mean a unit of knowledge cannot be transferred half-formed.
 
@@ -19,7 +19,7 @@ Two responsibilities follow. Transfer knowledge in layers, so it can be received
 
 Give the receiver enough context to understand, and never more than they can take in.
 
-Depth of context and freedom from overload pull against each other, and SRS keeps both. Knowledge is layered and drillable: a meaningful surface that can be entered progressively, deeper on demand. In the model, a Container's outline is the surface and the records nested beneath an entry are the depth. Going deeper adds detail. It does not change the story.
+Depth of context and freedom from overload pull against each other, and SRS keeps both. Knowledge is layered: a surface that makes sense on its own, with more beneath it when you ask. In the model, a Container's outline is the surface and the records nested beneath an entry are the depth. Going deeper adds detail without changing the story.
 
 
 ### The governing core
@@ -35,19 +35,19 @@ The principles below follow from it. The openness of the spec is the mechanism f
 
 The model must not presume who is in charge, who approves, or how a group is organised. Structure describes knowledge, never authority.
 
-Most collaboration tools quietly encode the structure of the organisation that built them: Conway's law made permanent in software. SRS is designed not to. Its structure comes from the knowledge being shared, not from a chain of command baked into the format. Relations are claims about knowledge, not control flow.
+Most collaboration tools encode the structure of the organisation that built them: Conway's law, fixed in software. SRS is designed not to. Its structure comes from the knowledge being shared, not from a chain of command baked into the format. Relations are claims about knowledge, not control flow.
 
 
 ### Data sovereignty
 
 The people who create knowledge own it. It is portable and readable without permission from any central service or vendor.
 
-Sovereignty is structural, not aspirational. A repository is a folder of plain JSON files, and its definitions travel with it. Reading it depends on no service staying in business.
+A repository is a folder of plain JSON files, and its definitions travel with it. Reading it depends on no service staying in business.
 
 
 ### Decision sovereignty
 
-Groups decide for themselves how they organise, govern, and act on their knowledge. SRS supplies the substrate for those decisions; it does not make them, and it does not lock them in.
+Groups decide for themselves how they organise, govern, and act on their knowledge. SRS supplies the substrate for those decisions. It does not make them, and it does not lock them in.
 
 SRS records what was decided and why. It never takes the decision, and it carries no roles or approvals that would decide on a group's behalf.
 
@@ -56,7 +56,7 @@ SRS records what was decided and why. It never takes the decision, and it carrie
 
 Some principles come as pairs. SRS does not pick a winner. It holds both, and a specific mechanism holds each pair.
 
-Depth without overload is the first. The other pairs are held the same way. None is a slogan to balance by feel: each is held by something concrete in the data model, so you can check it.
+Depth without overload is the first. The other pairs are held the same way. Each is held by something concrete in the data model, so you can check it.
 
 
 ### Fixed meaning, changing state
@@ -70,7 +70,7 @@ Field semantics are immutable and a Record binds to an exact Type version, so wh
 
 The same records serve people and agents, each through a surface built for them.
 
-Facts live once, as records, and a Composition projects them for each reader. People read a projection designed for people. Agents read the records as data, through tools or as files, with no scraping. Neither surface is a degraded copy of the other, because neither is the source.
+Facts live once, as records, and a Composition projects them for each reader. People read a projection designed for people. Agents read the records as data, through tools or as files, with no scraping. Neither surface is a cut-down copy of the other: both come from the records.
 
 
 ### Structure describes, never commands
@@ -98,7 +98,7 @@ In the SemanticOps stance, agents propose and people ratify. AI output is a prop
 
 These preferences choose between designs that both work. Each is stated as this over that.
 
-They are defaults, not laws. Each applies to a specific part of the model, and the explanation names that part.
+They are defaults. Each applies to a specific part of the model, and the explanation names that part.
 
 
 ### Increment over edit
@@ -152,7 +152,7 @@ A change to the standard ships with a migration that carries existing repositori
 
 ### Portability over possession
 
-A capability that exists only in place is captivity.
+Nothing should work only inside one tool or one place.
 
 If the only way to use a feature is inside one tool or one place, the tool owns the knowledge. Every held construct has a form that travels: a repository, a package, a single file.
 
@@ -161,7 +161,7 @@ If the only way to use a feature is inside one tool or one place, the tool owns 
 
 A conforming tool keeps data it does not understand intact.
 
-An extension a tool does not implement, or a field it has never seen, is carried through unchanged and not dropped. Recognition is optional. Preservation is not.
+An extension a tool does not implement, or a field it has never seen, is carried through unchanged and not dropped. A tool may ignore what it does not recognise, but it must not lose it.
 
 
 ### What is out of scope
