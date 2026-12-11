@@ -51,6 +51,7 @@ import ProjectionFan from "../components/diagram/ProjectionFan.astro";
 import RelationSentence from "../components/diagram/RelationSentence.astro";
 import RingNode from "../components/diagram/RingNode.astro";
 import Target from "../components/diagram/Target.astro";
+import TwoCopies from "../components/diagram/TwoCopies.astro";
 import TwoSurfaces from "../components/diagram/TwoSurfaces.astro";
 import PatternEntry from "../components/PatternEntry.astro";
 import TryIt from "../components/TryIt.astro";
@@ -733,6 +734,9 @@ const sgStory = storyOf(storyPage("home"));
       </Specimen>
       <Specimen layout="bare" title="RenameDrift" note="A rename in two kinds of knowledge base. Notes link by name, so links to the old name become dashed lines ending in a cross. Records link by id, so solid arrows still land. Props: oldName, newName, notesResult, recordsResult." code={`<RenameDrift oldName="Decision architecture" newName="Decision practice" />`}>
         <RenameDrift number={8} id="sg-rename" />
+      </Specimen>
+      <Specimen layout="bare" title="TwoCopies" note="The problem and the answer side by side: a document and a database kept as two copies that drift apart, then one file of records read as a document by a person and as data by an agent. Props: before, after, document, database, drift, file, person, agent." code={`<TwoCopies />`}>
+        <TwoCopies number={15} id="sg-two-copies" />
       </Specimen>
       <Specimen layout="bare" title="ClaimChain" note="A claim that shows its working: quotations from sources evidence a claim and its counter-claim, and a guide page is rendered from the chain. Props: claim, counter, source, counterSource, the relation labels, guide." code={`<ClaimChain claim="Remote standups reduce meeting load" />`}>
         <ClaimChain number={9} id="sg-claims" />

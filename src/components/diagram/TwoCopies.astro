@@ -1,0 +1,96 @@
+---
+import Actor from "./Actor.astro";
+import Canvas from "./Canvas.astro";
+import Disc from "./Disc.astro";
+import Figure from "./Figure.astro";
+import Link from "./Link.astro";
+import Page from "./Page.astro";
+import RingNode from "./RingNode.astro";
+import Stop from "./Stop.astro";
+
+/**
+ * The problem and the answer, side by side. Before: a document people read and a database
+ * software queries, kept as two copies that drift apart (a dashed link ending in a cross).
+ * After: one file of records, read as a document by a person and as data by an agent.
+ */
+interface Props {
+  number?: number;
+  caption?: string;
+  id?: string;
+  /** The two headings. */
+  before?: string;
+  after?: string;
+  document?: string;
+  database?: string;
+  drift?: string;
+  file?: string;
+  person?: string;
+  agent?: string;
+  grid?: boolean;
+  motion?: boolean;
+}
+
+const {
+  number = 2,
+  caption = "Two copies drift apart: a document for people and a database for software. One file of records serves both.",
+  id = "dg-two-copies",
+  before = "Two copies",
+  after = "One copy",
+  document = "a document for people",
+  database = "a database for software",
+  drift = "they drift apart",
+  file = "one file you hold",
+  person = "read as a document",
+  agent = "worked with as data",
+  grid = true,
+  motion = false,
+} = Astro.props;
+
+const title = `${before}, and ${after.toLowerCase()}`;
+const desc = `${before}: ${document} and ${database}, joined by a broken link: ${drift}. ${after}: ${file}, ${person} by a person and ${agent} by an agent.`;
+const rows = [0, 1, 2];
+---
+
+<Figure {number} {caption} {grid} {motion}>
+  <Canvas layout="wide" {id} {title} {desc} viewBox="0 0 800 280">
+    <text class="dg-text dg-text--caps dg-text--strong" x={30} y={30}>{before}</text>
+    <Page x={40} y={64} w={90} h={120} lines={5} />
+    <text class="dg-text dg-text--muted" x={30} y={216}>{document}</text>
+    <Link x1={130} y1={140} x2={262} y2={140} dashed inset={10} insetEnd={0} />
+    <Stop cx={270} cy={140} />
+    <text class="dg-text dg-text--muted" x={148} y={116}>{drift}</text>
+    {rows.map((i) => <Disc cx={320} cy={90 + i * 34} r={11} tone="record" />)}
+    {rows.map((i) => <Link x1={320} y1={90 + i * 34} x2={372} y2={90 + i * 34} tone="ink" inset={16} insetEnd={0} arrow="none" />)}
+    <text class="dg-text dg-text--muted" x={262} y={216}>{database}</text>
+    <text class="dg-text dg-text--caps dg-text--strong" x={490} y={30}>{after}</text>
+    <Link x1={640} y1={124} x2={520} y2={124} tone="ink" arrow="end" inset={40} insetEnd={16} />
+    <Link x1={640} y1={124} x2={760} y2={124} arrow="end" inset={40} insetEnd={16} />
+    <RingNode cx={640} cy={124} r={36} tone="structure" inner="none" />
+    {rows.map((i) => <Disc cx={640 + (i - 1) * 20} cy={i === 1 ? 112 : 134} r={7} tone="record" />)}
+    <text class="dg-text" x={640} y={190} text-anchor="middle">{file}</text>
+    <Actor cx={520} cy={124} r={11} kind="human" />
+    <text class="dg-text dg-text--muted" x={520} y={250} text-anchor="middle">{person}</text>
+    <Actor cx={760} cy={124} r={11} kind="agent" />
+    <text class="dg-text dg-text--muted" x={790} y={250} text-anchor="end">{agent}</text>
+  </Canvas>
+  <Canvas layout="narrow" {id} {title} {desc} viewBox="0 0 340 560">
+    <text class="dg-text dg-text--caps dg-text--strong" x={14} y={24}>{before}</text>
+    <Page x={24} y={50} w={64} h={84} lines={4} />
+    <text class="dg-text dg-text--muted" x={104} y={92} dominant-baseline="central">{document}</text>
+    <Link x1={56} y1={134} x2={56} y2={176} dashed inset={8} insetEnd={0} />
+    <Stop cx={56} cy={184} />
+    <text class="dg-text dg-text--muted" x={104} y={166} dominant-baseline="central">{drift}</text>
+    {rows.map((i) => <Disc cx={36 + i * 30} cy={226} r={10} tone="record" />)}
+    <text class="dg-text dg-text--muted" x={24} y={266}>{database}</text>
+    <text class="dg-text dg-text--caps dg-text--strong" x={14} y={326}>{after}</text>
+    <Link x1={170} y1={410} x2={50} y2={410} tone="ink" arrow="end" inset={36} insetEnd={14} />
+    <Link x1={170} y1={410} x2={290} y2={410} arrow="end" inset={36} insetEnd={14} />
+    <RingNode cx={170} cy={410} r={32} tone="structure" inner="none" />
+    {rows.map((i) => <Disc cx={170 + (i - 1) * 18} cy={i === 1 ? 400 : 420} r={6} tone="record" />)}
+    <text class="dg-text" x={170} y={470} text-anchor="middle">{file}</text>
+    <Actor cx={50} cy={410} r={10} kind="human" />
+    <text class="dg-text dg-text--muted" x={14} y={508}>{person}</text>
+    <Actor cx={290} cy={410} r={10} kind="agent" />
+    <text class="dg-text dg-text--muted" x={326} y={536} text-anchor="end">{agent}</text>
+  </Canvas>
+</Figure>

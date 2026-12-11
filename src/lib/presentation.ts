@@ -21,6 +21,7 @@ import ProjectionFan from "../components/diagram/ProjectionFan.astro";
 import RelationSentence from "../components/diagram/RelationSentence.astro";
 import RecordsToDocument from "../components/diagram/RecordsToDocument.astro";
 import RenameDrift from "../components/diagram/RenameDrift.astro";
+import TwoCopies from "../components/diagram/TwoCopies.astro";
 import TwoSurfaces from "../components/diagram/TwoSurfaces.astro";
 import WorkedExample from "../components/diagram/WorkedExample.astro";
 
@@ -42,6 +43,7 @@ export const visuals = {
   RecordsToDocument,
   RelationSentence,
   RenameDrift,
+  TwoCopies,
   TwoSurfaces,
   WorkedExample,
 };
@@ -73,7 +75,7 @@ const looks: Record<string, Look> = {
   "home:hero": { hero: true, actions: ["model", "architecture"] },
   // The worked example sits in a band of its own, right after the hero.
   "worked-example": { band: "page", visual: "WorkedExample" },
-  problem: { ledeAs: "quote" },
+  problem: { ledeAs: "quote", visual: "TwoCopies" },
   // The six steps, shown once on one meeting: note, decision, tasks, two readings.
   "home:how-you-work": { visual: "WorkedExample" },
   idea: { band: "ink", visual: "ProjectionFan" },
