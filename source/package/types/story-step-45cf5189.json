@@ -1,0 +1,30 @@
+{
+  "id": "45cf5189-1b85-4a83-b407-33691f2ddff6",
+  "namespace": "com.semanticops.site",
+  "name": "story-step",
+  "version": 1,
+  "description": "One step of a stepped animation: a short title and the one-line caption shown while the step plays.",
+  "fields": [
+    {
+      "fieldId": "d5fcce40-0710-4b13-a3e3-9d43ad53be63",
+      "order": 1,
+      "required": true
+    },
+    {
+      "fieldId": "36b6e082-f7e1-4966-a6ca-91722d006256",
+      "order": 2,
+      "required": true
+    },
+    {
+      "fieldId": "20a91bc4-e0bf-406d-9f53-9f311ecced27",
+      "order": 3,
+      "required": true
+    }
+  ],
+  "identityFieldId": "d5fcce40-0710-4b13-a3e3-9d43ad53be63",
+  "aiGuidance": {
+    "purpose": "Use for one step of an animation. Steps are read in container order. The story-label records nested under a step are the words drawn in the picture when that step appears. The drawing is code; every word in it is one of these records."
+  },
+  "createdAt": "2026-12-11T13:44:08.770884366+00:00",
+  "$schema": "https://srs.semanticops.com/schema/2.0/type.json"
+}

@@ -1,0 +1,18 @@
+{
+  "instanceId": "894bf3cd-ae58-4df6-aca9-10cc9da07c27",
+  "typeId": "4881210c-74a9-49eb-b8b8-91d263e1e52c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.site",
+  "typeName": "story-label",
+  "fieldValues": {
+    "title": "a spoken note",
+    "slug": "label-note"
+  },
+  "createdAt": "2026-12-11T13:44:23.236772947+00:00",
+  "updatedAt": "2026-12-11T13:52:36.613727363+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

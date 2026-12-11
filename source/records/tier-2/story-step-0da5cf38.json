@@ -1,0 +1,19 @@
+{
+  "instanceId": "0da5cf38-5948-4526-86ca-b03be851cb9b",
+  "typeId": "45cf5189-1b85-4a83-b407-33691f2ddff6",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.site",
+  "typeName": "story-step",
+  "fieldValues": {
+    "title": "The layer underneath",
+    "slug": "story-layer",
+    "line": "The claim is a record of a type the group defined. The type and its fields travel in the same file, so a person and an agent read the same thing."
+  },
+  "createdAt": "2026-12-11T13:44:23.526524956+00:00",
+  "updatedAt": "2026-12-11T13:44:23.526532095+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

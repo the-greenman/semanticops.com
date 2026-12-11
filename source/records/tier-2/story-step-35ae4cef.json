@@ -1,0 +1,19 @@
+{
+  "instanceId": "35ae4cef-f208-4769-b0de-f0029018ff6d",
+  "typeId": "45cf5189-1b85-4a83-b407-33691f2ddff6",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.site",
+  "typeName": "story-step",
+  "fieldValues": {
+    "title": "Behind the claim, its evidence",
+    "slug": "story-evidence",
+    "line": "The claim links to a quotation, and the quotation to the source it was taken from."
+  },
+  "createdAt": "2026-12-11T13:44:22.426690280+00:00",
+  "updatedAt": "2026-12-11T13:44:22.426698803+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

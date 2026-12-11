@@ -47,7 +47,9 @@
     "types/principle-a21a7a0c.json",
     "types/pattern-9b5f45da.json",
     "types/route-step-edf627e9.json",
-    "types/try-option-cfd7a91d.json"
+    "types/try-option-cfd7a91d.json",
+    "types/story-step-45cf5189.json",
+    "types/story-label-4881210c.json"
   ],
   "relationTypes": [],
   "views": [
@@ -58,7 +60,9 @@
     "views/principle-markdown-d597c61a.json",
     "views/pattern-markdown-ff02db55.json",
     "views/route-step-markdown-ad4ed43a.json",
-    "views/try-option-markdown-d6b006d3.json"
+    "views/try-option-markdown-d6b006d3.json",
+    "views/story-step-markdown-b64c65de.json",
+    "views/story-label-markdown-61418aad.json"
   ],
   "compositions": [
     "compositions/home-page-21c83e15.json",

@@ -1,0 +1,18 @@
+{
+  "instanceId": "ab213b9f-0621-43ed-96c0-c58ba5ee50cd",
+  "typeId": "4881210c-74a9-49eb-b8b8-91d263e1e52c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.site",
+  "typeName": "story-label",
+  "fieldValues": {
+    "title": "type: claim",
+    "slug": "label-type"
+  },
+  "createdAt": "2026-12-11T13:44:23.674742733+00:00",
+  "updatedAt": "2026-12-11T13:44:23.674755229+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

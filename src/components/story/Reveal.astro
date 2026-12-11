@@ -1,0 +1,17 @@
+---
+/**
+ * One part of an animation's drawing that appears at a moment on the timeline. Inside an
+ * explainer the engine fades it in from `at` seconds; anywhere else (no JavaScript, print,
+ * the poster) it is simply there, so the finished picture is always the natural state.
+ */
+interface Props {
+  /** Seconds from the start of the animation: use `story.at(step, offset)`. */
+  at: number;
+  /** Seconds the fade takes. */
+  over?: number;
+}
+
+const { at, over = 0.6 } = Astro.props;
+---
+
+<g data-at={at} data-for={over} data-fx="fade"><slot /></g>

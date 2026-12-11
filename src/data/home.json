@@ -25,6 +25,200 @@
       }
     },
     {
+      "instanceId": "ba257ea9-13ad-4cbc-88d2-9a66afc95796",
+      "type": "story-step",
+      "slug": "story-published",
+      "fields": {
+        "slug": "story-published",
+        "title": "A story people can read",
+        "line": "The small democracy story is a published page. Anyone can read its chapters and charts."
+      }
+    },
+    {
+      "instanceId": "356efe59-a2ef-4f87-838b-74632cddf909",
+      "type": "story-label",
+      "slug": "label-story",
+      "fields": {
+        "slug": "label-story",
+        "title": "the published story"
+      }
+    },
+    {
+      "instanceId": "8b028c8b-e8d1-4868-b24b-073aa770eed6",
+      "type": "story-label",
+      "slug": "label-caption",
+      "fields": {
+        "slug": "label-caption",
+        "title": "A published story, peeled back to the records it is made from."
+      }
+    },
+    {
+      "instanceId": "ad521ab5-e8a3-4d35-a7ef-f342d003401b",
+      "type": "story-step",
+      "slug": "story-claim",
+      "fields": {
+        "slug": "story-claim",
+        "title": "Behind a sentence, a claim",
+        "line": "A sentence on the page is drawn from a claim record. The page is rendered from the records, never the other way round."
+      }
+    },
+    {
+      "instanceId": "9bb07ba8-2c8c-4e6f-b15f-1806aa9c3edc",
+      "type": "story-label",
+      "slug": "label-claim",
+      "fields": {
+        "slug": "label-claim",
+        "title": "47 co-operative societies in 2000"
+      }
+    },
+    {
+      "instanceId": "bc733fd8-5bad-43be-b66b-3033a4799363",
+      "type": "story-label",
+      "slug": "label-rendered",
+      "fields": {
+        "slug": "label-rendered",
+        "title": "rendered"
+      }
+    },
+    {
+      "instanceId": "35ae4cef-f208-4769-b0de-f0029018ff6d",
+      "type": "story-step",
+      "slug": "story-evidence",
+      "fields": {
+        "slug": "story-evidence",
+        "title": "Behind the claim, its evidence",
+        "line": "The claim links to a quotation, and the quotation to the source it was taken from."
+      }
+    },
+    {
+      "instanceId": "b256a02c-af99-432a-9d6c-7e45267dd5bb",
+      "type": "story-label",
+      "slug": "label-evidences",
+      "fields": {
+        "slug": "label-evidences",
+        "title": "evidences"
+      }
+    },
+    {
+      "instanceId": "d28d3eba-dd7f-43c1-a856-a69c3b58a207",
+      "type": "story-label",
+      "slug": "label-quotation",
+      "fields": {
+        "slug": "label-quotation",
+        "title": "quotation"
+      }
+    },
+    {
+      "instanceId": "c440abe1-620b-43d3-8e79-d72ec52e68bc",
+      "type": "story-label",
+      "slug": "label-quoted-from",
+      "fields": {
+        "slug": "label-quoted-from",
+        "title": "derived-from"
+      }
+    },
+    {
+      "instanceId": "3e6290f6-42ce-4c83-9124-4dafa76b72c2",
+      "type": "story-label",
+      "slug": "label-source",
+      "fields": {
+        "slug": "label-source",
+        "title": "source: Ekberg"
+      }
+    },
+    {
+      "instanceId": "e8754cee-83e7-43f5-91bf-9a9a3a8d953e",
+      "type": "story-step",
+      "slug": "story-words",
+      "fields": {
+        "slug": "story-words",
+        "title": "Where it started",
+        "line": "The chain ends in a dated note of what was said, kept as spoken."
+      }
+    },
+    {
+      "instanceId": "894bf3cd-ae58-4df6-aca9-10cc9da07c27",
+      "type": "story-label",
+      "slug": "label-note",
+      "fields": {
+        "slug": "label-note",
+        "title": "a spoken note"
+      }
+    },
+    {
+      "instanceId": "c6e042a7-12c3-4db0-9d17-75deeec6d34f",
+      "type": "story-label",
+      "slug": "label-note-link",
+      "fields": {
+        "slug": "label-note-link",
+        "title": "derived-from"
+      }
+    },
+    {
+      "instanceId": "0da5cf38-5948-4526-86ca-b03be851cb9b",
+      "type": "story-step",
+      "slug": "story-layer",
+      "fields": {
+        "slug": "story-layer",
+        "title": "The layer underneath",
+        "line": "The claim is a record of a type the group defined. The type and its fields travel in the same file, so a person and an agent read the same thing."
+      }
+    },
+    {
+      "instanceId": "ab213b9f-0621-43ed-96c0-c58ba5ee50cd",
+      "type": "story-label",
+      "slug": "label-type",
+      "fields": {
+        "slug": "label-type",
+        "title": "type: claim"
+      }
+    },
+    {
+      "instanceId": "c3306152-780c-4fb8-bf61-36c6186430c3",
+      "type": "story-label",
+      "slug": "label-field-1",
+      "fields": {
+        "slug": "label-field-1",
+        "title": "statement"
+      }
+    },
+    {
+      "instanceId": "ac95a7d2-0767-49da-ad44-0099a3ee60d4",
+      "type": "story-label",
+      "slug": "label-field-2",
+      "fields": {
+        "slug": "label-field-2",
+        "title": "warrant"
+      }
+    },
+    {
+      "instanceId": "45316222-d41f-4b88-a160-fd8312759b21",
+      "type": "story-label",
+      "slug": "label-field-3",
+      "fields": {
+        "slug": "label-field-3",
+        "title": "falsifier"
+      }
+    },
+    {
+      "instanceId": "6118136d-8e14-41fc-b795-87264c38e8e0",
+      "type": "story-label",
+      "slug": "label-person",
+      "fields": {
+        "slug": "label-person",
+        "title": "a person reads the story"
+      }
+    },
+    {
+      "instanceId": "26e55403-8ad2-45e8-82ab-43d57980dda7",
+      "type": "story-label",
+      "slug": "label-agent",
+      "fields": {
+        "slug": "label-agent",
+        "title": "an agent reads the records"
+      }
+    },
+    {
       "instanceId": "ade953c2-e407-4e14-b1eb-74c9f12f5cf4",
       "type": "section",
       "slug": "problem",

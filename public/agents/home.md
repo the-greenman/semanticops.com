@@ -13,6 +13,79 @@ SRS is an open file format for knowledge that keeps changing: people read it as 
 It is made for research and learning teams, programmes that learn across many cases, groups that govern themselves, and the engineers who build for them.
 
 
+#### A story people can read
+
+The small democracy story is a published page. Anyone can read its chapters and charts.
+
+
+##### the published story
+
+
+##### A published story, peeled back to the records it is made from.
+
+
+#### Behind a sentence, a claim
+
+A sentence on the page is drawn from a claim record. The page is rendered from the records, never the other way round.
+
+
+##### 47 co-operative societies in 2000
+
+
+##### rendered
+
+
+#### Behind the claim, its evidence
+
+The claim links to a quotation, and the quotation to the source it was taken from.
+
+
+##### evidences
+
+
+##### quotation
+
+
+##### derived-from
+
+
+##### source: Ekberg
+
+
+#### Where it started
+
+The chain ends in a dated note of what was said, kept as spoken.
+
+
+##### a spoken note
+
+
+##### derived-from
+
+
+#### The layer underneath
+
+The claim is a record of a type the group defined. The type and its fields travel in the same file, so a person and an agent read the same thing.
+
+
+##### type: claim
+
+
+##### statement
+
+
+##### warrant
+
+
+##### falsifier
+
+
+##### a person reads the story
+
+
+##### an agent reads the records
+
+
 ### Knowledge does not travel intact
 
 The hard part is to transfer a complex unit of knowledge, intact, from one mind or system to another, or from one moment to the next. Not a file, not a message, not a row in a database.

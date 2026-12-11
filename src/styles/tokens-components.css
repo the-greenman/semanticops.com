@@ -77,4 +77,7 @@
   --dg-text-muted: var(--color-muted);
   --dg-halo: 18px; /* the ground-coloured halo under every label, in user units: wider than a word space */
   --dg-delay: 0s; /* motion start delay; primitives override it inline */
+
+  /* Explainer: how far a stepped animation has played, 0 to 1. The engine sets it on its player; 1 is the static page, the whole story told. */
+  --explainer-progress: 1;
 }

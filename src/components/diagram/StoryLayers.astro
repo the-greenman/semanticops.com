@@ -1,0 +1,119 @@
+---
+import type { Story } from "../../lib/story";
+import Reveal from "../story/Reveal.astro";
+import Actor from "./Actor.astro";
+import Canvas from "./Canvas.astro";
+import Disc from "./Disc.astro";
+import Link from "./Link.astro";
+import Page from "./Page.astro";
+import RingNode from "./RingNode.astro";
+import { wrap } from "./geometry";
+
+/**
+ * The research case, peeled back in five steps: a published story; the claim behind one
+ * sentence; the quotation and source that evidence it; the spoken note it began as; then the
+ * claim's type and fields, with the two readers of the one file. Only the drawing lives here:
+ * every word is a story-label record (`story.label`), and each part appears at `story.at`.
+ * Draw it inside the Explainer host, or on its own as a static figure.
+ */
+interface Props {
+  story: Story;
+  /** Unique in the page. */
+  id: string;
+}
+
+const { story, id } = Astro.props;
+const { label: l, at } = story;
+const title = story.steps.map((s) => s.title).join(". ");
+const desc = story.steps.map((s) => s.line).join(" ");
+const claimWide = wrap(l("label-claim"), 20);
+const claimNarrow = wrap(l("label-claim"), 20);
+const fields = ["label-field-1", "label-field-2", "label-field-3"].map(l);
+---
+
+<Canvas layout="wide" {id} {title} {desc} viewBox="0 0 640 480">
+  <Reveal at={at(0, 0.2)}>
+    <Page x={30} y={70} w={100} h={140} lines={6} mark={2} />
+    <text class="dg-text dg-text--muted" x={84} y={236} text-anchor="middle">{l("label-story")}</text>
+  </Reveal>
+  <Reveal at={at(1, 0.2)}>
+    <Link x1={262} y1={140} x2={130} y2={140} tone="ink" arrow="end" inset={26} insetEnd={8} label={l("label-rendered")} />
+  </Reveal>
+  <Reveal at={at(1, 0.8)}>
+    <Disc cx={262} cy={140} r={26} tone="record" />
+    {claimWide.map((t, i) => <text class="dg-text" x={262} y={98 - (claimWide.length - 1 - i) * 20} text-anchor="middle">{t}</text>)}
+  </Reveal>
+  <Reveal at={at(2, 0.2)}>
+    <Link x1={418} y1={140} x2={262} y2={140} arrow="end" inset={11} insetEnd={32} label={l("label-evidences")} />
+    <Disc cx={418} cy={140} r={11} tone="record" label={l("label-quotation")} labelPosition="below" />
+  </Reveal>
+  <Reveal at={at(2, 1.2)}>
+    <Link x1={418} y1={140} x2={572} y2={140} arrow="end" inset={11} insetEnd={22} label={l("label-quoted-from")} />
+    <RingNode cx={572} cy={140} r={18} tone="ink" inner="dot" label={l("label-source")} labelPosition="below" />
+  </Reveal>
+  <Reveal at={at(3, 0.2)}>
+    <Link x1={262} y1={140} x2={500} y2={330} arrow="end" inset={30} insetEnd={8} label={l("label-note-link")} />
+  </Reveal>
+  <Reveal at={at(3, 0.8)}>
+    <Page x={500} y={300} w={90} h={110} lines={4} tone="note" />
+    <text class="dg-text dg-text--muted" x={545} y={434} text-anchor="middle">{l("label-note")}</text>
+  </Reveal>
+  <Reveal at={at(4, 0.2)}>
+    <Link x1={262} y1={140} x2={110} y2={350} tone="structure" dashed inset={30} insetEnd={22} />
+    <Disc cx={110} cy={350} r={18} tone="structure" label={l("label-type")} labelPosition="below" />
+  </Reveal>
+  <Reveal at={at(4, 1)}>
+    {fields.map((f, i) => <Link x1={110} y1={350} x2={230} y2={318 + i * 32} tone="field" inset={20} insetEnd={10} />)}
+    {fields.map((f, i) => <Disc cx={230} cy={318 + i * 32} r={8} tone="field" label={f} labelPosition="right" />)}
+  </Reveal>
+  <Reveal at={at(4, 2)}>
+    <Actor cx={52} cy={34} r={10} kind="human" label={l("label-person")} labelPosition="right" />
+    <Actor cx={372} cy={34} r={10} kind="agent" label={l("label-agent")} labelPosition="right" />
+  </Reveal>
+</Canvas>
+<Canvas layout="narrow" {id} {title} {desc} viewBox="0 0 340 640">
+  <Reveal at={at(0, 0.2)}>
+    <Page x={12} y={52} w={56} h={72} lines={5} mark={2} />
+    <text class="dg-text dg-text--muted" x={84} y={88} dominant-baseline="central">{l("label-story")}</text>
+  </Reveal>
+  <Reveal at={at(1, 0.2)}>
+    <Link x1={40} y1={212} x2={40} y2={130} tone="ink" arrow="end" inset={22} insetEnd={0} />
+    <text class="dg-text dg-text--muted" x={54} y={160}>{l("label-rendered")}</text>
+  </Reveal>
+  <Reveal at={at(1, 0.8)}>
+    <Disc cx={40} cy={212} r={22} tone="record" />
+    {claimNarrow.map((t, i) => <text class="dg-text" x={76} y={198 + i * 20}>{t}</text>)}
+  </Reveal>
+  <Reveal at={at(2, 0.2)}>
+    <Link x1={40} y1={300} x2={40} y2={234} arrow="end" inset={12} insetEnd={0} />
+    <text class="dg-text dg-text--muted" x={54} y={274}>{l("label-evidences")}</text>
+    <Disc cx={40} cy={300} r={12} tone="record" />
+    <text class="dg-text" x={64} y={300} dominant-baseline="central">{l("label-quotation")}</text>
+  </Reveal>
+  <Reveal at={at(2, 1.2)}>
+    <Link x1={40} y1={300} x2={40} y2={374} arrow="end" inset={12} insetEnd={0} />
+    <text class="dg-text dg-text--muted" x={54} y={346}>{l("label-quoted-from")}</text>
+    <RingNode cx={40} cy={392} r={16} tone="ink" inner="dot" />
+    <text class="dg-text" x={68} y={392} dominant-baseline="central">{l("label-source")}</text>
+  </Reveal>
+  <Reveal at={at(3, 0.2)}>
+    <Link x1={40} y1={212} x2={250} y2={312} arrow="end" inset={26} insetEnd={6} />
+    <text class="dg-text dg-text--muted" x={244} y={326} text-anchor="end">{l("label-note-link")}</text>
+  </Reveal>
+  <Reveal at={at(3, 0.8)}>
+    <Page x={250} y={300} w={64} h={84} lines={4} tone="note" />
+    <text class="dg-text dg-text--muted" x={282} y={408} text-anchor="middle">{l("label-note")}</text>
+  </Reveal>
+  <Reveal at={at(4, 0.2)}>
+    <Disc cx={40} cy={478} r={16} tone="structure" />
+    <text class="dg-text" x={68} y={478} dominant-baseline="central">{l("label-type")}</text>
+  </Reveal>
+  <Reveal at={at(4, 1)}>
+    {fields.map((f, i) => <Link x1={40} y1={478} x2={76} y2={518 + i * 26} tone="field" inset={16} insetEnd={8} />)}
+    {fields.map((f, i) => <Disc cx={76} cy={518 + i * 26} r={7} tone="field" label={f} labelPosition="right" />)}
+  </Reveal>
+  <Reveal at={at(4, 2)}>
+    <Actor cx={22} cy={22} r={10} kind="human" label={l("label-person")} labelPosition="right" />
+    <Actor cx={22} cy={616} r={10} kind="agent" label={l("label-agent")} labelPosition="right" />
+  </Reveal>
+</Canvas>

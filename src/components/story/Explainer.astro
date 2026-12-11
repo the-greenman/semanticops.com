@@ -1,0 +1,170 @@
+---
+import type { StoryStep } from "../../lib/story";
+import Button from "../Button.astro";
+
+/**
+ * The host for a stepped animation: the explainer engine's player around one drawing, with
+ * the steps listed beneath as its captions and its navigation. Complete without JavaScript:
+ * the poster is the finished drawing and the steps are plain text. The engine, when it
+ * loads, plays the same drawing step by step as the figure scrolls into view.
+ *
+ * Give the drawing twice, in the `poster` and `scene` slots, with different ids (an svg's
+ * title and description ids must be unique in the page).
+ */
+interface Props {
+  /** Unique in the page. Also the scene id in the manifest. */
+  id: string;
+  /** From `story.manifest(id)`. */
+  manifest: object;
+  steps: StoryStep[];
+  /** The drawing's two viewBox sizes, "WxH": the engine lays the scene out at exactly this size and scales it. Wide is at least 600 wide, narrow is less. */
+  wide: string;
+  narrow: string;
+}
+
+const { id, manifest, steps, wide, narrow } = Astro.props;
+// The JSON sits in a <script>: neutralise any "<" so it cannot end the element.
+const manifestJson = JSON.stringify(manifest).replace(/</g, "\\u003c");
+---
+
+<div class="explainer" {id}>
+  <explainer-player canvas={`${wide} ${narrow}@<600`} poster="still" play="enter">
+    <div data-explainer-poster><slot name="poster" /></div>
+    <template data-scene={id}><slot name="scene" /></template>
+    <script type="application/json" data-manifest set:html={manifestJson}></script>
+    <div class="explainer__panel">
+      <ol class="explainer__steps">
+        {
+          steps.map((s, i) => (
+            <li class="explainer__step" style={`--step:${i};--steps:${steps.length}`}>
+              <button class="explainer__go" type="button" disabled data-explainer-action="jump" data-explainer-to={s.slug}>
+                {s.title}
+              </button>
+              <span class="explainer__line">{s.line}</span>
+            </li>
+          ))
+        }
+      </ol>
+      <div class="explainer__controls">
+        <div class="cluster">
+          <Button variant="mono" size="sm" data-explainer-action="toggle">Play or pause</Button>
+          <Button variant="mono" size="sm" data-explainer-action="restart">Replay</Button>
+        </div>
+      </div>
+    </div>
+  </explainer-player>
+</div>
+
+<script>
+  // The one client script beside the theme: the explainer engine. Without it the page shows the poster and the steps as text.
+  import "explainer";
+
+  customElements.whenDefined("explainer-player").then(() => {
+    for (const go of document.querySelectorAll<HTMLButtonElement>(".explainer__go")) go.disabled = false;
+  });
+</script>
+
+<style>
+  @layer components {
+    /* The engine's stage takes the figure's own ground, so the drawing's label halos match it. */
+    explainer-player {
+      display: block;
+      --explainer-paper: var(--figure-ground);
+    }
+
+    /* Inside the engine's canvas the layout follows the canvas the engine chose (its own size
+       container), not the figure's width. */
+    @container (min-width: 600px) {
+      explainer-player :global([data-canvas] .dg--wide) {
+        display: block;
+      }
+
+      explainer-player :global([data-canvas] .dg--narrow) {
+        display: none;
+      }
+    }
+
+    @container (max-width: 599px) {
+      explainer-player :global([data-canvas] .dg--wide) {
+        display: none;
+      }
+
+      explainer-player :global([data-canvas] .dg--narrow) {
+        display: block;
+      }
+    }
+
+    .explainer__panel {
+      margin-top: var(--space-sm);
+      padding-top: var(--space-sm);
+      border-top: 1px solid var(--figure-border);
+    }
+
+    .explainer__steps {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    /* The bar beside a step shows once the timeline has reached it. With no engine there is no
+       progress, so every bar shows: the whole story is told. */
+    .explainer__step {
+      position: relative;
+      padding-left: var(--space-sm);
+      font-size: var(--size-sm);
+      line-height: var(--leading-snug);
+      color: var(--color-text);
+    }
+
+    .explainer__step::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 2px;
+      background: var(--color-record);
+      opacity: clamp(0.2, calc((var(--explainer-progress) - var(--step) / var(--steps) + 0.001) * 1000), 1);
+    }
+
+    explainer-player[data-state="poster"] .explainer__step::before {
+      opacity: 1;
+    }
+
+    .explainer__go {
+      display: block;
+      padding: 0;
+      border: 0;
+      background: none;
+      font: inherit;
+      font-weight: var(--weight-medium);
+      color: var(--color-text-strong);
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .explainer__go:disabled {
+      cursor: default;
+    }
+
+    .explainer__go:not(:disabled):hover,
+    .explainer__go:focus-visible {
+      text-decoration: underline;
+    }
+
+    .explainer__line {
+      display: block;
+      color: var(--color-muted-strong);
+    }
+
+    /* Controls do nothing without the engine, so they show only once it has taken over. */
+    .explainer__controls {
+      display: none;
+      margin-top: var(--space-sm);
+    }
+
+    explainer-player[data-state] .explainer__controls {
+      display: block;
+    }
+  }
+</style>
