@@ -1,0 +1,23 @@
+{
+  "instanceId": "8e3396c9-7b52-406e-8745-5d607582230f",
+  "typeId": "9b5f45da-3fd8-432f-9b75-2bba9166db19",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.site",
+  "typeName": "pattern",
+  "fieldValues": {
+    "title": "Learning across a portfolio",
+    "slug": "portfolio-learning",
+    "pattern": "A programme supports ten organisations and wants to learn from all of them: how each reached where it is, what helped, and what groups of them have in common. The material is interviews, documents and numbers, gathered by several researchers over a year, and the programme wants a method the next round can reuse.",
+    "symptoms": "- Each case lives in its own folder of notes and slides, so patterns across cases are found from memory.\n- A quotation moves into a summary and loses the interview it came from.\n- A category changes halfway through, and earlier coding no longer matches later coding.\n- At the end, the method lives in people's heads, and the next round starts again.",
+    "mechanism": "- **Shared types, separate cases.** Every case uses the same Fields and Types, distributed as a Package, so findings line up across cases without being forced into one file.\n- **Evidence as records.** An interview excerpt, a document and a figure are each records. A finding links to them with `evidences`, so any summary can be traced back.\n- **Containers for every level.** The same finding can sit in a case container and in a cluster container at once, because membership is declared and a record can belong to many containers.\n- **Versioned types.** When a category is split, its Type gains a version. Earlier records stay valid, keep their ids and can be found.\n- **One agent, many repositories.** An MCP server can serve several repositories together, so an agent can search across cases while each case stays in its own file.\n- **The method travels.** The Package goes to the next round as a file. Which questions to ask and how to code the answers is the programme's own governance, written as records it can revise.",
+    "case": "A programme follows ten organisations. Interview excerpt E7, from a council commissioner, evidences finding F2, \"Procurement rules slowed adoption\". F2 sits in the container for organisation O3 and in the cluster container \"Public-sector routes\". Midway, the type \"blocker\" is split into \"blocker\" and \"bottleneck\", and F2 keeps its id under the new version. Next year's programme starts from the same Package."
+  },
+  "createdAt": "2026-12-11T12:25:22.250468704+00:00",
+  "updatedAt": "2026-12-11T12:25:22.250470332+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

@@ -4,7 +4,7 @@
 
 Repository ID: `0dbab76e-7f8e-4276-8791-c00a8627965d`
 
-Contents: 120 instances (120 records, 0 notes)
+Contents: 128 instances (128 records, 0 notes)
 
 ## Types
 
@@ -26,6 +26,7 @@ Contents: 120 instances (120 records, 0 notes)
 - **Architecture** (`582af71a-eed6-4a38-a1a0-1a9f048c9710`, type `page`)
 - **Principles** (`92d6197a-4325-41fd-b236-bd12997e86c8`, type `page`)
 - **Projects** (`de391831-5aac-4610-a23f-b2982489c4d7`, type `page`)
+- **About** (`cbbc15c5-b1e3-44f2-bc37-e282169c3a3b`, type `page`)
 
 ## Suggested Entry Points
 

@@ -5,13 +5,13 @@
   "typeNamespace": "com.semanticops.site",
   "typeName": "section",
   "fieldValues": {
-    "title": "A document for people. A datastore for agents.",
+    "title": "Structured enough to analyse. Open enough to grow.",
     "slug": "hero",
     "eyebrow": "SemanticOps: operations that manage meaning",
-    "lede": "SRS is an open format for knowledge. You define the types you need, write records, and link them. People read the result as a document. Agents query it as data. As your understanding changes, the types and records change with it, and the record keeps where each part came from. It is plain files: no database, no server, no lock-in.",
-    "body": "Like a PDF, it travels: move the folder to another tool, another machine or another decade, and the identity, types, relations and context come with it. Unlike a PDF, it grows."
+    "lede": "SRS is an open file format for knowledge that keeps changing. People read it as a document, agents work with it as data, and the picture can grow without losing where any of it came from. It is just a file you can take anywhere: no database, no infrastructure required.",
+    "body": "A PDF holds a document's presentation intact as it travels. SRS holds its meaning intact. Share the file and you share more than the surface: the memory and the raw material behind it come too, so the next team, the next round or another organisation can build on what was learned. And unlike a PDF, it can keep growing.\n\nIt is made for research and learning teams, programmes that learn across many cases, groups that govern themselves, and the engineers who build for them."
   },
   "createdAt": "2026-10-05T19:18:39.619597825+00:00",
-  "updatedAt": "2026-12-10T10:36:00.790074626+00:00",
+  "updatedAt": "2026-12-11T12:24:20.204955080+00:00",
   "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
 }

@@ -3,14 +3,14 @@
 
 ### Patterns
 
-Five ordinary situations where meaning gets lost in prose, what SRS does about each, mechanism by mechanism, and real repositories that show it.
+Six ordinary situations where meaning gets lost in prose and what SRS does about each, followed by real repositories, the rules we add on top, and an open question about sovereignty.
 
 
 ### Where records beat prose
 
 Each pattern is an ordinary situation, what goes wrong in it, and the mechanism SRS uses.
 
-The first five cases are small and invented. Each is a situation that any team keeping knowledge in text will recognise. The cases after them are real, and each one links to something you can open. Where a rule is a repository's own governance and not something the tools enforce, the pattern says so.
+The first six cases are small and invented. Each is a situation that any team keeping knowledge in text will recognise. The cases after them are real, and each one links to something you can open. Where a rule is a repository's own governance and not something the tools enforce, the pattern says so.
 
 
 ### A markdown knowledge base decays
@@ -111,6 +111,27 @@ A person writes a long piece over weeks, changing its order and wording as the a
 **Case**: An essay on a community garden has a paragraph P3, "Why volunteers leave". A reader adds comment C1 (evidence) that points at survey S1, and comment C2 (suggestion): "swap P3 and P4". The author swaps them, and C1 and C2 still point at P3. The last line of P2 led into P3 and now leads into nothing, so comment C3 on P2 says so. Before: margin notes slide off the text they were about. After: every comment keeps its paragraph.
 
 
+### Learning across a portfolio
+
+A programme supports ten organisations and wants to learn from all of them: how each reached where it is, what helped, and what groups of them have in common. The material is interviews, documents and numbers, gathered by several researchers over a year, and the programme wants a method the next round can reuse.
+
+**What goes wrong**:
+- Each case lives in its own folder of notes and slides, so patterns across cases are found from memory.
+- A quotation moves into a summary and loses the interview it came from.
+- A category changes halfway through, and earlier coding no longer matches later coding.
+- At the end, the method lives in people's heads, and the next round starts again.
+
+**What SRS does**:
+- **Shared types, separate cases.** Every case uses the same Fields and Types, distributed as a Package, so findings line up across cases without being forced into one file.
+- **Evidence as records.** An interview excerpt, a document and a figure are each records. A finding links to them with `evidences`, so any summary can be traced back.
+- **Containers for every level.** The same finding can sit in a case container and in a cluster container at once, because membership is declared and a record can belong to many containers.
+- **Versioned types.** When a category is split, its Type gains a version. Earlier records stay valid, keep their ids and can be found.
+- **One agent, many repositories.** An MCP server can serve several repositories together, so an agent can search across cases while each case stays in its own file.
+- **The method travels.** The Package goes to the next round as a file. Which questions to ask and how to code the answers is the programme's own governance, written as records it can revise.
+
+**Case**: A programme follows ten organisations. Interview excerpt E7, from a council commissioner, evidences finding F2, "Procurement rules slowed adoption". F2 sits in the container for organisation O3 and in the cluster container "Public-sector routes". Midway, the type "blocker" is split into "blocker" and "bottleneck", and F2 keeps its id under the new version. Next year's programme starts from the same Package.
+
+
 ### An essay, stored as records
 
 [Rebuilding Small Democracy](https://mudemocracy.org/ideas/rebuilding-small-democracy) is an essay on the μ.democracy site. The page you read there is built from these records.
@@ -128,7 +149,7 @@ A person writes a long piece over weeks, changing its order and wording as the a
 
 ### Research that keeps its evidence
 
-[μ.democracy](https://mudemocracy.org) is action research into how groups decide together. Its notes, sources, arguments and essays live in one SRS repository, and the shape of that repository has changed as the research learned what it needed.
+[μ.democracy](https://mudemocracy.org) is action research into the craft that lets people act together to bring about change. Its notes, sources, arguments and essays live in one SRS repository, and the shape of that repository has changed as the research learned what it needed.
 
 **A thought, a check, a finding.** One trail follows the Dissenters. The owner's thinking is kept as a dated note in his own words. Beside it sits an AI response labelled as general knowledge with sources still to verify, and an outcome that lists the sources to find. Each source then becomes a record with a warrant level. A comment on one paragraph of the essay above tests it against the evidence now attached, names where it would overclaim, and flags a sentence with nothing behind it. The finding moved the argument from one tradition handed down to the same craft rediscovered.
 
@@ -141,6 +162,34 @@ A person writes a long piece over weeks, changing its order and wording as the a
 **Evaluation in the same records.** The theory of change is built from records of distinct types: observations that state how sure they are, mechanisms, conditions, outcomes, indicators and measurement results. Impact is a contribution claim, never sole attribution. Argument tests and reviews challenge the argument from inside the same repository.
 
 **What it does not do.** It does not do the research. Reading, listening and judging stay with people. Agents comment and annotate, and the author writes. People decide, AI assists.
+
+
+### The format, and the rules we add
+
+SRS is a format. Each of our own repositories adds rules on top of it, and those rules are where most of the learning happens.
+
+**Agents comment; the author writes.** In the μ.democracy essays, an agent can attach a comment to a paragraph, with a kind such as evidence, suggestion or objection. It does not rewrite the paragraph. The pattern above, where an agent annotates and never edits, is this rule in general form.
+
+**Conflicting figures have a rule.** In the small democracy datasets, where sources disagree, the figure with the higher warrant is plotted and the others stay as rows. At equal warrant nothing is plotted. So the 2000 count of co-operative societies shows Ekberg's 47, and the lower-warrant 45 is kept beside it.
+
+**Maintenance agents hold a mandate.** The repository is kept by agents that each work from one of eight stances. The Synthesizer's brief reads, in part: "Read all its claims. Write ONE record of what they show together; state the pattern, what it rules out, what would falsify it." Each job carries an authority: mechanical work can land on its own, judgement waits for the owner, and owner-level questions only ever become proposals. Every run files a report of what the agent chose, "this over that, in this moment, for these reasons".
+
+**Corrections stay visible.** "Corrections go inside the record, dated, saying what it used to say. Never silently rewrite."
+
+**Suggestions are kept apart.** In the SRS programme, agents propose and the owner's confirmed choices sit in a separate layer: suggested, affirmed or set aside. A regular agent pass, which we call a dream, links old remarks to newer records as evidence and asks: agree if they belong here, disagree to have them dropped. We are still finding out whether a person can keep up with that at all.
+
+None of these rules are part of SRS. They are each repository's own governance, written as records, so they can be read, questioned and changed like anything else. What we are learning is how to keep semantics that people and agents can both read and manage: types that carry their own guidance, decisions that keep their reasons, and rules that say when they should be revisited.
+
+
+### Where does sovereignty lie?
+
+Holding the files is not the same as holding the meaning. We are working out where sovereignty sits when agents do most of the writing.
+
+A group can own every file and still lose control of what its record says. When agents cluster, link and derive faster than anyone can follow, approving each change turns into clicking through things nobody has read. As I put it in a working session: "I maintain sovereignty by doing the things I'm good at, not being a click monkey affirming things I can't review." A week later the record caught the problem plainly: decisions are very hard to judge, so I tend to just click the recommended option.
+
+Our current answer, held loosely, is that sovereignty sits with the account people give in their own words, with the decisions only they can take, and with the small part of the record they choose to manage closely. Agents carry the volume: clustering, linking, deriving, and the assurance that comes from cross-checks.
+
+What a person should review, and in what form, so that reviewing stays an act of judgement and not a ritual, is still open. A story of what changed, a diff, or only the items an agent is least sure of are the options on the table.
 
 
 ### A memory agents keep for each other

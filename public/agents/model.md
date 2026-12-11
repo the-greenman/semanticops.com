@@ -10,9 +10,22 @@ The SRS model in order: Field, Type, Package, Note, Record, Relation, Container,
 
 SRS does all its work with a few constructs. Each is a definition you can read, a file you can inspect and a rule a tool can check.
 
-The worked example on the home page is a real repository, and every example below is trimmed from it. A meeting note graduates into a decision, two tasks depend on the decision, and a container puts them in reading order. The specification uses the same mechanisms: it is itself an SRS repository.
+The worked example below is a real repository, and every example on this page is trimmed from it. A meeting note graduates into a decision, two tasks depend on the decision, and a container puts them in reading order. The specification uses the same mechanisms: it is itself an SRS repository.
 
 Meaning is defined in Fields and Types, held in Notes and Records, connected by Relations, bounded by Containers and distributed in Packages. What follows is the model in order.
+
+
+### A meeting becomes a decision and two tasks
+
+One meeting note yields a decision with its reasons and two tasks. The tasks link to the decision, and the decision links back to the note it came from.
+
+The meeting is "Weekly planning, 6 October". From its notes the team captures the decision "Move the weekly standup to Tuesdays", with the reasons "Monday is lost to incident reviews; two people are part-time on Mondays", and two tasks: "Update the calendar invite" and "Tell the support rota".
+
+Each task `depends-on` the decision. The decision is `derived-from` the meeting note, and the note is kept. A person opens the file and reads a decision document. An agent opens the same file and queries it like a datastore: find every task that depends on this decision, or every decision derived from this meeting. Nothing is copied between the two. Take the file to another tool and the types, fields and links come with it.
+
+The types used here (meeting note, decision, task) are not built into SRS. They were defined for this job, and their definitions travel with the records.
+
+The concepts below are each illustrated from this repository. [Try it yourself](/#try-it).
 
 
 ### Field

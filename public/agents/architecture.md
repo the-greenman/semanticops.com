@@ -13,6 +13,26 @@ Meaning, expression and operation are separate planes, and each layer works with
 SRS is built so that the standard, the engine and the clients can each be replaced without rewriting the others. This page explains the layering, how agents use it, and why a tool is a safer door than a file.
 
 
+### Implemented once, consumed the same everywhere
+
+A capability is implemented once, in the core, and consumed identically by every client. Clients add presentation, never semantics.
+
+The core holds types and validation and does no I/O. One repository service wraps it. Adapters expose that service as a command line with a stable JSON contract, as WebAssembly bindings and as an MCP server. Clients, a browser editor and a VS Code extension, add presentation on top. There is no server to run and no database to host: the core works directly on the files.
+
+The test: if two clients could ever disagree about the answer, the logic is in the wrong place. See [architecture](/architecture).
+
+
+### Not every job needs the biggest model
+
+SRS writes the structure down, in the data. So a small model can take a small job and have its work checked, and the large model is kept for the work that needs judgement.
+
+Hand an agent a page of markdown and it has to work out the structure for itself: which line is a decision, and which task depends on it. A large model usually manages. A small one often guesses.
+
+In SRS the structure is written down. A record has a type. The type says which fields it needs, and each field says what goes in it. A relation has a type too. So you can give a small model one type and one job, like tagging meeting notes or sorting tasks. When it writes through the tools, the write is checked before it is saved. If it gets the shape wrong, it is told.
+
+The work that needs judgement goes to a larger model, or to a person. They all work on the same files. And because the meaning is in the records, you can swap one model for another, or run one on your own machine. The records stay the same.
+
+
 ### Compared with
 
 What you get over the usual alternatives, and what you keep.

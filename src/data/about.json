@@ -1,0 +1,40 @@
+{
+  "page": "about",
+  "title": "About",
+  "entries": [
+    {
+      "instanceId": "cbbc15c5-b1e3-44f2-bc37-e282169c3a3b",
+      "type": "page",
+      "slug": "about",
+      "fields": {
+        "slug": "about",
+        "title": "About",
+        "summary": "Who makes SemanticOps and why: a project by Peter Brownell, built for work that is structured but keeps changing."
+      }
+    },
+    {
+      "instanceId": "9d69aa48-bb07-42ef-8d6d-be5f794bf1c3",
+      "type": "section",
+      "slug": "about-why",
+      "fields": {
+        "slug": "about-why",
+        "title": "Built for work that will not sit still",
+        "eyebrow": "About",
+        "lede": "SemanticOps is a project by Peter Brownell. I built it to solve a problem in my own work: data that has to be structured and flexible at once, with no infrastructure to run.",
+        "body": "My work is a balance of analysis and synthesis. It does not fit into a spreadsheet, and it struggles in a database. A spreadsheet fixes its columns on the first day. A database needs someone to design it, host it and keep it running, and the meaning around each row stays behind.\n\nSo I worked in markdown. I build datasets of properties and keep refining and evolving them, and the hard part was keeping them consistent across pages. No matter what I tried, over time my markdown versions ended up with duplicates and discrepancies. What I needed was structure that could be enforced and could still evolve, as the questions changed and my understanding grew.\n\nSRS is that structure. It started as a way to support [μ.democracy](https://mudemocracy.org), research into the craft that lets people act together to bring about change, and it now stands on its own."
+      }
+    },
+    {
+      "instanceId": "9e211582-1745-4ff3-b802-f1d5e6e8bd5c",
+      "type": "section",
+      "slug": "about-contact",
+      "fields": {
+        "slug": "about-contact",
+        "title": "Contact",
+        "eyebrow": "Get in touch",
+        "lede": "Write to Peter Brownell at greenman@the-organization.com.",
+        "body": "The standard and the code are open source on [GitHub](https://github.com/the-greenman/srs). The services at semanticops.com are run by The-Organization.com Ltd; see the [privacy policy](/privacy) and [terms](/terms)."
+      }
+    }
+  ]
+}
