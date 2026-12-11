@@ -10,7 +10,7 @@ Six ordinary situations where meaning gets lost in prose and what SRS does about
 
 Each pattern is an ordinary situation, what goes wrong in it, and the mechanism SRS uses.
 
-The first six cases are small and invented. Each is a situation that any team keeping knowledge in text will recognise. The cases after them are real, and each one links to something you can open. Where a rule is a repository's own governance and not something the tools enforce, the pattern says so.
+The first six cases are small and invented, but built from real experience. Each is a situation that any team keeping knowledge in text will recognise. The cases after them are real, and each one links to something you can open. Where a rule is a repository's own governance and not something the tools enforce, the pattern says so.
 
 
 ### A markdown knowledge base decays
