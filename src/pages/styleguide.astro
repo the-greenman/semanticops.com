@@ -4,6 +4,7 @@ import type { Entry } from "../lib/content";
 import { toBands } from "../lib/bands";
 import { lookTable } from "../lib/presentation";
 import AgentEdition from "../components/AgentEdition.astro";
+import BuiltOnSrs from "../components/BuiltOnSrs.astro";
 import BrandAsset from "../components/BrandAsset.astro";
 import Button from "../components/Button.astro";
 import Chip from "../components/Chip.astro";
@@ -318,6 +319,10 @@ const sgStory = storyOf(storyPage("home"));
             { href: "#cards", label: "Cards", number: "03" },
           ]}
         />
+      </Specimen>
+      <Specimen title="BuiltOnSrs" note="The Built on SRS mark: the SRS mark and three words in a hairline box, for anything drawn from an SRS repository. It leads the AgentEdition line on every page and the last line of the footer. With href it is a link to where that is explained." code={`<BuiltOnSrs href="/ai#agents-as-data" />`}>
+        <BuiltOnSrs />
+        <BuiltOnSrs href="/ai#agents-as-data" />
       </Specimen>
       <Specimen title="AgentEdition" note="The quiet link from a human page to its own data: the same records as markdown and as JSON. Every page carries one, so the two-surfaces idea is something a reader can click. The hollow ring is the glyph of derived output. Each link says what it is to assistive technology, for example Markdown edition of this page, before its path." code={`<AgentEdition md="/agents/model.md" json="/agents/model.json" />`}>
         <AgentEdition md="/agents/model.md" json="/agents/model.json" />
