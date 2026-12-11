@@ -18,6 +18,11 @@
       "summary": "Six ordinary situations where meaning gets lost in prose and what SRS does about each, followed by real repositories, the rules we add on top, and an open question about sovereignty."
     },
     {
+      "page": "ai",
+      "title": "Working with AI",
+      "summary": "Information in an age of AI: SRS holds depth, not proof. Context beneath each statement lets people and agents follow it back to where it came from."
+    },
+    {
       "page": "architecture",
       "title": "Architecture",
       "summary": "How SRS is layered: a standard independent of any implementation, one core consumed identically by every client, and tool-enforced contracts for agents."

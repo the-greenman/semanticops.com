@@ -75,7 +75,6 @@ const looks: Record<string, Look> = {
   "worked-example": { band: "page", visual: "WorkedExample" },
   problem: { ledeAs: "quote" },
   idea: { band: "ink", visual: "ProjectionFan" },
-  "model-glance": { cards: ["field", "type", "record", "relation", "container", "package"], body: false },
   "one-core": { visual: "CapabilityStack" },
   "agents-as-data": { band: "ink", visual: "TwoSurfaces" },
   "try-it": { band: "ink" },
@@ -115,11 +114,6 @@ const looks: Record<string, Look> = {
 
   // ---- projects
   "first-consumer": { band: "ink" },
-
-  // ---- per-page overrides: a record on two pages can look different on each
-  // On home the governing core sits inside its band, the pair is a plain item, and the diagram is the agents band's.
-  "home:governing-core": { band: undefined },
-  "home:one-source-two-readers": { as: undefined, visual: undefined },
 
   // ---- the styleguide's demonstration of PageBands: a demo slug takes its look from here, like any other
   "styleguide:demo-ink": { band: "ink" },

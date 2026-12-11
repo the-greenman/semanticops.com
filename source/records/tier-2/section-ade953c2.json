@@ -9,9 +9,9 @@
     "slug": "problem",
     "eyebrow": "The problem",
     "lede": "The hard part is to transfer a complex unit of knowledge, intact, from one mind or system to another, or from one moment to the next. Not a file, not a message, not a row in a database.",
-    "body": "Prose leaves structure and relationships to be inferred, by people and agents alike. A database row can be queried, but the meaning around it stays behind. The context of a collaboration is usually lost the moment it leaves the room: the decision survives, while the reasons, the objections and the dependencies do not.\n\nSo we keep two copies: a document people can read and a database software can query. They drift apart, and the database usually lives on someone else's infrastructure. SRS keeps one copy, in a file you hold, that serves both.\n\nKnowledge also has to travel through time. Research adds to itself, names change, and categories are split or merged as understanding shifts. If each change overwrites the last, nobody can say what an earlier conclusion rested on. SRS keeps identities stable while the words around them change, so new understanding is built on the old instead of replacing it."
+    "body": "A PDF holds a document's presentation intact as it travels. SRS holds its meaning intact. Share the file and the memory and the raw material behind it come too, so the next team, the next round or another organisation can build on what was learned.\n\nToday we keep two copies: a document people can read and a database software can query. They drift apart, and the database usually lives on someone else's infrastructure. SRS keeps one copy, in a file you hold, that serves both."
   },
   "createdAt": "2026-10-05T19:18:39.685954442+00:00",
-  "updatedAt": "2026-12-11T12:24:20.842766612+00:00",
+  "updatedAt": "2026-12-11T13:32:08.185258410+00:00",
   "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
 }

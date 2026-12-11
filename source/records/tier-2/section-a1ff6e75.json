@@ -9,10 +9,10 @@
     "slug": "why",
     "eyebrow": "Why",
     "lede": "Groups that govern themselves need a record that nobody else holds.",
-    "body": "Co-ops, collectives, communities and research teams make decisions together, and more and more alongside agents that draft, summarise and act. If the record lives inside a platform, the platform holds the memory and sets the vocabulary, and can take both away. SRS keeps the record in a file the group owns, in types the group defined, readable by every participant, human or not. It can sit alongside the systems a group already uses; it does not ask them to move.\n\nHolding the file is not the same as holding the meaning. Where sovereignty sits when agents do most of the writing is a question we are still working on. [See the open question](/patterns#where-sovereignty-lies).\n\nSRS was first built to support [μ.democracy](https://mudemocracy.org), and it stands on its own. [About the project](/about)."
+    "body": "Co-ops, collectives, communities and research teams make decisions together, and more and more alongside agents that draft, summarise and act. If the record lives inside a platform, the platform holds the memory and sets the vocabulary, and can take both away. SRS keeps the record in a file the group owns, in types the group defined, readable by every participant, human or not. It can sit alongside the systems a group already uses; it does not ask them to move.\n\nHolding the file is not the same as holding the meaning. Where sovereignty sits when agents do most of the writing is a question we are still working on. [See the open question](/patterns#where-sovereignty-lies).\n\nSRS was first built to support [μ.democracy](https://mudemocracy.org), and it stands on its own."
   },
   "createdAt": "2026-10-07T19:33:51.844065868+00:00",
-  "updatedAt": "2026-12-11T12:24:21.712934274+00:00",
+  "updatedAt": "2026-12-11T13:32:08.257713834+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "claude-code"

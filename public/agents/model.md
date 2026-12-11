@@ -15,6 +15,15 @@ The worked example below is a real repository, and every example on this page is
 Meaning is defined in Fields and Types, held in Notes and Records, connected by Relations, bounded by Containers and distributed in Packages. What follows is the model in order.
 
 
+### Records are the source. Documents are projections.
+
+Records are the source of truth: the authoritative stored representation. Rendered documents are projections of those records: derived, never authoritative.
+
+Instead of writing a document and hoping its structure can be recovered later, SRS captures knowledge as small, typed, addressable records with explicit relations between them. You decide how records become a document, and the document can be regenerated at any time. Edits go into the records, never into the output.
+
+This site works that way. Every page, and every file agents read, is generated from records in an SRS repository.
+
+
 ### A meeting becomes a decision and two tasks
 
 One meeting note yields a decision with its reasons and two tasks. The tasks link to the decision, and the decision links back to the note it came from.
@@ -138,6 +147,17 @@ Maturity is a ladder, not a gate. A Note stays a Note for as long as that is use
 }
 
 **Definition**: https://srs.semanticops.com/schema/2.0/note.json
+
+
+### From conversation to record
+
+Meaning starts informal: in a meeting, a call or a voice note, long before anyone knows what it will become. SRS can hold as much of that as a group wants to keep.
+
+Words can be kept as spoken, dated, with who said them and how. Structure can come later and in layers. A note can graduate into records, and the note stays, linked to what was made from it. A passage can be linked to the decision it shaped, and a remark from weeks ago can be linked as evidence for a choice made today.
+
+The formal record does not have to replace the conversation it came from; it can point back to it. The reasons can survive with the decision, and anyone can go back to how it sounded when it was first said.
+
+We are trying to keep the data warm, in the sense Nora Bateson gives [Warm Data](https://batesoninstitute.org/warm-data-labs): information about the relationships that hold a system together, kept in the contexts that give it meaning. Moving from informal to formal is where that warmth is usually lost. The format is built so that it does not have to be: the informal and the formal sit side by side, joined by links. How a group moves between them is up to the group.
 
 
 ### Record and graduation
