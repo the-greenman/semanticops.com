@@ -54,9 +54,9 @@ A team wants its knowledge to be usable: each claim should say where it came fro
 **Case**: The claim "Remote standups reduce meeting load" is evidenced by quotation Q1 of source S1, a survey. A counter-claim, "Standups shift load to chat", has its own source S2. A guide page renders the claim, its evidence and the counter-claim together.
 
 
-### An agent annotates and never edits
+### An agent annotates without editing
 
-A person writes the text. An agent helps by adding structure around it: titles for untitled paragraphs, links to sources and problems, counter-claims.
+In some cases we choose to keep an agent out of the text. A person writes it, as in our essays, and the agent helps by adding structure around it: titles for untitled paragraphs, links to sources and problems, counter-claims. SRS does not enforce this. It is a choice a group makes.
 
 **What goes wrong**:
 - When the agent edits the text itself, the author's words change under them.
@@ -168,7 +168,7 @@ A programme supports ten organisations and wants to learn from all of them: how 
 
 SRS is a format. Each of our own repositories adds rules on top of it, and those rules are where most of the learning happens.
 
-**Agents comment; the author writes.** In the [SemanticOps essay editor](https://essay.semanticops.com), a general tool for writing with agent support while keeping control of the text, an agent can attach a comment to a paragraph, with a kind such as evidence, suggestion or objection. It does not rewrite the paragraph. The pattern above, where an agent annotates and never edits, is this rule in general form.
+**Agents comment; the author writes.** In the [SemanticOps essay editor](https://essay.semanticops.com), a general tool for writing with agent support while keeping control of the text, an agent can attach a comment to a paragraph, with a kind such as evidence, suggestion or objection. It does not rewrite the paragraph. The pattern above, where an agent annotates without editing, is this choice in general form.
 
 **Conflicting figures have a rule.** In the small democracy datasets, where sources disagree, the figure with the higher warrant is plotted and the others stay as rows. At equal warrant nothing is plotted. So the 2000 count of co-operative societies shows Ekberg's 47, and the lower-warrant 45 is kept beside it.
 
