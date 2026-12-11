@@ -52,26 +52,27 @@ const rows = [0, 1, 2];
 ---
 
 <Figure {number} {caption} {grid} {motion}>
-  <Canvas layout="wide" {id} {title} {desc} viewBox="0 0 800 280">
-    <text class="dg-text dg-text--caps dg-text--strong" x={30} y={30}>{before}</text>
+  <Canvas layout="wide" {id} {title} {desc} viewBox="0 0 900 250">
+    <text class="dg-text dg-text--caps dg-text--strong" x={20} y={30}>{before}</text>
     <Page x={40} y={64} w={90} h={120} lines={5} />
-    <text class="dg-text dg-text--muted" x={30} y={216}>{document}</text>
+    <text class="dg-text dg-text--muted" x={20} y={222}>{document}</text>
     <Link x1={130} y1={140} x2={262} y2={140} dashed inset={10} insetEnd={0} />
     <Stop cx={270} cy={140} />
     <text class="dg-text dg-text--muted" x={148} y={116}>{drift}</text>
     {rows.map((i) => <Disc cx={320} cy={90 + i * 34} r={11} tone="record" />)}
     {rows.map((i) => <Link x1={320} y1={90 + i * 34} x2={372} y2={90 + i * 34} tone="ink" inset={16} insetEnd={0} arrow="none" />)}
-    <text class="dg-text dg-text--muted" x={262} y={216}>{database}</text>
-    <text class="dg-text dg-text--caps dg-text--strong" x={490} y={30}>{after}</text>
-    <Link x1={640} y1={124} x2={520} y2={124} tone="ink" arrow="end" inset={40} insetEnd={16} />
-    <Link x1={640} y1={124} x2={760} y2={124} arrow="end" inset={40} insetEnd={16} />
-    <RingNode cx={640} cy={124} r={36} tone="structure" inner="none" />
-    {rows.map((i) => <Disc cx={640 + (i - 1) * 20} cy={i === 1 ? 112 : 134} r={7} tone="record" />)}
-    <text class="dg-text" x={640} y={190} text-anchor="middle">{file}</text>
-    <Actor cx={520} cy={124} r={11} kind="human" />
-    <text class="dg-text dg-text--muted" x={520} y={250} text-anchor="middle">{person}</text>
-    <Actor cx={760} cy={124} r={11} kind="agent" />
-    <text class="dg-text dg-text--muted" x={790} y={250} text-anchor="end">{agent}</text>
+    <text class="dg-text dg-text--muted" x={346} y={222} text-anchor="middle">{database}</text>
+    <Link x1={500} y1={14} x2={500} y2={236} tone="ink" arrow="none" dashed />
+    <text class="dg-text dg-text--caps dg-text--strong" x={560} y={30}>{after}</text>
+    <Link x1={730} y1={130} x2={610} y2={130} tone="ink" arrow="end" inset={40} insetEnd={16} />
+    <Link x1={730} y1={130} x2={850} y2={130} arrow="end" inset={40} insetEnd={16} />
+    <RingNode cx={730} cy={130} r={36} tone="structure" inner="none" />
+    {rows.map((i) => <Disc cx={730 + (i - 1) * 20} cy={i === 1 ? 118 : 140} r={7} tone="record" />)}
+    <text class="dg-text" x={730} y={72} text-anchor="middle">{file}</text>
+    <Actor cx={610} cy={130} r={11} kind="human" />
+    <text class="dg-text dg-text--muted" x={610} y={222} text-anchor="middle">{person}</text>
+    <Actor cx={850} cy={130} r={11} kind="agent" />
+    <text class="dg-text dg-text--muted" x={880} y={222} text-anchor="end">{agent}</text>
   </Canvas>
   <Canvas layout="narrow" {id} {title} {desc} viewBox="0 0 340 560">
     <text class="dg-text dg-text--caps dg-text--strong" x={14} y={24}>{before}</text>
