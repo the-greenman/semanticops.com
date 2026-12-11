@@ -40,43 +40,34 @@ The claim is a record of a type the group defined. The type and its fields trave
 
 ### Knowledge does not travel intact
 
-The hard part is to transfer a complex unit of knowledge, intact, from one mind or system to another, or from one moment to the next. Not a file, not a message, not a row in a database.
+The hard part is to transfer a complex unit of knowledge, intact, from one mind or system to another, or from one moment to the next.
 
-A PDF holds a document's presentation intact as it travels. SRS holds its meaning intact. Share the file and the memory and the raw material behind it come too, so the next team, the next round or another organisation can build on what was learned.
+Today we keep two copies: a document people can read and, somewhere else, the data software can query, in a spreadsheet, a tracker or a database. They drift apart, and the data usually lives on someone else's infrastructure. SRS keeps one copy, in a file you hold, that serves both.
 
-Today we keep two copies: a document people can read and a database software can query. They drift apart, and the database usually lives on someone else's infrastructure. SRS keeps one copy, in a file you hold, that serves both.
-
-
-### How one repository grew
-
-μ.democracy is research into the craft that lets people act together to bring about change. Its repository started as a single statement of purpose and grew, layer by layer, into a published story with open data behind it.
-
-First came the words: dated notes of what was said, by voice or in chat, with an AI's answers labelled as unchecked until the sources were found. Then conversations, sources with a warrant for how far each was checked, and quotations that say which words and where. Claims and arguments were built on those, essays were written from them, and comments tested each paragraph against the evidence.
-
-Then the numbers: datasets in which every figure keeps its source, with a recorded rule for when sources disagree. From all of it came the [small democracy story](https://mudemocracy.org/small-democracy), whose charts and chapters are drawn from the same records.
-
-Then the understanding changed. Markers became six capacities. The old names were kept, the data was graded again, and anything worked out from the old shape was marked for checking. Nothing was lost on the way. [Follow the research case](/patterns#research-case).
+A PDF holds a document's presentation intact as it travels. SRS holds its meaning intact. Share the file and the next team, the next round or another organisation can build on what was learned. [How it compares with markdown, wikis and linked data](/architecture#compared-with).
 
 
-### Define what you need. The definitions travel with the data.
+### A meeting note becomes a decision and two tasks
 
-SRS does not ship a fixed schema. You define the types your work needs, when it needs them, and those definitions travel in the file beside the records that use them. Anyone who receives it, person or agent, receives the vocabulary needed to read it.
+A team writes up its weekly planning meeting. From that note come a decision, with its reasons, and two tasks. Each task links to the decision, and the decision links back to the note, which is kept as written.
 
-1. **Capture.** Start with notes, as said or written.
-2. **Shape.** When a pattern emerges, define a type for it: a finding has a statement and its evidence; a decision has its reasons.
-3. **Graduate.** Turn notes into records. The notes stay, linked to what was made from them.
-4. **Link.** Connect sources, claims and decisions with named relations, such as `evidences`, `derived-from` and `supersedes`.
-5. **Read two ways.** Documents for people, data for agents, from the same records.
-6. **Share.** Pass your vocabulary on as a package, so another team can start from yours.
+That is the whole method, and each piece has a name:
 
-Types are versioned, so the vocabulary can change as the work does without breaking what was written under the old one.
+- **Note.** What was said or written, kept as it was.
+- **Type.** The shape you give a kind of thing once a pattern emerges. Here a decision has a statement and its reasons. SRS does not ship a fixed schema: you define the types your work needs, when it needs them.
+- **Record.** A note turned into a typed thing. The note stays, linked to what was made from it.
+- **Relation.** A named link between two records, such as `depends-on` or `derived-from`.
+
+People read the result as a document. Agents work with the same records as data. The types travel in the file beside the records, so anyone who receives it, person or agent, receives the vocabulary needed to read it.
+
+Types are versioned, so the vocabulary can change as the work does, and it can be passed on so another team starts from yours. [The model in full](/model).
 
 
-### Open the example, in order of effort
+### Open that meeting yourself
 
-Four ways in, from no install to an agent that keeps its own memory.
+The meeting example is a real SRS file. Open it in the browser to read it and change it, with no install and no account.
 
-The people view of the sample is [meeting.md](/try/meeting.md).
+You will see the note, the decision and the two tasks, and the links between them. To read it without opening anything, here it is [as a document](/try/meeting.md) and [as data](/try/meeting.json). Engineers can run the same file from the command line or hand it to an agent, and can see [what it holds on disk](/model#repository).
 
 
 ### Open it in your browser
@@ -86,7 +77,7 @@ No install and no account: the sample opens in the browser editor, built on srs-
 https://app.semanticops.com/?open=https://semanticops.com/try/meeting.srs
 
 
-### Run the CLI
+### For engineers: run the CLI
 
 Install the srs engine with one line, unpack the sample, then check it and look around.
 
@@ -96,32 +87,31 @@ srs repo validate --repo meeting
 srs repo map --repo meeting
 
 
-### Point your agent at it
+### For engineers: point your agent at it
 
 Give your agent /llms.txt to read, or start the MCP server so its writes go through the tools. A first question to ask it: every task that depends on the standup decision.
 
 srs mcp serve --repo meeting
 
 
-### Give your coding agent a memory
+### How one repository grew
 
-Install a skill that keeps your project's decisions, conventions and known traps in an SRS repository your agent reads and writes. The script writes only into .claude/skills/srs-memory/ in your project and prints the next steps.
+μ.democracy is research into the craft that lets people act together to bring about change. Its repository started as a single statement of purpose and grew, layer by layer, into a [published story](https://mudemocracy.org/small-democracy) with open data behind it.
 
-curl -fsSLO https://skill.semanticops.com/srs-memory/install.sh
-bash install.sh
+When the understanding changed, the old names were kept and anything worked out from them was marked for checking. Nothing was lost on the way, and the repository is still growing. [Follow the research case](/patterns#research-case).
 
 
 ### Read it, run it, argue with it
 
 The standard is open and in a formation phase, so the useful contributions are early ones.
 
-The specification, the reference engine, the browser editor and the VS Code extension are public on GitHub. Read the records, run `srs repo validate` on your own folder, and open an issue where the standard is unclear or wrong.
+You do not need to be an engineer. Open the sample, try it on something of your own, and [tell us](/about#about-contact) what types you defined: the vocabularies people build are the best evidence of what the standard needs.
+
+The specification, the reference engine, the browser editor and the VS Code extension are public on GitHub. Open an issue where the standard is unclear or wrong.
 
 - [srs](https://github.com/the-greenman/srs): the specification
 - [srs-rust](https://github.com/the-greenman/srs-rust): the reference engine and CLI
 - [srs-web](https://github.com/the-greenman/srs-web): the browser editor
 - [srs-vscode](https://github.com/the-greenman/srs-vscode): the VS Code extension
-
-Tell us what types you defined: the vocabularies people build are the best evidence of what the standard needs.
 
 

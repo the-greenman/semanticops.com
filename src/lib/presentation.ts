@@ -81,7 +81,7 @@ const looks: Record<string, Look> = {
   "worked-example": { band: "page", visual: "WorkedExample" },
   problem: { ledeAs: "quote", visual: "TwoCopies" },
   "how-it-grew": { visual: "RepositoryGrowth" },
-  // The six steps, shown once on one meeting: note, decision, tasks, two readings.
+  // The method, shown once on one meeting: note, decision, tasks, two readings.
   "home:how-you-work": { visual: "WorkedExample" },
   idea: { band: "ink", visual: "ProjectionFan" },
   "one-core": { visual: "CapabilityStack" },

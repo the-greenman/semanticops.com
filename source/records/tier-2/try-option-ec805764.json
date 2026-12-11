@@ -5,14 +5,14 @@
   "typeNamespace": "com.semanticops.site",
   "typeName": "try-option",
   "fieldValues": {
-    "title": "Run the CLI",
+    "title": "For engineers: run the CLI",
     "slug": "try-cli",
     "line": "Install the srs engine with one line, unpack the sample, then check it and look around.",
     "action_label": "Run the CLI",
     "command": "curl -fsSL https://engine.semanticops.com/install.sh | sh\nsrs archive unpack meeting.srs --target meeting\nsrs repo validate --repo meeting\nsrs repo map --repo meeting"
   },
   "createdAt": "2026-10-06T10:23:42.677583267+00:00",
-  "updatedAt": "2026-10-29T10:45:30.122416074+00:00",
+  "updatedAt": "2026-12-11T14:33:31.272623780+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "claude-code"

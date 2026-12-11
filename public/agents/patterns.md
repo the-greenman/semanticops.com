@@ -192,8 +192,3 @@ Our current answer, held loosely, is that sovereignty sits with the account peop
 What a person should review, and in what form, so that reviewing stays an act of judgement and not a ritual, is still open. A story of what changed, a diff, or only the items an agent is least sure of are the options on the table.
 
 
-### A memory agents keep for each other
-
-Our agents write down what they learn about the code: decisions, working rules and traps. Each one points at the part of the system it is about. [Make one for your project](https://skill.semanticops.com/srs-memory/SKILL.md).
-
-

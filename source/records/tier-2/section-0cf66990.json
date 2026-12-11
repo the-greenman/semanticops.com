@@ -7,12 +7,12 @@
   "fieldValues": {
     "title": "How one repository grew",
     "slug": "how-it-grew",
-    "eyebrow": "A real repository",
-    "lede": "μ.democracy is research into the craft that lets people act together to bring about change. Its repository started as a single statement of purpose and grew, layer by layer, into a published story with open data behind it.",
-    "body": "First came the words: dated notes of what was said, by voice or in chat, with an AI's answers labelled as unchecked until the sources were found. Then conversations, sources with a warrant for how far each was checked, and quotations that say which words and where. Claims and arguments were built on those, essays were written from them, and comments tested each paragraph against the evidence.\n\nThen the numbers: datasets in which every figure keeps its source, with a recorded rule for when sources disagree. From all of it came the [small democracy story](https://mudemocracy.org/small-democracy), whose charts and chapters are drawn from the same records.\n\nThen the understanding changed. Markers became six capacities. The old names were kept, the data was graded again, and anything worked out from the old shape was marked for checking. Nothing was lost on the way. [Follow the research case](/patterns#research-case)."
+    "eyebrow": "In use",
+    "lede": "μ.democracy is research into the craft that lets people act together to bring about change. Its repository started as a single statement of purpose and grew, layer by layer, into a [published story](https://mudemocracy.org/small-democracy) with open data behind it.",
+    "body": "When the understanding changed, the old names were kept and anything worked out from them was marked for checking. Nothing was lost on the way, and the repository is still growing. [Follow the research case](/patterns#research-case)."
   },
   "createdAt": "2026-12-11T12:24:21.102382935+00:00",
-  "updatedAt": "2026-12-11T12:24:21.102384712+00:00",
+  "updatedAt": "2026-12-11T14:33:31.421264279+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:musrs-relay",

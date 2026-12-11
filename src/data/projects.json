@@ -131,6 +131,30 @@
       ]
     },
     {
+      "instanceId": "38b8e264-8cbc-492c-b4fe-c61106824a08",
+      "type": "section",
+      "slug": "agent-memory",
+      "fields": {
+        "slug": "agent-memory",
+        "title": "A memory agents keep for each other",
+        "eyebrow": "A real repository",
+        "lede": "Our agents write down what they learn about the code: decisions, working rules and traps. Each one points at the part of the system it is about. [Make one for your project](https://skill.semanticops.com/srs-memory/SKILL.md)."
+      }
+    },
+    {
+      "instanceId": "fd7a3ca1-8738-421f-b5f9-58866864e281",
+      "type": "try-option",
+      "slug": "try-memory",
+      "fields": {
+        "title": "Give your coding agent a memory",
+        "slug": "try-memory",
+        "line": "Install a skill that keeps your project's decisions, conventions and known traps in an SRS repository your agent reads and writes. The script writes only into .claude/skills/srs-memory/ in your project and prints the next steps.",
+        "action_label": "Install the skill",
+        "action_url": null,
+        "command": "curl -fsSLO https://skill.semanticops.com/srs-memory/install.sh\nbash install.sh"
+      }
+    },
+    {
       "instanceId": "602908f5-6147-465f-9890-380c82365a8c",
       "type": "section",
       "slug": "first-consumer",

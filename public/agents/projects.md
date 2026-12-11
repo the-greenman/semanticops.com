@@ -89,6 +89,25 @@ A thin VS Code extension over the srs binary. Tree and navigator views, validati
 **Depends on**: srs-rust
 
 
+### A memory agents keep for each other
+
+Our agents write down what they learn about the code: decisions, working rules and traps. Each one points at the part of the system it is about. [Make one for your project](https://skill.semanticops.com/srs-memory/SKILL.md).
+
+
+### Give your coding agent a memory
+
+**title**: Give your coding agent a memory
+
+**slug**: try-memory
+
+**line**: Install a skill that keeps your project's decisions, conventions and known traps in an SRS repository your agent reads and writes. The script writes only into .claude/skills/srs-memory/ in your project and prints the next steps.
+
+**action_label**: Install the skill
+
+**command**: curl -fsSLO https://skill.semanticops.com/srs-memory/install.sh
+bash install.sh
+
+
 ### μ.democracy
 
 μ.democracy is the first consumer of SRS.
