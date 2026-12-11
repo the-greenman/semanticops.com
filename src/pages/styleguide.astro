@@ -51,6 +51,7 @@ import ProjectionFan from "../components/diagram/ProjectionFan.astro";
 import RelationSentence from "../components/diagram/RelationSentence.astro";
 import RingNode from "../components/diagram/RingNode.astro";
 import Target from "../components/diagram/Target.astro";
+import RepositoryGrowth from "../components/diagram/RepositoryGrowth.astro";
 import RepositoryStrata from "../components/diagram/RepositoryStrata.astro";
 import TwoCopies from "../components/diagram/TwoCopies.astro";
 import TwoSurfaces from "../components/diagram/TwoSurfaces.astro";
@@ -738,6 +739,9 @@ const sgStory = storyOf(storyPage("home"));
       </Specimen>
       <Specimen layout="bare" title="TwoCopies" note="The problem and the answer side by side: a document and a database kept as two copies that drift apart, then one file of records read as a document by a person and as data by an agent. Props: before, after, document, database, drift, file, person, agent." code={`<TwoCopies />`}>
         <TwoCopies number={15} id="sg-two-copies" />
+      </Specimen>
+      <Specimen layout="bare" title="RepositoryGrowth" note="A repository growing: the same repository at five moments, each keeping everything inside it and adding a ring, from one statement of purpose outward. The boundary is redrawn wider each time and the last is open, with a newest layer only part-way round: there is no finished state. Use it where the subject is the repository itself, not a document made from it. Props: stages (five labels)." code={`<RepositoryGrowth stages={["1 a purpose", "2 the words", "3 sources and claims", "4 essays and data", "5 new names, still growing"]} />`}>
+        <RepositoryGrowth number={17} id="sg-growth" />
       </Specimen>
       <Specimen layout="bare" title="RepositoryStrata" note="How a repository grows, as strata: the first layer at the bottom, each later layer linked down to what it was built on, the rendered story on top. Beside the stack a new name supersedes an old one, and the layers stay. Props: layers (six, bottom to top), change, oldName, newName, supersedes, kept." code={`<RepositoryStrata oldName="markers" newName="six capacities" />`}>
         <RepositoryStrata number={16} id="sg-strata" />
