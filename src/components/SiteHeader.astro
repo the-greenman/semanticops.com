@@ -5,9 +5,9 @@ import Wordmark from "./Wordmark.astro";
 
 /**
  * The site header: the mark and name, then the primary sections, listed from the data
- * (every page but home, which the brand links to). At 720px and up
- * the nav is inline. Below that it is a native popover opened by a plain button: no
- * framework, no script, and light-dismiss and Escape come from the browser.
+ * (every page but home, which the brand links to). At 1024px and up, where the seven
+ * sections fit on one line, the nav is inline. Below that it is a native popover opened by
+ * a plain button: no framework, no script, and light-dismiss and Escape come from the browser.
  */
 interface Props {
   /** The current path, to mark the matching link. */
@@ -129,7 +129,7 @@ const active = (href: string) => current === href || current.startsWith(`${href}
       color: var(--color-text-strong);
     }
 
-    @media (min-width: 720px) {
+    @media (min-width: 1024px) {
       .site-header__menu-btn {
         display: none;
       }

@@ -151,12 +151,14 @@
 
 /* Text: real <text> in the mono voice, sized by the diagram tokens. Every label sits on a
    halo in the ground colour (painted under the glyphs), wide enough to bridge a word space,
-   so the dot grid never shows through a run of text and a label that crosses a line breaks it. */
+   so the dot grid never shows through a run of text and a label that crosses a line breaks it.
+   No letter spacing on a label with a halo: Safari then paints it one letter at a time, and
+   each letter's halo covers the letter before it. */
 .dg-text {
   font-family: var(--font-mono);
   font-size: var(--size-diagram);
   font-weight: var(--weight-regular);
-  letter-spacing: var(--tracking-wide);
+  letter-spacing: var(--tracking-normal);
   fill: var(--dg-text);
   stroke: var(--figure-ground);
   stroke-width: var(--dg-halo);
@@ -175,14 +177,12 @@
 
 .dg-text--caps {
   text-transform: uppercase;
-  letter-spacing: var(--tracking-label);
 }
 
 .dg-text--lg {
   font-family: var(--font-sans);
   font-size: var(--size-diagram-lg);
   font-weight: var(--weight-medium);
-  letter-spacing: var(--tracking-snug);
   fill: var(--color-text-strong);
 }
 

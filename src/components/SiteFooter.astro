@@ -112,8 +112,15 @@ const elsewhere = [{ href: agentEntry, label: "Agent edition" }, ...repositories
 
     @media (min-width: 720px) {
       .site-footer__inner {
-        grid-template-columns: 2fr repeat(4, 1fr);
+        grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
         gap: var(--space-lg);
+      }
+    }
+
+    /* Five columns need about 910px; below this they push the page sideways. */
+    @media (min-width: 1024px) {
+      .site-footer__inner {
+        grid-template-columns: 2fr repeat(4, 1fr);
       }
     }
   }
