@@ -146,6 +146,16 @@ const active = (href: string) => current === href || current.startsWith(`${href}
         overflow: visible;
       }
 
+      /* Left open while a tablet is turned: a popover stays out of the flow until it is
+         dismissed, so hold it where the inline nav sits. */
+      .site-header__nav:popover-open {
+        position: fixed;
+        inset: 0 calc(var(--space-gutter) + max(0px, (100% - var(--width-wide)) / 2)) auto auto;
+        display: flex;
+        align-items: center;
+        height: var(--header-height);
+      }
+
       .site-header__list {
         flex-direction: row;
         gap: var(--space-md);
