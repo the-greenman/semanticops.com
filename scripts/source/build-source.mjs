@@ -67,10 +67,13 @@ const put = (dir, name, text) => {
 
 process.on("exit", () => rmSync(STAGE, { recursive: true, force: true })); // also covers fail()
 
+// The engine also sends advice (severity "info"), which never stops a build.
+const faults = ({ diagnostics }) => diagnostics.filter((d) => d.severity !== "info").map((d) => d.message ?? d);
+
 function build() {
   // 1. validate: any diagnostic, error or warning, stops the build (the exit code never signals invalid data)
-  const { diagnostics } = srs("repo", "validate");
-  if (diagnostics.length) fail(`source/ is not valid:\n${diagnostics.join("\n")}`);
+  const wrong = faults(srs("repo", "validate"));
+  if (wrong.length) fail(`source/ is not valid:\n${wrong.join("\n")}`);
 
   // 2. render every declared presentation: markdown as declared, JSON from the same Composition
   const { presentations } = srs("repo", "presentation", "list");
@@ -191,8 +194,8 @@ function build() {
   if (problems.length) fail(`copy rules violated (nothing was written):\n${problems.map((p) => `  ${p}`).join("\n")}`);
 
   // 6b. the sample repository: it must validate, then it is packed (deterministic) and rendered
-  const sample = srsAt(SAMPLE, "repo", "validate");
-  if (sample.diagnostics.length) fail(`examples/meeting is not valid:\n${sample.diagnostics.join("\n")}`);
+  const sampleWrong = faults(srsAt(SAMPLE, "repo", "validate"));
+  if (sampleWrong.length) fail(`examples/meeting is not valid:\n${sampleWrong.join("\n")}`);
   const [sp] = srsAt(SAMPLE, "repo", "presentation", "list").presentations;
   if (!sp) fail("examples/meeting declares no presentation");
   const sampleContainer = srsAt(SAMPLE, "composition", "get", sp.compositionId).composition.sections[0].source.containerId;

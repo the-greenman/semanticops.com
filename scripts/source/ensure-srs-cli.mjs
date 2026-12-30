@@ -10,8 +10,8 @@ import { join } from "node:path";
 import { REPO_ROOT, VENDORED_SRS_BIN } from "./lib-srs.mjs";
 
 const RELEASE_URL =
-  "https://github.com/the-greenman/srs-rust/releases/download/v0.1.0-build.705/srs-x86_64-unknown-linux-gnu.tar.gz";
-const SHA256 = "0fa702bc1d0aac2eafc7947533e06d13be5c69997272cc7493361bdd6253f09c";
+  "https://github.com/the-greenman/srs-rust/releases/download/v0.1.0-build.737/srs-x86_64-unknown-linux-gnu.tar.gz";
+const SHA256 = "043807b3e32cb369e8e629d6894180472a04a867c41340ab15b26e4101650728";
 const BIN_DIR = join(REPO_ROOT, ".bin");
 const PIN_MARKER = join(BIN_DIR, "srs.pin");
 const PIN = `${RELEASE_URL}\nsha256:${SHA256}\n`;
